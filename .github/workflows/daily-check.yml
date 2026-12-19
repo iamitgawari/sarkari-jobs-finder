@@ -41,7 +41,12 @@ jobs:
             echo "Nothing to save."
           else
             git commit -m "Daily check: new official notices and coverage"
-            git push
+            # Someone may have pushed while the check ran: put this commit on top and try again.
+            for try in 1 2 3; do
+              git pull --rebase -X theirs origin main && git push && exit 0
+              sleep 10
+            done
+            exit 1
           fi
 
       - name: Post the report to the review issue
