@@ -39,7 +39,8 @@ NOT_HIRE = re.compile(r"result|answer.?key|admit.?card|call.?letter|syllabus|mer
                       r"documents? to be submitted|fake news|interview schedule|revised (date|schedule)|postpone|rules,? 20|"
                       r"allotment|allocation|seniority|transfer|promotion|retire|pension|"
                       r"list of|eligible|rejected|candidates for|amendment|\bact\b|press release regarding (result|exam)|efficiency test|\bDET\b|\bCBT\b|skill test|typing test|written exam|schedule|correction|corrigendum to (result|list)|"
-                      r"परिणाम|निकाल|प्रवेश पत्र|चयन सूची|गुणवत्ता|आवंटन|स्थानांतरण|पदोन्नति|शारीरिक|टंकण|पात्र|सूची|समुपदेशन|संस्तुति|अपात्र", re.I)
+                      r"hall.?ticket|recommend|recommad|shortlist|absentee|reschedul|rebuttal|posting of|wait.?list|"
+                      r"परिणाम|निकाल|प्रवेश पत्र|चयन सूची|गुणवत्ता|आवंटन|स्थानांतरण|पदोन्नति|शारीरिक|टंकण|पात्र|सूची|समुपदेशन|संस्तुति|अपात्र|प्रात्र|निवड यादी|वरीयता|निरस्त|रद्द|नियुक्ति आदेश", re.I)
 
 
 class Links(html.parser.HTMLParser):
@@ -216,7 +217,9 @@ def main():
             f.write("\n")
 
     cutoff = (now - dt.timedelta(days=NOTICE_DAYS)).date().isoformat()
-    feed = sorted((n for n in feed if n["seen"] >= cutoff), key=lambda n: n["seen"], reverse=True)[:NOTICE_MAX]
+    # The NOT_HIRE test is applied again here, so notices kept from earlier runs follow the current rules.
+    feed = sorted((n for n in feed if n["seen"] >= cutoff and not NOT_HIRE.search(n["t"] + " " + urllib.parse.unquote(n["u"]))),
+                  key=lambda n: n["seen"], reverse=True)[:NOTICE_MAX]
     with open(notices_path, "w", encoding="utf-8") as f:
         json.dump({"updated": today, "notices": feed}, f, ensure_ascii=False, indent=0)
         f.write("\n")
