@@ -1,0 +1,3 @@
+URL: https://indiancoastguard.gov.in/
+
+FAILED: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>

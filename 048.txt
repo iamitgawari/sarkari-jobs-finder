@@ -1,0 +1,3 @@
+URL: https://csbc.bihar.gov.in/Advt/Advt-01-2026-Special Branch Constable.pdf
+
+FAILED: URL can't contain control characters. '/Advt/Advt-01-2026-Special Branch Constable.pdf' (found at least ' ')

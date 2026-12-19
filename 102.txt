@@ -1,0 +1,3 @@
+URL: https://apsrtc.ap.gov.in/Tenders/ITI%20Apprenti-NLR281226.pdf
+
+FAILED: <urlopen error [Errno -3] Temporary failure in name resolution>

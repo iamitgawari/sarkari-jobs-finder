@@ -1,0 +1,404 @@
+URL: https://uppsc.up.nic.in/Default.aspx
+
+Home | UPPSC, Prayagraj
+भारत सरकार
+GOVERNMENT OF INDIA
+उत्तर प्रदेश
+Uttar Pradesh
+{{'Setting_HM' | translate }}
+English
+हिन्दी
+{{'Normal_HM' | translate }}
+{{'HIGHCONT_HM' | translate }}
+{{'RESET_HM' | translate }}
+{{'INFS_HM' | translate }}
+{{'FONT_HM' | translate }}
+{{'IN_HM' | translate }}
+{{'DNFS_HM' | translate }}
+{{'FONT_HM' | translate }}
+{{'DE_HM' | translate }}
+×
+{{'Heading1_HM' | translate }}
+{{'Heading2_HM' | translate }}
+{{'Heading2_HM' | translate }}
+{{'AboutUs_HM' | translate }}
+{{'TheCommission_HM' | translate }}
+{{'ConstitutionalProvisions_HM' | translate }}
+{{'SetupofCommission_HM' | translate }}
+{{'OrganisationStructure_HM' | translate }}
+{{'FunctionCommission_HM' | translate }}
+{{'CitizensCharter_HM' | translate }}
+{{'Examinations_HM' | translate }}
+{{'ActiveExam_HM' | translate }}
+{{'ForthcomExam_HM' | translate }}
+{{'ExamCal_HM' | translate }}
+{{'DebardAppList_HM' | translate }}
+{{'DebardECList_HM' | translate }}
+{{'Recruitment_HM' | translate }}
+{{'OnlineNotifications_HM' | translate }}
+{{'ApplyOnline_HM' | translate }}
+{{'InterviewOnly_HM' | translate }}
+{{'ScreeningTestInt_HM' | translate }}
+{{'ExaminationOnly_HM' | translate }}
+{{'ExaminationAndInterviewOnly_HM' | translate }}
+{{'PreExamMainExamInt_HM' | translate }}
+{{'ExpertsCorner_HM' | translate }}
+{{'ExpertForm_HM' | translate }}
+{{'CandidateCorner_HM' | translate }}
+{{'AppDashBoard_HM' | translate }}
+{{'CheckApp_HM' | translate }}
+{{'DwldAdminCard_HM' | translate }}
+{{'DisplayNoticeE_HM' | translate }}
+{{'DwldEligibilityFormDirect_HM' | translate }}
+{{'DisplayNoticeI_HM' | translate }}
+{{'DwldInterviewLetterDirect_HM' | translate }}
+{{'DwldPreYearQuesPpr_HM' | translate }}
+{{'DwldSyllabus_HM' | translate }}
+{{'RejectedList_HM' | translate }}
+{{'ToppersList_HM' | translate }}
+{{'ContactUs_HM' | translate }}
+{{'HOUP_HM' | translate }}
+{{'COUL_HM' | translate }}
+{{'FGSE_HM' | translate }}
+{{'CSGSE_HM' | translate }}
+{{'Miscellaneous_HM' | translate }}
+{{'MRTI_HM' | translate }}
+{{'PICG_HM' | translate }}
+{{'MediaSection_HM' | translate }}
+{{'GUIDELINES_HM' | translate }}
+{{'FAQ_HM' | translate }}
+{{'OTR_HM' | translate }}
+{{'UserMannual_HM' | translate }}
+{{'SampleForm_HM' | translate }}
+{{'SimplifiedForm_HM' | translate }}
+{{'OTRREG_HM' | translate }}
+{{'KYOTRNO_HM' | translate }}
+{{'OTRFBK_HM' | translate }}
+{{'HelpDesk_Enquiry_HM' | translate }}
+{{'OTR_Registration_HM' | translate }}
+SHAURYA STHAL
+View All
+UPPSC DWAR
+View All
+BHAGAT SINGH
+View All
+KALPVRIKSHA
+View All
+MUSEUM
+View All
+{{'WhatsNew_HM' | translate }}
+1.
+NOTICE REGARDING EMAIL-ID OF UPPSC...
+Visible upto : 15/01/2027
+2.
+NOTICE REGARDING ANSWER KEY FOR ADVT. NO. A-1/E-1/2026, COMBINED STATE / UPPER S..
+Visible upto : 19/12/2026
+3.
+NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025..
+Visible upto : 20/12/2026
+4.
+NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025..
+Visible upto : 19/12/2026
+5.
+RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) ..
+Visible upto : 27/12/2026
+6.
+RESULT OF ADVT. NO:-D-5/E-1/2025, PLANNING DEPARTMENT UTTAR PRADESH / JOINT DIRE..
+Visible upto : 26/12/2026
+7.
+RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) ..
+Visible upto : 26/12/2026
+8.
+RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) ..
+Visible upto : 26/12/2026
+9.
+RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) ..
+Visible upto : 26/12/2026
+10.
+RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) ..
+Visible upto : 20/12/2026
+11.
+RESULT OF ADVT. NO. D-1/E-1/2026,MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)/A..
+Visible upto : 13/12/2027
+12.
+NOTICE REGARDING ADVT. NO. D-6/E-1/2025, MEDICAL HEALTH AND FAMILY WELFARE DEPAR..
+Visible upto : 31/12/2026
+13.
+NOTICE REGARDING ADVT. NO. D-6/E-1/2025, DIRECTORATE OF AYURVEDA UTTAR PRADESH, ..
+Visible upto : 19/12/2026
+14.
+NOTICE REGARDING ADVT. NO. D-6/E-1/2025, DIRECTORATE OF AYURVEDA UTTAR PRADESH, ..
+Visible upto : 20/12/2026
+15.
+UPPSC Exam Calendar 2026
+Visible upto : 31/12/2026
+{{'ImpAnnt_HM' | translate }}
+Click here for One Time Registration (OTR), वन टाइम रजिस्ट्रेशन (ओटीआर) के लिए यहां क्लिक करें।
+Applicant's OTR number is the only regsitration number for submitting application form against any post published by the commission. Kindly login in to 'Candidate Dashboard' to know the details regarding Application Form, Examination, Interview etc...
+{{'NotificationsAdvertisement_HM' | translate }}
+{{'AllNoticeAdvert_HM' | translate }}
+{{'OnlineAppFormSub_HM' | translate }}
+{{'OTRNo_HM' | translate }}
+{{'CandidateReg_HM' | translate }}
+{{'AppDashBoard_HM' | translate }}
+{{'RecruitmentDash_HM' | translate }}
+{{'ImportantAlert_HM' | translate }}
+{{'NoticeBoard_HM' | translate }}
+{{'CourtOrder_HM' | translate }}
+1.
+Admit Card :-
+CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025(S-09/05), DATED-20/12/2026....
+Visible upto : 20/12/2026
+2.
+Exam District Info Slip :-
+CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED-20/12/2026....
+Visible upto : 20/12/2026
+3.
+Exam District Info Slip :-
+CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2025, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) EXAM- 2025, DATED-19/12/2026....
+Visible upto : 19/12/2026
+4.
+Live Advertisement :-
+CLICK HERE TO APPLY FOR ADVT.NO. A-6/E-1/2026, U.P. JUDICIAL SERVICE CIVIL JUDGE (JUNIOR DIVISION) EXAM.-2026.
+Visible upto : 28/12/2026
+1.
+NOTICE REGARDING ANSWER KEY FOR ADVT. NO. A-1/E-1/2026, COMBINED STATE / UPPER SUBORDINATE SERVICES (PRE.) EXAMINATION - 2026
+Visible upto : 19/12/2026
+More >>
+{{'ChairmansDesk_HM' | translate }}
+{{'ChairmanName_New' | translate }}
+{{'HonbleChairman_HM' | translate }}
+{{'Chairman_Quotes_HM' | translate }}
+{{'FromChMDeskMsg_HM' | translate }}
+{{'FromChMDesk_HM' | translate }}
+{{'FromChMDesk_HI_HM' | translate }}
+{{'CandidatesHelpDesk_HM' | translate }}
+{{'DoubleVerification_HM' | translate }}
+{{'DownloadExamDistSlip_HM' | translate }}
+{{'DownloadAdmitCard_HM' | translate }}
+{{'ListofAppObject_HM' | translate }}
+{{'KYOTRNO_HM' | translate }}
+{{'ViewAnswerKey_HM' | translate }}
+{{'ImportantSeg_HM' | translate }}
+{{'ForthExam_HM' | translate }}
+{{'Results_HM' | translate }}
+{{'PressRelease_HM' | translate }}
+{{'Downloads_HM' | translate }}
+31 Dec
+2026
+NOTICE REGARDING ADVT. NO. D-6/E-1/2025, MEDICAL HEALTH AND FAMILY WELFARE DEPARTMENT UTTAR PRADESH, DENTAL SURGEON S-8/02
+19 Dec
+2026
+NOTICE REGARDING ADVT. NO. D-6/E-1/2025, DIRECTORATE OF AYURVEDA UTTAR PRADESH, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) S-09/06
+20 Dec
+2026
+NOTICE REGARDING ADVT. NO. D-6/E-1/2025, DIRECTORATE OF AYURVEDA UTTAR PRADESH, CHIKITSA ADHIKARI (AYURVED) S-09/05
+31 Dec
+2026
+UPPSC Exam Calendar 2026
+More >>
+27 Dec
+2026
+RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) / PROFESSOR ANESTHESIOLOGY, S-08/05...
+26 Dec
+2026
+RESULT OF ADVT. NO:-D-5/E-1/2025, PLANNING DEPARTMENT UTTAR PRADESH / JOINT DIRECTOR (EVALUATION), S-02/06...
+26 Dec
+2026
+RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) / ASSISTANT PROFESSOR TUBERCULOSIS AND RESPIRATORY MEDICINE /PULMONAR.....
+26 Dec
+2026
+RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) / PROFESSOR ANESTHESIOLOGY, S-08/31...
+More >>
+15 Jan
+2027
+NOTICE REGARDING EMAIL-ID OF UPPSC...
+20 Dec
+2026
+NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED:-20/12/20.....
+19 Dec
+2026
+NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) .....
+More >>
+UPPSC Candidates List
+List of Candidates who are not selected in PCS Examination
+Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).
+Statistics - 2021
+94,31,927
+{{'TotalAppReceived_HM' | translate }}
+{{'TotalCandidateAppearedExam_HM' | translate }}
+{{'TotalCandidateAppearedINT_HM' | translate }}
+{{'TotalNoVacanciesFilled_HM' | translate }}
+{{'LastUpdated_HM' | translate }} :
+Statistics Last Five Years 2023
+{{'TotalAppReceived_HM' | translate }}
+{{'TotalCandidateAppearedExam_HM' | translate }}
+{{'TotalCandidateAppearedINT_HM' | translate }}
+{{'TotalNoVacanciesFilled_HM' | translate }}
+{{'LastUpdated_HM' | translate }} :
+{{'OtherWebLink_HM' | translate }}
+{{'eParikshaUP_HM' | translate }}
+{{'eParikshaIndia_HM' | translate }}
+{{'eCourtServices_HM' | translate }}
+{{'GriSugEnq_HM' | translate }}
+{{'UPGovt_HM' | translate }}
+{{'OtherPSC_HM' | translate }}
+{{'ContactUs_HG' | translate }}
+{{'RTIOnline_HM' | translate }}
+{{'ContactUs_HG' | translate }}
+{{'SECUPPSCPrayagraj_HM' | translate }}
+{{'Email_HM' | translate }} : online[dot]uppsc[at]nic[dot]in
+{{'PhoneNumber_HM' | translate }}
+0522-2720814
+{{'ReportAnyProblem_HM' | translate }}
+{{'Home_HM' | translate }}
+{{'TNC_HM' | translate }}
+{{'PP_HM' | translate }}
+{{'HLP_HM' | translate }}
+{{'CP_HM' | translate }}
+{{'SCA_HM' | translate }}
+{{'DIS_HM' | translate }}
+{{'RTI_HM' | translate }}
+{{'SiteMap_HM' | translate }}
+{{'Tenders_HM' | translate }}
+{{'ContactUs_HM' | translate }}
+{{'Visitors_HM' | translate }} :
+© {{'FooterNote_HM' | translate }} :-
+online[dot]uppsc[at]nic[dot]in
+
+LINKS:
+- भारत सरकार GOVERNMENT OF INDIA -> http://india.gov.in
+- उत्तर प्रदेश Uttar Pradesh -> http://up.gov.in/
+-  -> https://www.nic.in/
+-  -> https://uppsc.up.nic.in/Home
+- {{'AboutUs_HM' | translate }} -> https://uppsc.up.nic.in/#
+- {{'TheCommission_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/com.aspx?ID=DE
+- {{'ConstitutionalProvisions_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/com.aspx?ID=CP
+- {{'SetupofCommission_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/com.aspx?ID=CC
+- {{'OrganisationStructure_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/com.aspx?ID=OS
+- {{'FunctionCommission_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/com.aspx?ID=FC
+- {{'CitizensCharter_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/com.aspx?ID=CZ
+- {{'Examinations_HM' | translate }} -> https://uppsc.up.nic.in/#
+- {{'ActiveExam_HM' | translate }} -> https://uppsc.up.nic.in/FooterPages/Upcoming-Exams
+- {{'ForthcomExam_HM' | translate }} -> https://uppsc.up.nic.in/FooterPages/Upcoming-Exams
+- {{'ExamCal_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/Examinations_Details.aspx?ID=EC
+- {{'DebardAppList_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/ReptDebardList.aspx?ID=dcl
+- {{'DebardECList_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/ReptDebardList.aspx?ID=decl
+- {{'Recruitment_HM' | translate }} -> https://uppsc.up.nic.in/#
+- {{'OnlineNotifications_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/Notifications.aspx
+- {{'ApplyOnline_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/Notifications.aspx
+- {{'InterviewOnly_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=IO
+- {{'ScreeningTestInt_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=SI
+- {{'ExaminationOnly_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=EO
+- {{'ExaminationAndInterviewOnly_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=EI
+- {{'PreExamMainExamInt_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=EIM
+- {{'ExpertsCorner_HM' | translate }} -> https://uppsc.up.nic.in/#
+- {{'ExpertForm_HM' | translate }} -> https://uppsc.up.nic.in/ExpertCorner/Frm_ExpertBioData.aspx
+- {{'CandidateCorner_HM' | translate }} -> https://uppsc.up.nic.in/#
+- {{'AppDashBoard_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/OTRAppForm/Applicant_OtrAuthentication.aspx?WEqGEem9m0+8Y4tNQqJiNYurmbKsjJR/fgSlThSTh6o=
+- {{'CheckApp_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/Status/ViewStatus.aspx
+- {{'DwldAdminCard_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac
+- {{'DisplayNoticeE_HM' | translate }} -> https://uppsc.up.nic.in/OuterPages/DisplayOnlineNotice.aspx?ID=1
+- {{'DwldEligibilityFormDirect_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/ElgbtChkg/DownloadForm_EligibilityChecking_New.aspx
+- {{'DisplayNoticeI_HM' | translate }} -> https://uppsc.up.nic.in/OuterPages/DisplayOnlineNotice.aspx?ID=2
+- {{'DwldInterviewLetterDirect_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/IntLtr/Interview_DetailsShowByAdvertisement_New.aspx
+- {{'DwldPreYearQuesPpr_HM' | translate }} -> https://uppsc.up.nic.in/OuterPages/PreQuesPapers.aspx?ID=PrevQues
+- {{'DwldSyllabus_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/Syllabus/Syllabus_PostWise.aspx?ID=4
+- {{'RejectedList_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/InputPages/Objected_Candidate_List.aspx
+- {{'ToppersList_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/ToppersList.aspx?ID=strscs
+- {{'ContactUs_HM' | translate }} -> https://uppsc.up.nic.in/#
+- {{'HOUP_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/Contus.aspx
+- {{'COUL_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/Contus.aspx
+- {{'FGSE_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/InputPages/FeedBack.aspx
+- {{'CSGSE_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/InputPages/Grievance_Search.aspx
+- {{'Miscellaneous_HM' | translate }} -> https://uppsc.up.nic.in/#
+- {{'MRTI_HM' | translate }} -> https://uppsc.up.nic.in/FooterPages/RTI.aspx
+- {{'PICG_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/Album.aspx
+- {{'MediaSection_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/MediaSection.aspx
+- {{'GUIDELINES_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/GeneralGuidelines.aspx?ID=guidlns
+- {{'FAQ_HM' | translate }} -> https://uppsc.up.nic.in/FAQ/FAQ.aspx?ID=faq
+- {{'OTR_HM' | translate }} -> https://uppsc.up.nic.in/#
+- {{'UserMannual_HM' | translate }} -> https://uppsc.up.nic.in/OTR_Section/OTR_UserMannual.aspx
+- {{'SampleForm_HM' | translate }} -> https://uppsc.up.nic.in/OTR_Section/Otr_SampleForm.aspx
+- {{'SimplifiedForm_HM' | translate }} -> https://uppsc.up.nic.in/OTR_Section/Otr_SimplifiedForm.aspx
+- {{'OTRREG_HM' | translate }} -> https://uppsc.up.nic.in/OTR_Section/OTR_Registartion.aspx
+- {{'KYOTRNO_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/KnowOTRNo.aspx
+- {{'OTRFBK_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/InputPages/FeedBack.aspx?ID=OTR_Queries
+- {{'HelpDesk_Enquiry_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/Contus.aspx
+- {{'OTR_Registration_HM' | translate }} -> https://otr.pariksha.nic.in/
+- View All -> https://uppsc.up.nic.in/FooterPages/Latest-News
+- View All -> https://uppsc.up.nic.in/FooterPages/Latest-News
+- View All -> https://uppsc.up.nic.in/FooterPages/Latest-News
+- View All -> https://uppsc.up.nic.in/FooterPages/Latest-News
+- View All -> https://uppsc.up.nic.in/FooterPages/Latest-News
+- {{'WhatsNew_HM' | translate }} -> https://uppsc.up.nic.in/FooterPages/Latest-News
+- NOTICE REGARDING EMAIL-ID OF UPPSC... -> https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdd+9RnmGGZHK
+- NOTICE REGARDING ANSWER KEY FOR ADVT. NO. A-1/E-1/2026, COMBINED STATE / UPPER S.. -> https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZ7bJ9EmQn9n
+- NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025.. -> https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdT0mxBhStGXU
+- NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025.. -> https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXTix3EUgE4v
+- RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) .. -> https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Ruxenxa0FgCl
+- RESULT OF ADVT. NO:-D-5/E-1/2025, PLANNING DEPARTMENT UTTAR PRADESH / JOINT DIRE.. -> https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RivHh9oXvtP+
+- RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) .. -> https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rj8AIVJYBxN7
+- RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) .. -> https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rls+BbDBzicW
+- RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) .. -> https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RunOQcqYfW9K
+- RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) .. -> https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rv13cFQp166b
+- RESULT OF ADVT. NO. D-1/E-1/2026,MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)/A.. -> https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagn3Lnqaz4gdq47NrLLiwkPi
+- NOTICE REGARDING ADVT. NO. D-6/E-1/2025, MEDICAL HEALTH AND FAMILY WELFARE DEPAR.. -> https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkIY3nIrO0zxJUy3AgqZ4Ub
+- NOTICE REGARDING ADVT. NO. D-6/E-1/2025, DIRECTORATE OF AYURVEDA UTTAR PRADESH, .. -> https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagnQ0/TjMEfCjI+X70XaoE7Y
+- NOTICE REGARDING ADVT. NO. D-6/E-1/2025, DIRECTORATE OF AYURVEDA UTTAR PRADESH, .. -> https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagnQ0/TjMEfCjKKsih8bLTaq
+- UPPSC Exam Calendar 2026 -> https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagmIqec6cDg6BUi0bxHlS/Ba
+- Click here for One Time Registration (OTR), वन टाइम रजिस्ट्रेशन (ओटीआर) के लिए यहां क्लिक करें। -> https://otr.pariksha.nic.in/
+- {{'AllNoticeAdvert_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/Notifications.aspx
+- {{'OTRNo_HM' | translate }} -> https://uppsc.up.nic.in/OTR_Section/OtrRedirect.aspx
+- {{'CandidateReg_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/Notifications.aspx
+- {{'AppDashBoard_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/OTRAppForm/Applicant_OtrAuthentication.aspx?WEqGEem9m0+8Y4tNQqJiNYurmbKsjJR/fgSlThSTh6o=
+- CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025(S-09/05), DATED-20/12/2026.... -> https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac
+- CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED-20/12/2026.... -> https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc
+- CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2025, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) EXAM- 2025, DATED-19/12/2026.... -> https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc
+- CLICK HERE TO APPLY FOR ADVT.NO. A-6/E-1/2026, U.P. JUDICIAL SERVICE CIVIL JUDGE (JUNIOR DIVISION) EXAM.-2026. -> https://uppsc.up.nic.in/CandidatePages/Notifications.aspx
+- NOTICE REGARDING ANSWER KEY FOR ADVT. NO. A-1/E-1/2026, COMBINED STATE / UPPER SUBORDINATE SERVICES (PRE.) EXAMINATION - 2026 -> https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZ7bJ9EmQn9n
+- More >> -> https://uppsc.up.nic.in/FooterPages/Notice
+- {{'FromChMDesk_HM' | translate }} -> https://uppsc.up.nic.in/OuterPages/Chairman_Desk.aspx?msg=en
+- {{'FromChMDesk_HI_HM' | translate }} -> https://uppsc.up.nic.in/OuterPages/Chairman_Desk.aspx?msg=hi
+- {{'DoubleVerification_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/InputPages/UpdateTransaction_DV.aspx
+- {{'DownloadExamDistSlip_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc
+- {{'DownloadAdmitCard_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac
+- {{'ListofAppObject_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/InputPages/Objected_Candidate_List.aspx
+- {{'KYOTRNO_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/KnowOTRNo.aspx
+- {{'ViewAnswerKey_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/Status/ViewAnswerKey.aspx?ID=5
+- 31 Dec 2026 NOTICE REGARDING ADVT. NO. D-6/E-1/2025, MEDICAL HEALTH AND FAMILY WELFARE DEPARTMENT UTTAR PRADESH, DENTAL SURGEON S-8/02 -> https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagkIY3nIrO0zxAYQ8Jqy3+nN
+- 19 Dec 2026 NOTICE REGARDING ADVT. NO. D-6/E-1/2025, DIRECTORATE OF AYURVEDA UTTAR PRADESH, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) S-09/06 -> https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagnQ0/TjMEfCjLeu0vVyodfJ
+- 20 Dec 2026 NOTICE REGARDING ADVT. NO. D-6/E-1/2025, DIRECTORATE OF AYURVEDA UTTAR PRADESH, CHIKITSA ADHIKARI (AYURVED) S-09/05 -> https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagnQ0/TjMEfCjAwR0kJ5346+
+- 31 Dec 2026 UPPSC Exam Calendar 2026 -> https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmIqec6cDg6Bagq4jCvO4Zt
+- More >> -> https://uppsc.up.nic.in/FooterPages/Upcoming-Exams
+- 27 Dec 2026 RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) / PROFESSOR ANESTHESIOLOGY, S-08/05... -> https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rq4bXywJdNOO
+- 26 Dec 2026 RESULT OF ADVT. NO:-D-5/E-1/2025, PLANNING DEPARTMENT UTTAR PRADESH / JOINT DIRECTOR (EVALUATION), S-02/06... -> https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RtDGhuRgiyAL
+- 26 Dec 2026 RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) / ASSISTANT PROFESSOR TUBERCULOSIS AND RESPIRATORY MEDICINE /PULMONAR..... -> https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rl+QyhCPiGTx
+- 26 Dec 2026 RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) / PROFESSOR ANESTHESIOLOGY, S-08/31... -> https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RiaMqghqkqTy
+- More >> -> https://uppsc.up.nic.in/FooterPages/Results
+- 15 Jan 2027 NOTICE REGARDING EMAIL-ID OF UPPSC... -> https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdfIF8nH3Lczl
+- 20 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED:-20/12/20..... -> https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdSKBHxcde6Zz
+- 19 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) ..... -> https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdYJzrHu4vNjy
+- More >> -> https://uppsc.up.nic.in/FooterPages/Press-Release
+- Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order). -> https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa
+- {{'eParikshaUP_HM' | translate }} -> http://pariksha.up.nic.in
+- {{'eParikshaIndia_HM' | translate }} -> http://pariksha.nic.in
+- {{'eCourtServices_HM' | translate }} -> https://services.ecourts.gov.in/
+- {{'GriSugEnq_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/InputPages/FeedBack.aspx
+- {{'UPGovt_HM' | translate }} -> http://up.gov.in/
+- {{'OtherPSC_HM' | translate }} -> https://uppsc.up.nic.in/OuterPages/Other_PSC.aspx
+- {{'ContactUs_HG' | translate }} -> https://uppsc.up.nic.in/FooterPages/AnyProblemReport.aspx
+- {{'RTIOnline_HM' | translate }} -> https://rtionline.gov.in/
+- {{'ReportAnyProblem_HM' | translate }} -> https://uppsc.up.nic.in/CandidatePages/InputPages/FeedBack.aspx
+- {{'Home_HM' | translate }} -> https://uppsc.up.nic.in/Home
+- {{'TNC_HM' | translate }} -> https://uppsc.up.nic.in/FooterPages/tnc.aspx
+- {{'PP_HM' | translate }} -> https://uppsc.up.nic.in/FooterPages/PrivacyPolicy.aspx
+- {{'HLP_HM' | translate }} -> https://uppsc.up.nic.in/FooterPages/hlp.aspx
+- {{'CP_HM' | translate }} -> https://uppsc.up.nic.in/FooterPages/CopyrightPolicy.aspx
+- {{'SCA_HM' | translate }} -> https://uppsc.up.nic.in/FooterPages/ScreenAccess.aspx
+- {{'DIS_HM' | translate }} -> https://uppsc.up.nic.in/FooterPages/Disclaimer.aspx
+- {{'RTI_HM' | translate }} -> https://uppsc.up.nic.in/FooterPages/RTI.aspx
+- {{'SiteMap_HM' | translate }} -> https://uppsc.up.nic.in/FooterPages/SiteMap.aspx
+- {{'Tenders_HM' | translate }} -> https://uppsc.up.nic.in/FooterPages/Tenders
+- {{'ContactUs_HM' | translate }} -> https://uppsc.up.nic.in/PublicPages/Contus.aspx
+-  -> http://www.nic.in

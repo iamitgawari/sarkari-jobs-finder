@@ -1,0 +1,3 @@
+URL: https://ojas.gujarat.gov.in/ojas1/AdvtDetailFiles/GSSSB_202627_465.pdf
+
+FAILED: <urlopen error [Errno 101] Network is unreachable>

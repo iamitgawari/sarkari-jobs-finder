@@ -1,0 +1,3 @@
+URL: https://kptcl.karnataka.gov.in/uploads/media_to_upload1797335586.pdf
+
+FAILED: <urlopen error timed out>
