@@ -12,12 +12,14 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.parse
 import urllib.request
 
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
 MAX_BYTES = 25_000_000
-MAX_PAGES_OCR = 12
+MAX_PAGES_OCR = 6
+BUDGET_SECONDS = 40 * 60  # stop in time to save what was read; the rest is read on the next run
 ADVERT = re.compile(r"advert|advt|notification|notice|vacanc|recruit|vigyapti|bharti|भर्ती|विज्ञापन|जाहिरात|अधिसूचना", re.I)
 
 
@@ -63,13 +65,13 @@ def pdf_text(data):
         # Little real text, or Hindi typed in old non-Unicode fonts: read the page images instead.
         letters = len(re.findall(r"[A-Za-z\u0900-\u097F]", txt))
         if letters < 400 or re.search(r"[\u00c0-\u00ff]{6,}", txt):
-            subprocess.run(["pdftoppm", "-r", "200", "-l", str(MAX_PAGES_OCR), "-png", p, os.path.join(d, "pg")],
+            subprocess.run(["pdftoppm", "-r", "150", "-l", str(MAX_PAGES_OCR), "-png", p, os.path.join(d, "pg")],
                            capture_output=True, timeout=600)
             pages = sorted(x for x in os.listdir(d) if x.startswith("pg"))
             ocr = []
             for pg in pages:
                 ocr.append(subprocess.run(["tesseract", os.path.join(d, pg), "-", "-l", "hin+eng"],
-                                          capture_output=True, text=True, timeout=300).stdout)
+                                          capture_output=True, text=True, timeout=90).stdout)
             txt = "[OCR]\n" + "\n\f\n".join(ocr) + "\n\n[pdftotext]\n" + txt
         return txt
 
@@ -103,8 +105,11 @@ def read(url, depth=0):
 def main():
     os.makedirs("out", exist_ok=True)
     urls = [l.strip() for l in open("scripts/fetch_list.txt", encoding="utf-8") if l.strip() and not l.startswith("#")]
-    index = []
+    index, start = [], time.time()
     for n, u in enumerate(urls, 1):
+        if time.time() - start > BUDGET_SECONDS:
+            index.append(f"{n:03d}\tnot-read\t0\t{u}")
+            continue
         try:
             t = read(u)
             status = "ok"
