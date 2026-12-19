@@ -1,0 +1,4413 @@
+{
+ "checked": "2026-12-19",
+ "districts_found": 658,
+ "districts_listed": 727,
+ "sites": {
+  "Andaman and Nicobar Islands|South Andaman": {
+   "court": "https://southandaman.dcourts.gov.in/notice-category/recruitments/",
+   "district": "South Andaman",
+   "notice": "https://southandaman.nic.in/notice_category/recruitment/",
+   "state": "Andaman and Nicobar Islands"
+  },
+  "Andhra Pradesh|Anantapur": {
+   "court": "https://anantapur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Anantapur",
+   "state": "Andhra Pradesh"
+  },
+  "Andhra Pradesh|Chittoor": {
+   "court": "https://chittoor.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Chittoor",
+   "notice": "https://chittoor.ap.gov.in/notice_category/recruitment/",
+   "state": "Andhra Pradesh"
+  },
+  "Andhra Pradesh|East Godavari": {
+   "court": "https://eastgodavari.dcourts.gov.in/notice-category/recruitments/",
+   "district": "East Godavari",
+   "notice": "https://eastgodavari.nic.in/notice_category/recruitment/",
+   "state": "Andhra Pradesh"
+  },
+  "Andhra Pradesh|Guntur": {
+   "court": "https://guntur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Guntur",
+   "state": "Andhra Pradesh"
+  },
+  "Andhra Pradesh|Krishna": {
+   "court": "https://krishna.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Krishna",
+   "notice": "https://krishna.ap.gov.in/notice_category/recruitment/",
+   "state": "Andhra Pradesh"
+  },
+  "Andhra Pradesh|Kurnool": {
+   "court": "https://kurnool.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kurnool",
+   "notice": "https://kurnool.nic.in/notice_category/recruitment/",
+   "state": "Andhra Pradesh"
+  },
+  "Andhra Pradesh|Prakasam": {
+   "court": "https://prakasam.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Prakasam",
+   "notice": "https://prakasam.nic.in/notice_category/recruitment/",
+   "state": "Andhra Pradesh"
+  },
+  "Andhra Pradesh|Srikakulam": {
+   "court": "https://srikakulam.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Srikakulam",
+   "state": "Andhra Pradesh"
+  },
+  "Andhra Pradesh|Visakhapatnam": {
+   "court": "https://visakhapatnam.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Visakhapatnam",
+   "state": "Andhra Pradesh"
+  },
+  "Andhra Pradesh|Vizianagaram": {
+   "court": "https://vizianagaram.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Vizianagaram",
+   "state": "Andhra Pradesh"
+  },
+  "Andhra Pradesh|West Godavari": {
+   "court": "https://westgodavari.dcourts.gov.in/notice-category/recruitments/",
+   "district": "West Godavari",
+   "state": "Andhra Pradesh"
+  },
+  "Arunachal Pradesh|Anjaw": {
+   "district": "Anjaw",
+   "notice": "https://anjaw.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|Changlang": {
+   "court": "https://changlang.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Changlang",
+   "notice": "https://changlang.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|Dibang Valley": {
+   "district": "Dibang Valley",
+   "notice": "https://dibangvalley.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|East Kameng": {
+   "district": "East Kameng",
+   "notice": "https://eastkameng.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|East Siang": {
+   "district": "East Siang",
+   "notice": "https://eastsiang.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|Kra Daadi": {
+   "district": "Kra Daadi",
+   "notice": "https://kradaadi.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|Kurung Kumey": {
+   "district": "Kurung Kumey",
+   "notice": "https://kurungkumey.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|Lohit": {
+   "district": "Lohit",
+   "notice": "https://lohit.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|Longding": {
+   "court": "https://longding.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Longding",
+   "notice": "https://longding.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|Lower Subansiri": {
+   "district": "Lower Subansiri",
+   "notice": "https://lowersubansiri.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|Namsai": {
+   "court": "https://namsai.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Namsai",
+   "notice": "https://namsai.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|Papum Pare": {
+   "district": "Papum Pare",
+   "notice": "https://papumpare.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|Siang": {
+   "district": "Siang",
+   "notice": "https://siang.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|Tawang": {
+   "court": "https://tawang.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Tawang",
+   "notice": "https://tawang.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|Tirap": {
+   "district": "Tirap",
+   "notice": "https://tirap.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|Upper Siang": {
+   "district": "Upper Siang",
+   "notice": "https://uppersiang.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|Upper Subansiri": {
+   "district": "Upper Subansiri",
+   "notice": "https://uppersubansiri.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|West Kameng": {
+   "district": "West Kameng",
+   "notice": "https://westkameng.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Arunachal Pradesh|West Siang": {
+   "district": "West Siang",
+   "notice": "https://westsiang.nic.in/notice_category/recruitment/",
+   "state": "Arunachal Pradesh"
+  },
+  "Assam|Baksa": {
+   "court": "https://baksa.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Baksa",
+   "state": "Assam"
+  },
+  "Assam|Barpeta": {
+   "court": "https://barpeta.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Barpeta",
+   "state": "Assam"
+  },
+  "Assam|Biswanath": {
+   "court": "https://biswanath.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Biswanath",
+   "state": "Assam"
+  },
+  "Assam|Bongaigaon": {
+   "court": "https://bongaigaon.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bongaigaon",
+   "state": "Assam"
+  },
+  "Assam|Cachar": {
+   "court": "https://cachar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Cachar",
+   "state": "Assam"
+  },
+  "Assam|Charaideo": {
+   "court": "https://charaideo.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Charaideo",
+   "state": "Assam"
+  },
+  "Assam|Chirang": {
+   "court": "https://chirang.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Chirang",
+   "state": "Assam"
+  },
+  "Assam|Darrang": {
+   "court": "https://darrang.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Darrang",
+   "state": "Assam"
+  },
+  "Assam|Dhemaji": {
+   "court": "https://dhemaji.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dhemaji",
+   "state": "Assam"
+  },
+  "Assam|Dhubri": {
+   "court": "https://dhubri.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dhubri",
+   "state": "Assam"
+  },
+  "Assam|Dibrugarh": {
+   "court": "https://dibrugarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dibrugarh",
+   "state": "Assam"
+  },
+  "Assam|Dima Hasao": {
+   "court": "https://dimahasao.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dima Hasao",
+   "state": "Assam"
+  },
+  "Assam|Goalpara": {
+   "court": "https://goalpara.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Goalpara",
+   "state": "Assam"
+  },
+  "Assam|Golaghat": {
+   "court": "https://golaghat.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Golaghat",
+   "state": "Assam"
+  },
+  "Assam|Hailakandi": {
+   "court": "https://hailakandi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Hailakandi",
+   "state": "Assam"
+  },
+  "Assam|Hojai": {
+   "court": "https://hojai.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Hojai",
+   "state": "Assam"
+  },
+  "Assam|Jorhat": {
+   "court": "https://jorhat.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jorhat",
+   "state": "Assam"
+  },
+  "Assam|Kamrup": {
+   "court": "https://kamrup.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kamrup",
+   "state": "Assam"
+  },
+  "Assam|Karbi Anglong": {
+   "court": "https://karbianglong.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Karbi Anglong",
+   "state": "Assam"
+  },
+  "Assam|Karimganj": {
+   "court": "https://karimganj.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Karimganj",
+   "state": "Assam"
+  },
+  "Assam|Kokrajhar": {
+   "court": "https://kokrajhar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kokrajhar",
+   "state": "Assam"
+  },
+  "Assam|Lakhimpur": {
+   "court": "https://lakhimpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Lakhimpur",
+   "state": "Assam"
+  },
+  "Assam|Majuli": {
+   "court": "https://majuli.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Majuli",
+   "state": "Assam"
+  },
+  "Assam|Morigaon": {
+   "court": "https://morigaon.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Morigaon",
+   "state": "Assam"
+  },
+  "Assam|Nagaon": {
+   "court": "https://nagaon.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nagaon",
+   "state": "Assam"
+  },
+  "Assam|Nalbari": {
+   "court": "https://nalbari.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nalbari",
+   "state": "Assam"
+  },
+  "Assam|Sivasagar": {
+   "court": "https://sivasagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sivasagar",
+   "state": "Assam"
+  },
+  "Assam|Sonitpur": {
+   "court": "https://sonitpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sonitpur",
+   "state": "Assam"
+  },
+  "Assam|Tinsukia": {
+   "court": "https://tinsukia.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Tinsukia",
+   "state": "Assam"
+  },
+  "Assam|Udalguri": {
+   "court": "https://udalguri.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Udalguri",
+   "state": "Assam"
+  },
+  "Assam|West Karbi Anglong": {
+   "court": "https://westkarbianglong.dcourts.gov.in/notice-category/recruitments/",
+   "district": "West Karbi Anglong",
+   "state": "Assam"
+  },
+  "Bihar|Araria": {
+   "court": "https://araria.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Araria",
+   "notice": "https://araria.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Arwal": {
+   "district": "Arwal",
+   "notice": "https://arwal.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Aurangabad": {
+   "court": "https://aurangabad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Aurangabad",
+   "state": "Bihar"
+  },
+  "Bihar|Banka": {
+   "court": "https://banka.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Banka",
+   "notice": "https://banka.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Begusarai": {
+   "court": "https://begusarai.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Begusarai",
+   "notice": "https://begusarai.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Bhagalpur": {
+   "court": "https://bhagalpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bhagalpur",
+   "notice": "https://bhagalpur.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Bhojpur": {
+   "court": "https://bhojpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bhojpur",
+   "notice": "https://bhojpur.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Buxar": {
+   "court": "https://buxar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Buxar",
+   "notice": "https://buxar.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Darbhanga": {
+   "court": "https://darbhanga.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Darbhanga",
+   "notice": "https://darbhanga.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|East Champaran (Motihari)": {
+   "district": "East Champaran (Motihari)",
+   "notice": "https://eastchamparan.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Gaya": {
+   "court": "https://gaya.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Gaya",
+   "notice": "https://gaya.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Gopalganj": {
+   "court": "https://gopalganj.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Gopalganj",
+   "notice": "https://gopalganj.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Jamui": {
+   "court": "https://jamui.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jamui",
+   "notice": "https://jamui.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Jehanabad": {
+   "court": "https://jehanabad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jehanabad",
+   "notice": "https://jehanabad.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Kaimur (Bhabua)": {
+   "district": "Kaimur (Bhabua)",
+   "notice": "https://kaimur.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Katihar": {
+   "court": "https://katihar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Katihar",
+   "notice": "https://katihar.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Khagaria": {
+   "court": "https://khagaria.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Khagaria",
+   "notice": "https://khagaria.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Kishanganj": {
+   "court": "https://kishanganj.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kishanganj",
+   "notice": "https://kishanganj.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Lakhisarai": {
+   "court": "https://lakhisarai.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Lakhisarai",
+   "notice": "https://lakhisarai.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Madhepura": {
+   "court": "https://madhepura.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Madhepura",
+   "notice": "https://madhepura.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Madhubani": {
+   "court": "https://madhubani.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Madhubani",
+   "notice": "https://madhubani.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Munger (Monghyr)": {
+   "court": "https://munger.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Munger (Monghyr)",
+   "notice": "https://munger.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Muzaffarpur": {
+   "court": "https://muzaffarpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Muzaffarpur",
+   "notice": "https://muzaffarpur.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Nalanda": {
+   "court": "https://nalanda.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nalanda",
+   "notice": "https://nalanda.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Nawada": {
+   "court": "https://nawada.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nawada",
+   "notice": "https://nawada.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Patna": {
+   "court": "https://patna.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Patna",
+   "notice": "https://patna.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Rohtas": {
+   "court": "https://rohtas.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Rohtas",
+   "notice": "https://rohtas.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Saharsa": {
+   "court": "https://saharsa.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Saharsa",
+   "notice": "https://saharsa.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Samastipur": {
+   "court": "https://samastipur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Samastipur",
+   "notice": "https://samastipur.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Saran": {
+   "court": "https://saran.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Saran",
+   "notice": "https://saran.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Sheikhpura": {
+   "court": "https://sheikhpura.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sheikhpura",
+   "notice": "https://sheikhpura.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Sheohar": {
+   "court": "https://sheohar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sheohar",
+   "notice": "https://sheohar.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Sitamarhi": {
+   "court": "https://sitamarhi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sitamarhi",
+   "notice": "https://sitamarhi.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Siwan": {
+   "court": "https://siwan.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Siwan",
+   "notice": "https://siwan.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Supaul": {
+   "court": "https://supaul.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Supaul",
+   "notice": "https://supaul.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|Vaishali": {
+   "court": "https://vaishali.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Vaishali",
+   "notice": "https://vaishali.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Bihar|West Champaran": {
+   "district": "West Champaran",
+   "notice": "https://westchamparan.nic.in/notice_category/recruitment/",
+   "state": "Bihar"
+  },
+  "Chandigarh|Chandigarh": {
+   "court": "https://chandigarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Chandigarh",
+   "state": "Chandigarh"
+  },
+  "Chhattisgarh|Balod": {
+   "court": "https://balod.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Balod",
+   "notice": "https://balod.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Baloda Bazar": {
+   "court": "https://balodabazar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Baloda Bazar",
+   "notice": "https://balodabazar.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Balrampur": {
+   "court": "https://balrampur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Balrampur",
+   "notice": "https://balrampur.nic.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Bastar": {
+   "court": "https://bastar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bastar",
+   "notice": "https://bastar.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Bemetara": {
+   "court": "https://bemetara.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bemetara",
+   "notice": "https://bemetara.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Bijapur": {
+   "district": "Bijapur",
+   "notice": "https://bijapur.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Bilaspur": {
+   "court": "https://bilaspur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bilaspur",
+   "notice": "https://bilaspur.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Dantewada (South Bastar)": {
+   "court": "https://dantewada.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dantewada (South Bastar)",
+   "notice": "https://dantewada.nic.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Dhamtari": {
+   "court": "https://dhamtari.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dhamtari",
+   "notice": "https://dhamtari.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Durg": {
+   "court": "https://durg.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Durg",
+   "notice": "https://durg.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Janjgir-Champa": {
+   "district": "Janjgir-Champa",
+   "notice": "https://janjgir-champa.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Jashpur": {
+   "court": "https://jashpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jashpur",
+   "notice": "https://jashpur.nic.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Kabirdham (Kawardha)": {
+   "court": "https://kabirdham.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kabirdham (Kawardha)",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Kanker (North Bastar)": {
+   "court": "https://kanker.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kanker (North Bastar)",
+   "notice": "https://kanker.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Kondagaon": {
+   "court": "https://kondagaon.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kondagaon",
+   "notice": "https://kondagaon.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Korba": {
+   "court": "https://korba.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Korba",
+   "notice": "https://korba.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Korea (Koriya)": {
+   "court": "https://korea.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Korea (Koriya)",
+   "notice": "https://korea.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Mahasamund": {
+   "court": "https://mahasamund.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mahasamund",
+   "notice": "https://mahasamund.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Mungeli": {
+   "court": "https://mungeli.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mungeli",
+   "notice": "https://mungeli.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Narayanpur": {
+   "district": "Narayanpur",
+   "notice": "https://narayanpur.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Raigarh": {
+   "court": "https://raigarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Raigarh",
+   "notice": "https://raigarh.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Raipur": {
+   "court": "https://raipur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Raipur",
+   "notice": "https://raipur.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Rajnandgaon": {
+   "court": "https://rajnandgaon.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Rajnandgaon",
+   "notice": "https://rajnandgaon.nic.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Sukma": {
+   "district": "Sukma",
+   "notice": "https://sukma.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Surajpur": {
+   "court": "https://surajpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Surajpur",
+   "notice": "https://surajpur.nic.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Chhattisgarh|Surguja": {
+   "court": "https://surguja.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Surguja",
+   "notice": "https://surguja.gov.in/notice_category/recruitment/",
+   "state": "Chhattisgarh"
+  },
+  "Dadra and Nagar Haveli and Daman and Diu|Daman": {
+   "court": "https://daman.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Daman",
+   "state": "Dadra and Nagar Haveli and Daman and Diu"
+  },
+  "Dadra and Nagar Haveli and Daman and Diu|Diu": {
+   "court": "https://diu.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Diu",
+   "state": "Dadra and Nagar Haveli and Daman and Diu"
+  },
+  "Delhi|Central Delhi": {
+   "court": "https://centraldelhi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Central Delhi",
+   "state": "Delhi"
+  },
+  "Delhi|East Delhi": {
+   "court": "https://eastdelhi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "East Delhi",
+   "state": "Delhi"
+  },
+  "Delhi|New Delhi": {
+   "court": "https://newdelhi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "New Delhi",
+   "state": "Delhi"
+  },
+  "Delhi|North Delhi": {
+   "court": "https://northdelhi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "North Delhi",
+   "state": "Delhi"
+  },
+  "Delhi|Shahdara": {
+   "court": "https://shahdara.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Shahdara",
+   "state": "Delhi"
+  },
+  "Delhi|South Delhi": {
+   "court": "https://southdelhi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "South Delhi",
+   "state": "Delhi"
+  },
+  "Delhi|South East Delhi": {
+   "court": "https://southeastdelhi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "South East Delhi",
+   "state": "Delhi"
+  },
+  "Delhi|South West Delhi": {
+   "court": "https://southwestdelhi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "South West Delhi",
+   "state": "Delhi"
+  },
+  "Delhi|West Delhi": {
+   "court": "https://westdelhi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "West Delhi",
+   "state": "Delhi"
+  },
+  "Goa|North Goa": {
+   "district": "North Goa",
+   "notice": "https://northgoa.gov.in/notice_category/recruitment/",
+   "state": "Goa"
+  },
+  "Goa|South Goa": {
+   "district": "South Goa",
+   "notice": "https://southgoa.nic.in/notice_category/recruitment/",
+   "state": "Goa"
+  },
+  "Gujarat|Ahmedabad": {
+   "district": "Ahmedabad",
+   "notice": "https://ahmedabad.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Amreli": {
+   "court": "https://amreli.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Amreli",
+   "notice": "https://amreli.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Anand": {
+   "court": "https://anand.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Anand",
+   "notice": "https://anand.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Aravalli": {
+   "court": "https://aravalli.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Aravalli",
+   "state": "Gujarat"
+  },
+  "Gujarat|Banaskantha (Palanpur)": {
+   "court": "https://banaskantha.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Banaskantha (Palanpur)",
+   "state": "Gujarat"
+  },
+  "Gujarat|Bharuch": {
+   "court": "https://bharuch.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bharuch",
+   "notice": "https://bharuch.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Bhavnagar": {
+   "court": "https://bhavnagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bhavnagar",
+   "state": "Gujarat"
+  },
+  "Gujarat|Botad": {
+   "court": "https://botad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Botad",
+   "notice": "https://botad.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Chhota Udepur": {
+   "court": "https://chhotaudepur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Chhota Udepur",
+   "notice": "https://chhotaudepur.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Dahod": {
+   "court": "https://dahod.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dahod",
+   "notice": "https://dahod.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Dangs (Ahwa)": {
+   "district": "Dangs (Ahwa)",
+   "notice": "https://dangs.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Gandhinagar": {
+   "court": "https://gandhinagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Gandhinagar",
+   "state": "Gujarat"
+  },
+  "Gujarat|Gir Somnath": {
+   "court": "https://girsomnath.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Gir Somnath",
+   "state": "Gujarat"
+  },
+  "Gujarat|Jamnagar": {
+   "court": "https://jamnagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jamnagar",
+   "state": "Gujarat"
+  },
+  "Gujarat|Junagadh": {
+   "court": "https://junagadh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Junagadh",
+   "notice": "https://junagadh.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Kachchh": {
+   "court": "https://kachchh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kachchh",
+   "notice": "https://kachchh.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Kheda (Nadiad)": {
+   "court": "https://kheda.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kheda (Nadiad)",
+   "notice": "https://kheda.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Mahisagar": {
+   "court": "https://mahisagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mahisagar",
+   "notice": "https://mahisagar.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Morbi": {
+   "court": "https://morbi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Morbi",
+   "notice": "https://morbi.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Narmada (Rajpipla)": {
+   "court": "https://narmada.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Narmada (Rajpipla)",
+   "notice": "https://narmada.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Navsari": {
+   "court": "https://navsari.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Navsari",
+   "notice": "https://navsari.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Patan": {
+   "court": "https://patan.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Patan",
+   "notice": "https://patan.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Porbandar": {
+   "court": "https://porbandar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Porbandar",
+   "notice": "https://porbandar.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Rajkot": {
+   "court": "https://rajkot.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Rajkot",
+   "notice": "https://rajkot.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Sabarkantha (Himmatnagar)": {
+   "court": "https://sabarkantha.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sabarkantha (Himmatnagar)",
+   "notice": "https://sabarkantha.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Surat": {
+   "court": "https://surat.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Surat",
+   "notice": "https://surat.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Surendranagar": {
+   "court": "https://surendranagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Surendranagar",
+   "notice": "https://surendranagar.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Tapi (Vyara)": {
+   "court": "https://tapi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Tapi (Vyara)",
+   "notice": "https://tapi.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Gujarat|Vadodara": {
+   "court": "https://vadodara.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Vadodara",
+   "state": "Gujarat"
+  },
+  "Gujarat|Valsad": {
+   "court": "https://valsad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Valsad",
+   "notice": "https://valsad.nic.in/notice_category/recruitment/",
+   "state": "Gujarat"
+  },
+  "Haryana|Ambala": {
+   "court": "https://ambala.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ambala",
+   "state": "Haryana"
+  },
+  "Haryana|Bhiwani": {
+   "court": "https://bhiwani.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bhiwani",
+   "notice": "https://bhiwani.gov.in/notice_category/recruitment/",
+   "state": "Haryana"
+  },
+  "Haryana|Charkhi Dadri": {
+   "court": "https://charkhidadri.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Charkhi Dadri",
+   "notice": "https://charkhidadri.nic.in/notice_category/recruitment/",
+   "state": "Haryana"
+  },
+  "Haryana|Faridabad": {
+   "court": "https://faridabad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Faridabad",
+   "notice": "https://faridabad.nic.in/notice_category/recruitment/",
+   "state": "Haryana"
+  },
+  "Haryana|Fatehabad": {
+   "court": "https://fatehabad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Fatehabad",
+   "state": "Haryana"
+  },
+  "Haryana|Hisar": {
+   "court": "https://hisar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Hisar",
+   "notice": "https://hisar.nic.in/notice_category/recruitment/",
+   "state": "Haryana"
+  },
+  "Haryana|Jhajjar": {
+   "court": "https://jhajjar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jhajjar",
+   "notice": "https://jhajjar.nic.in/notice_category/recruitment/",
+   "state": "Haryana"
+  },
+  "Haryana|Jind": {
+   "court": "https://jind.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jind",
+   "notice": "https://jind.nic.in/notice_category/recruitment/",
+   "state": "Haryana"
+  },
+  "Haryana|Kaithal": {
+   "court": "https://kaithal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kaithal",
+   "notice": "https://kaithal.nic.in/notice_category/recruitment/",
+   "state": "Haryana"
+  },
+  "Haryana|Karnal": {
+   "court": "https://karnal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Karnal",
+   "notice": "https://karnal.gov.in/notice_category/recruitment/",
+   "state": "Haryana"
+  },
+  "Haryana|Kurukshetra": {
+   "court": "https://kurukshetra.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kurukshetra",
+   "state": "Haryana"
+  },
+  "Haryana|Mahendragarh": {
+   "district": "Mahendragarh",
+   "notice": "https://mahendragarh.nic.in/notice_category/recruitment/",
+   "state": "Haryana"
+  },
+  "Haryana|Palwal": {
+   "court": "https://palwal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Palwal",
+   "notice": "https://palwal.gov.in/notice_category/recruitment/",
+   "state": "Haryana"
+  },
+  "Haryana|Panchkula": {
+   "court": "https://panchkula.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Panchkula",
+   "notice": "https://panchkula.nic.in/notice_category/recruitment/",
+   "state": "Haryana"
+  },
+  "Haryana|Panipat": {
+   "court": "https://panipat.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Panipat",
+   "notice": "https://panipat.gov.in/notice_category/recruitment/",
+   "state": "Haryana"
+  },
+  "Haryana|Rewari": {
+   "court": "https://rewari.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Rewari",
+   "notice": "https://rewari.gov.in/notice_category/recruitment/",
+   "state": "Haryana"
+  },
+  "Haryana|Rohtak": {
+   "court": "https://rohtak.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Rohtak",
+   "notice": "https://rohtak.gov.in/notice_category/recruitment/",
+   "state": "Haryana"
+  },
+  "Haryana|Sirsa": {
+   "court": "https://sirsa.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sirsa",
+   "notice": "https://sirsa.gov.in/notice_category/recruitment/",
+   "state": "Haryana"
+  },
+  "Haryana|Yamunanagar": {
+   "court": "https://yamunanagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Yamunanagar",
+   "state": "Haryana"
+  },
+  "Himachal Pradesh|Bilaspur": {
+   "court": "https://bilaspur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bilaspur",
+   "notice": "https://bilaspur.gov.in/notice_category/recruitment/",
+   "state": "Himachal Pradesh"
+  },
+  "Himachal Pradesh|Chamba": {
+   "court": "https://chamba.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Chamba",
+   "state": "Himachal Pradesh"
+  },
+  "Himachal Pradesh|Hamirpur": {
+   "court": "https://hamirpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Hamirpur",
+   "notice": "https://hamirpur.nic.in/notice_category/recruitment/",
+   "state": "Himachal Pradesh"
+  },
+  "Himachal Pradesh|Kangra": {
+   "court": "https://kangra.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kangra",
+   "state": "Himachal Pradesh"
+  },
+  "Himachal Pradesh|Kinnaur": {
+   "court": "https://kinnaur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kinnaur",
+   "state": "Himachal Pradesh"
+  },
+  "Himachal Pradesh|Kullu": {
+   "court": "https://kullu.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kullu",
+   "state": "Himachal Pradesh"
+  },
+  "Himachal Pradesh|Mandi": {
+   "court": "https://mandi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mandi",
+   "state": "Himachal Pradesh"
+  },
+  "Himachal Pradesh|Shimla": {
+   "court": "https://shimla.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Shimla",
+   "state": "Himachal Pradesh"
+  },
+  "Himachal Pradesh|Sirmaur (Sirmour)": {
+   "court": "https://sirmaur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sirmaur (Sirmour)",
+   "state": "Himachal Pradesh"
+  },
+  "Himachal Pradesh|Solan": {
+   "court": "https://solan.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Solan",
+   "state": "Himachal Pradesh"
+  },
+  "Himachal Pradesh|Una": {
+   "court": "https://una.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Una",
+   "state": "Himachal Pradesh"
+  },
+  "Jammu and Kashmir|Anantnag": {
+   "court": "https://anantnag.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Anantnag",
+   "notice": "https://anantnag.nic.in/notice_category/recruitment/",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Bandipore": {
+   "district": "Bandipore",
+   "notice": "https://bandipore.nic.in/notice_category/recruitment/",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Baramulla": {
+   "court": "https://baramulla.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Baramulla",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Budgam": {
+   "court": "https://budgam.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Budgam",
+   "notice": "https://budgam.nic.in/notice_category/recruitment/",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Doda": {
+   "district": "Doda",
+   "notice": "https://doda.nic.in/notice_category/recruitment/",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Ganderbal": {
+   "court": "https://ganderbal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ganderbal",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Jammu": {
+   "court": "https://jammu.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jammu",
+   "notice": "https://jammu.nic.in/notice_category/recruitment/",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Kargil": {
+   "court": "https://kargil.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kargil",
+   "notice": "https://kargil.nic.in/notice_category/recruitment/",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Kathua": {
+   "court": "https://kathua.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kathua",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Kishtwar": {
+   "court": "https://kishtwar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kishtwar",
+   "notice": "https://kishtwar.nic.in/notice_category/recruitment/",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Kulgam": {
+   "court": "https://kulgam.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kulgam",
+   "notice": "https://kulgam.nic.in/notice_category/recruitment/",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Kupwara": {
+   "court": "https://kupwara.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kupwara",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Leh": {
+   "court": "https://leh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Leh",
+   "notice": "https://leh.nic.in/notice_category/recruitment/",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Poonch": {
+   "court": "https://poonch.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Poonch",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Pulwama": {
+   "district": "Pulwama",
+   "notice": "https://pulwama.nic.in/notice_category/recruitment/",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Rajouri": {
+   "court": "https://rajouri.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Rajouri",
+   "notice": "https://rajouri.nic.in/notice_category/recruitment/",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Ramban": {
+   "court": "https://ramban.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ramban",
+   "notice": "https://ramban.gov.in/notice_category/recruitment/",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Reasi": {
+   "court": "https://reasi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Reasi",
+   "notice": "https://reasi.nic.in/notice_category/recruitment/",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Samba": {
+   "court": "https://samba.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Samba",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Shopian": {
+   "court": "https://shopian.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Shopian",
+   "notice": "https://shopian.nic.in/notice_category/recruitment/",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Srinagar": {
+   "court": "https://srinagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Srinagar",
+   "notice": "https://srinagar.nic.in/notice_category/recruitment/",
+   "state": "Jammu and Kashmir"
+  },
+  "Jammu and Kashmir|Udhampur": {
+   "court": "https://udhampur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Udhampur",
+   "notice": "https://udhampur.nic.in/notice_category/recruitment/",
+   "state": "Jammu and Kashmir"
+  },
+  "Jharkhand|Bokaro": {
+   "court": "https://bokaro.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bokaro",
+   "notice": "https://bokaro.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Chatra": {
+   "court": "https://chatra.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Chatra",
+   "notice": "https://chatra.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Deoghar": {
+   "court": "https://deoghar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Deoghar",
+   "notice": "https://deoghar.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Dhanbad": {
+   "court": "https://dhanbad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dhanbad",
+   "notice": "https://dhanbad.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Dumka": {
+   "court": "https://dumka.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dumka",
+   "notice": "https://dumka.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Garhwa": {
+   "court": "https://garhwa.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Garhwa",
+   "notice": "https://garhwa.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Giridih": {
+   "court": "https://giridih.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Giridih",
+   "notice": "https://giridih.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Godda": {
+   "court": "https://godda.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Godda",
+   "notice": "https://godda.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Gumla": {
+   "court": "https://gumla.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Gumla",
+   "notice": "https://gumla.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Hazaribag": {
+   "court": "https://hazaribag.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Hazaribag",
+   "notice": "https://hazaribag.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Jamtara": {
+   "court": "https://jamtara.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jamtara",
+   "notice": "https://jamtara.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Khunti": {
+   "court": "https://khunti.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Khunti",
+   "notice": "https://khunti.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Koderma": {
+   "court": "https://koderma.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Koderma",
+   "notice": "https://koderma.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Latehar": {
+   "court": "https://latehar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Latehar",
+   "notice": "https://latehar.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Lohardaga": {
+   "court": "https://lohardaga.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Lohardaga",
+   "notice": "https://lohardaga.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Pakur": {
+   "court": "https://pakur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Pakur",
+   "notice": "https://pakur.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Palamu": {
+   "court": "https://palamu.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Palamu",
+   "notice": "https://palamu.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Ramgarh": {
+   "court": "https://ramgarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ramgarh",
+   "notice": "https://ramgarh.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Ranchi": {
+   "court": "https://ranchi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ranchi",
+   "notice": "https://ranchi.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Sahibganj": {
+   "court": "https://sahibganj.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sahibganj",
+   "notice": "https://sahibganj.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Jharkhand|Simdega": {
+   "court": "https://simdega.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Simdega",
+   "notice": "https://simdega.nic.in/notice_category/recruitment/",
+   "state": "Jharkhand"
+  },
+  "Karnataka|Bagalkot": {
+   "court": "https://bagalkot.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bagalkot",
+   "state": "Karnataka"
+  },
+  "Karnataka|Ballari (Bellary)": {
+   "court": "https://ballari.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ballari (Bellary)",
+   "notice": "https://ballari.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Belagavi (Belgaum)": {
+   "court": "https://belagavi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Belagavi (Belgaum)",
+   "state": "Karnataka"
+  },
+  "Karnataka|Bengaluru (Bangalore) Rural": {
+   "court": "https://bengalururural.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bengaluru (Bangalore) Rural",
+   "state": "Karnataka"
+  },
+  "Karnataka|Bengaluru (Bangalore) Urban": {
+   "district": "Bengaluru (Bangalore) Urban",
+   "notice": "https://bengaluruurban.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Bidar": {
+   "court": "https://bidar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bidar",
+   "notice": "https://bidar.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Chikkamagaluru (Chikmagalur)": {
+   "court": "https://chikkamagaluru.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Chikkamagaluru (Chikmagalur)",
+   "notice": "https://chikkamagaluru.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Chitradurga": {
+   "court": "https://chitradurga.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Chitradurga",
+   "notice": "https://chitradurga.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Dharwad": {
+   "court": "https://dharwad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dharwad",
+   "notice": "https://dharwad.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Gadag": {
+   "court": "https://gadag.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Gadag",
+   "state": "Karnataka"
+  },
+  "Karnataka|Hassan": {
+   "court": "https://hassan.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Hassan",
+   "notice": "https://hassan.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Haveri": {
+   "court": "https://haveri.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Haveri",
+   "notice": "https://haveri.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Kalaburagi (Gulbarga)": {
+   "court": "https://kalaburagi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kalaburagi (Gulbarga)",
+   "notice": "https://kalaburagi.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Kodagu": {
+   "court": "https://kodagu.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kodagu",
+   "notice": "https://kodagu.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Kolar": {
+   "court": "https://kolar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kolar",
+   "state": "Karnataka"
+  },
+  "Karnataka|Koppal": {
+   "court": "https://koppal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Koppal",
+   "notice": "https://koppal.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Mandya": {
+   "court": "https://mandya.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mandya",
+   "notice": "https://mandya.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Mysuru (Mysore)": {
+   "court": "https://mysuru.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mysuru (Mysore)",
+   "state": "Karnataka"
+  },
+  "Karnataka|Raichur": {
+   "court": "https://raichur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Raichur",
+   "notice": "https://raichur.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Ramanagara": {
+   "court": "https://ramanagara.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ramanagara",
+   "state": "Karnataka"
+  },
+  "Karnataka|Shivamogga (Shimoga)": {
+   "court": "https://shivamogga.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Shivamogga (Shimoga)",
+   "notice": "https://shivamogga.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Tumakuru (Tumkur)": {
+   "court": "https://tumakuru.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Tumakuru (Tumkur)",
+   "state": "Karnataka"
+  },
+  "Karnataka|Udupi": {
+   "court": "https://udupi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Udupi",
+   "notice": "https://udupi.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Uttara Kannada (Karwar)": {
+   "court": "https://uttarakannada.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Uttara Kannada (Karwar)",
+   "notice": "https://uttarakannada.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Vijayapura (Bijapur)": {
+   "court": "https://vijayapura.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Vijayapura (Bijapur)",
+   "notice": "https://vijayapura.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Karnataka|Yadgir": {
+   "court": "https://yadgir.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Yadgir",
+   "notice": "https://yadgir.nic.in/notice_category/recruitment/",
+   "state": "Karnataka"
+  },
+  "Kerala|Alappuzha": {
+   "court": "https://alappuzha.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Alappuzha",
+   "notice": "https://alappuzha.nic.in/notice_category/recruitment/",
+   "state": "Kerala"
+  },
+  "Kerala|Ernakulam": {
+   "court": "https://ernakulam.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ernakulam",
+   "state": "Kerala"
+  },
+  "Kerala|Idukki": {
+   "court": "https://idukki.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Idukki",
+   "state": "Kerala"
+  },
+  "Kerala|Kannur": {
+   "court": "https://kannur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kannur",
+   "notice": "https://kannur.nic.in/notice_category/recruitment/",
+   "state": "Kerala"
+  },
+  "Kerala|Kasaragod": {
+   "court": "https://kasaragod.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kasaragod",
+   "state": "Kerala"
+  },
+  "Kerala|Kollam": {
+   "court": "https://kollam.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kollam",
+   "notice": "https://kollam.nic.in/notice_category/recruitment/",
+   "state": "Kerala"
+  },
+  "Kerala|Kottayam": {
+   "court": "https://kottayam.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kottayam",
+   "notice": "https://kottayam.nic.in/notice_category/recruitment/",
+   "state": "Kerala"
+  },
+  "Kerala|Kozhikode": {
+   "court": "https://kozhikode.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kozhikode",
+   "notice": "https://kozhikode.nic.in/notice_category/recruitment/",
+   "state": "Kerala"
+  },
+  "Kerala|Malappuram": {
+   "court": "https://malappuram.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Malappuram",
+   "notice": "https://malappuram.nic.in/notice_category/recruitment/",
+   "state": "Kerala"
+  },
+  "Kerala|Palakkad": {
+   "district": "Palakkad",
+   "notice": "https://palakkad.nic.in/notice_category/recruitment/",
+   "state": "Kerala"
+  },
+  "Kerala|Pathanamthitta": {
+   "court": "https://pathanamthitta.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Pathanamthitta",
+   "state": "Kerala"
+  },
+  "Kerala|Thrissur": {
+   "court": "https://thrissur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Thrissur",
+   "state": "Kerala"
+  },
+  "Kerala|Wayanad": {
+   "district": "Wayanad",
+   "notice": "https://wayanad.gov.in/notice_category/recruitment/",
+   "state": "Kerala"
+  },
+  "Ladakh|Kargil": {
+   "court": "https://kargil.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kargil",
+   "notice": "https://kargil.nic.in/notice_category/recruitment/",
+   "state": "Ladakh"
+  },
+  "Ladakh|Leh": {
+   "court": "https://leh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Leh",
+   "notice": "https://leh.nic.in/notice_category/recruitment/",
+   "state": "Ladakh"
+  },
+  "Lakshadweep|Kavaratti": {
+   "court": "https://kavaratti.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kavaratti",
+   "state": "Lakshadweep"
+  },
+  "Madhya Pradesh|Agar Malwa": {
+   "district": "Agar Malwa",
+   "notice": "https://agarmalwa.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Alirajpur": {
+   "court": "https://alirajpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Alirajpur",
+   "notice": "https://alirajpur.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Anuppur": {
+   "court": "https://anuppur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Anuppur",
+   "notice": "https://anuppur.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Ashoknagar": {
+   "court": "https://ashoknagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ashoknagar",
+   "notice": "https://ashoknagar.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Balaghat": {
+   "court": "https://balaghat.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Balaghat",
+   "notice": "https://balaghat.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Barwani": {
+   "court": "https://barwani.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Barwani",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Betul": {
+   "court": "https://betul.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Betul",
+   "notice": "https://betul.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Bhind": {
+   "court": "https://bhind.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bhind",
+   "notice": "https://bhind.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Bhopal": {
+   "court": "https://bhopal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bhopal",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Burhanpur": {
+   "court": "https://burhanpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Burhanpur",
+   "notice": "https://burhanpur.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Chhatarpur": {
+   "court": "https://chhatarpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Chhatarpur",
+   "notice": "https://chhatarpur.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Chhindwara": {
+   "court": "https://chhindwara.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Chhindwara",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Damoh": {
+   "court": "https://damoh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Damoh",
+   "notice": "https://damoh.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Datia": {
+   "court": "https://datia.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Datia",
+   "notice": "https://datia.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Dewas": {
+   "court": "https://dewas.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dewas",
+   "notice": "https://dewas.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Dhar": {
+   "court": "https://dhar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dhar",
+   "notice": "https://dhar.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Dindori": {
+   "court": "https://dindori.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dindori",
+   "notice": "https://dindori.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Guna": {
+   "court": "https://guna.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Guna",
+   "notice": "https://guna.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Gwalior": {
+   "district": "Gwalior",
+   "notice": "https://gwalior.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Harda": {
+   "court": "https://harda.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Harda",
+   "notice": "https://harda.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Indore": {
+   "court": "https://indore.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Indore",
+   "notice": "https://indore.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Jabalpur": {
+   "court": "https://jabalpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jabalpur",
+   "notice": "https://jabalpur.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Jhabua": {
+   "court": "https://jhabua.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jhabua",
+   "notice": "https://jhabua.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Katni": {
+   "court": "https://katni.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Katni",
+   "notice": "https://katni.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Khandwa": {
+   "court": "https://khandwa.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Khandwa",
+   "notice": "https://khandwa.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Khargone": {
+   "district": "Khargone",
+   "notice": "https://khargone.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Mandla": {
+   "court": "https://mandla.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mandla",
+   "notice": "https://mandla.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Mandsaur": {
+   "court": "https://mandsaur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mandsaur",
+   "notice": "https://mandsaur.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Morena": {
+   "court": "https://morena.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Morena",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Narsinghpur": {
+   "court": "https://narsinghpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Narsinghpur",
+   "notice": "https://narsinghpur.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Neemuch": {
+   "court": "https://neemuch.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Neemuch",
+   "notice": "https://neemuch.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Panna": {
+   "court": "https://panna.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Panna",
+   "notice": "https://panna.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Raisen": {
+   "court": "https://raisen.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Raisen",
+   "notice": "https://raisen.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Rajgarh": {
+   "court": "https://rajgarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Rajgarh",
+   "notice": "https://rajgarh.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Ratlam": {
+   "court": "https://ratlam.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ratlam",
+   "notice": "https://ratlam.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Rewa": {
+   "court": "https://rewa.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Rewa",
+   "notice": "https://rewa.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Sagar": {
+   "court": "https://sagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sagar",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Satna": {
+   "court": "https://satna.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Satna",
+   "notice": "https://satna.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Sehore": {
+   "court": "https://sehore.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sehore",
+   "notice": "https://sehore.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Seoni": {
+   "court": "https://seoni.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Seoni",
+   "notice": "https://seoni.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Shahdol": {
+   "court": "https://shahdol.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Shahdol",
+   "notice": "https://shahdol.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Shajapur": {
+   "court": "https://shajapur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Shajapur",
+   "notice": "https://shajapur.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Sheopur": {
+   "court": "https://sheopur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sheopur",
+   "notice": "https://sheopur.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Shivpuri": {
+   "court": "https://shivpuri.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Shivpuri",
+   "notice": "https://shivpuri.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Sidhi": {
+   "court": "https://sidhi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sidhi",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Singrauli": {
+   "court": "https://singrauli.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Singrauli",
+   "notice": "https://singrauli.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Tikamgarh": {
+   "court": "https://tikamgarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Tikamgarh",
+   "notice": "https://tikamgarh.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Ujjain": {
+   "court": "https://ujjain.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ujjain",
+   "notice": "https://ujjain.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Umaria": {
+   "court": "https://umaria.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Umaria",
+   "notice": "https://umaria.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Madhya Pradesh|Vidisha": {
+   "court": "https://vidisha.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Vidisha",
+   "notice": "https://vidisha.nic.in/notice_category/recruitment/",
+   "state": "Madhya Pradesh"
+  },
+  "Maharashtra|Ahmednagar": {
+   "court": "https://ahmednagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ahmednagar",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Akola": {
+   "court": "https://akola.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Akola",
+   "notice": "https://akola.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Amravati": {
+   "court": "https://amravati.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Amravati",
+   "notice": "https://amravati.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Aurangabad": {
+   "court": "https://aurangabad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Aurangabad",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Beed": {
+   "court": "https://beed.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Beed",
+   "notice": "https://beed.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Bhandara": {
+   "court": "https://bhandara.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bhandara",
+   "notice": "https://bhandara.nic.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Buldhana": {
+   "district": "Buldhana",
+   "notice": "https://buldhana.nic.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Chandrapur": {
+   "court": "https://chandrapur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Chandrapur",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Dhule": {
+   "court": "https://dhule.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dhule",
+   "notice": "https://dhule.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Gadchiroli": {
+   "court": "https://gadchiroli.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Gadchiroli",
+   "notice": "https://gadchiroli.nic.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Gondia": {
+   "court": "https://gondia.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Gondia",
+   "notice": "https://gondia.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Hingoli": {
+   "district": "Hingoli",
+   "notice": "https://hingoli.nic.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Jalgaon": {
+   "court": "https://jalgaon.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jalgaon",
+   "notice": "https://jalgaon.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Jalna": {
+   "court": "https://jalna.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jalna",
+   "notice": "https://jalna.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Kolhapur": {
+   "court": "https://kolhapur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kolhapur",
+   "notice": "https://kolhapur.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Latur": {
+   "court": "https://latur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Latur",
+   "notice": "https://latur.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Mumbai City": {
+   "district": "Mumbai City",
+   "notice": "https://mumbaicity.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Mumbai Suburban": {
+   "district": "Mumbai Suburban",
+   "notice": "https://mumbaisuburban.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Nagpur": {
+   "court": "https://nagpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nagpur",
+   "notice": "https://nagpur.nic.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Nanded": {
+   "court": "https://nanded.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nanded",
+   "notice": "https://nanded.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Nandurbar": {
+   "court": "https://nandurbar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nandurbar",
+   "notice": "https://nandurbar.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Nashik": {
+   "court": "https://nashik.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nashik",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Osmanabad": {
+   "court": "https://osmanabad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Osmanabad",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Palghar": {
+   "district": "Palghar",
+   "notice": "https://palghar.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Parbhani": {
+   "court": "https://parbhani.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Parbhani",
+   "notice": "https://parbhani.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Pune": {
+   "district": "Pune",
+   "notice": "https://pune.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Raigad": {
+   "court": "https://raigad.dcourts.gov.in/online-recruitment/",
+   "district": "Raigad",
+   "notice": "https://raigad.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Ratnagiri": {
+   "district": "Ratnagiri",
+   "notice": "https://ratnagiri.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Sangli": {
+   "court": "https://sangli.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sangli",
+   "notice": "https://sangli.nic.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Satara": {
+   "court": "https://satara.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Satara",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Sindhudurg": {
+   "court": "https://sindhudurg.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sindhudurg",
+   "notice": "https://sindhudurg.nic.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Solapur": {
+   "court": "https://solapur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Solapur",
+   "notice": "https://solapur.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Thane": {
+   "court": "https://thane.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Thane",
+   "notice": "https://thane.nic.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Wardha": {
+   "court": "https://wardha.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Wardha",
+   "notice": "https://wardha.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Washim": {
+   "court": "https://washim.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Washim",
+   "notice": "https://washim.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Maharashtra|Yavatmal": {
+   "court": "https://yavatmal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Yavatmal",
+   "notice": "https://yavatmal.gov.in/notice_category/recruitment/",
+   "state": "Maharashtra"
+  },
+  "Manipur|Bishnupur": {
+   "court": "https://bishnupur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bishnupur",
+   "notice": "https://bishnupur.nic.in/notice_category/recruitment/",
+   "state": "Manipur"
+  },
+  "Manipur|Chandel": {
+   "district": "Chandel",
+   "notice": "https://chandel.nic.in/notice_category/recruitment/",
+   "state": "Manipur"
+  },
+  "Manipur|Churachandpur": {
+   "court": "https://churachandpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Churachandpur",
+   "notice": "https://churachandpur.nic.in/notice_category/recruitment/",
+   "state": "Manipur"
+  },
+  "Manipur|Imphal East": {
+   "court": "https://imphaleast.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Imphal East",
+   "state": "Manipur"
+  },
+  "Manipur|Imphal West": {
+   "court": "https://imphalwest.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Imphal West",
+   "notice": "https://imphalwest.nic.in/notice_category/recruitment/",
+   "state": "Manipur"
+  },
+  "Manipur|Jiribam": {
+   "district": "Jiribam",
+   "notice": "https://jiribam.nic.in/notice_category/recruitment/",
+   "state": "Manipur"
+  },
+  "Manipur|Kakching": {
+   "district": "Kakching",
+   "notice": "https://kakching.nic.in/notice_category/recruitment/",
+   "state": "Manipur"
+  },
+  "Manipur|Kamjong": {
+   "district": "Kamjong",
+   "notice": "https://kamjong.nic.in/notice_category/recruitment/",
+   "state": "Manipur"
+  },
+  "Manipur|Kangpokpi": {
+   "district": "Kangpokpi",
+   "notice": "https://kangpokpi.nic.in/notice_category/recruitment/",
+   "state": "Manipur"
+  },
+  "Manipur|Noney": {
+   "district": "Noney",
+   "notice": "https://noney.nic.in/notice_category/recruitment/",
+   "state": "Manipur"
+  },
+  "Manipur|Pherzawl": {
+   "district": "Pherzawl",
+   "notice": "https://pherzawl.nic.in/notice_category/recruitment/",
+   "state": "Manipur"
+  },
+  "Manipur|Senapati": {
+   "court": "https://senapati.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Senapati",
+   "notice": "https://senapati.nic.in/notice_category/recruitment/",
+   "state": "Manipur"
+  },
+  "Manipur|Tamenglong": {
+   "court": "https://tamenglong.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Tamenglong",
+   "notice": "https://tamenglong.nic.in/notice_category/recruitment/",
+   "state": "Manipur"
+  },
+  "Manipur|Tengnoupal": {
+   "district": "Tengnoupal",
+   "notice": "https://tengnoupal.nic.in/notice_category/recruitment/",
+   "state": "Manipur"
+  },
+  "Manipur|Thoubal": {
+   "court": "https://thoubal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Thoubal",
+   "notice": "https://thoubal.nic.in/notice_category/recruitment/",
+   "state": "Manipur"
+  },
+  "Manipur|Ukhrul": {
+   "court": "https://ukhrul.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ukhrul",
+   "notice": "https://ukhrul.nic.in/notice_category/recruitment/",
+   "state": "Manipur"
+  },
+  "Meghalaya|East Garo Hills": {
+   "district": "East Garo Hills",
+   "notice": "https://eastgarohills.gov.in/notice_category/recruitment/",
+   "state": "Meghalaya"
+  },
+  "Meghalaya|East Jaintia Hills": {
+   "district": "East Jaintia Hills",
+   "notice": "https://eastjaintiahills.nic.in/notice_category/recruitment/",
+   "state": "Meghalaya"
+  },
+  "Meghalaya|East Khasi Hills": {
+   "district": "East Khasi Hills",
+   "notice": "https://eastkhasihills.nic.in/notice_category/recruitment/",
+   "state": "Meghalaya"
+  },
+  "Meghalaya|North Garo Hills": {
+   "district": "North Garo Hills",
+   "notice": "https://northgarohills.gov.in/notice_category/recruitment/",
+   "state": "Meghalaya"
+  },
+  "Meghalaya|Ri Bhoi": {
+   "district": "Ri Bhoi",
+   "notice": "https://ribhoi.nic.in/notice_category/recruitment/",
+   "state": "Meghalaya"
+  },
+  "Meghalaya|South Garo Hills": {
+   "district": "South Garo Hills",
+   "notice": "https://southgarohills.gov.in/notice_category/recruitment/",
+   "state": "Meghalaya"
+  },
+  "Meghalaya|South West Garo Hills": {
+   "district": "South West Garo Hills",
+   "notice": "https://southwestgarohills.gov.in/notice_category/recruitment/",
+   "state": "Meghalaya"
+  },
+  "Meghalaya|South West Khasi Hills": {
+   "district": "South West Khasi Hills",
+   "notice": "https://southwestkhasihills.nic.in/notice_category/recruitment/",
+   "state": "Meghalaya"
+  },
+  "Meghalaya|West Garo Hills": {
+   "district": "West Garo Hills",
+   "notice": "https://westgarohills.gov.in/notice_category/recruitment/",
+   "state": "Meghalaya"
+  },
+  "Meghalaya|West Jaintia Hills": {
+   "district": "West Jaintia Hills",
+   "notice": "https://westjaintiahills.nic.in/notice_category/recruitment/",
+   "state": "Meghalaya"
+  },
+  "Meghalaya|West Khasi Hills": {
+   "district": "West Khasi Hills",
+   "notice": "https://westkhasihills.gov.in/notice_category/recruitment/",
+   "state": "Meghalaya"
+  },
+  "Mizoram|Aizawl": {
+   "court": "https://aizawl.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Aizawl",
+   "state": "Mizoram"
+  },
+  "Mizoram|Champhai": {
+   "court": "https://champhai.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Champhai",
+   "state": "Mizoram"
+  },
+  "Mizoram|Kolasib": {
+   "court": "https://kolasib.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kolasib",
+   "state": "Mizoram"
+  },
+  "Mizoram|Lawngtlai": {
+   "court": "https://lawngtlai.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Lawngtlai",
+   "notice": "https://lawngtlai.nic.in/notice_category/recruitment/",
+   "state": "Mizoram"
+  },
+  "Mizoram|Lunglei": {
+   "court": "https://lunglei.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Lunglei",
+   "notice": "https://lunglei.nic.in/notice_category/recruitment/",
+   "state": "Mizoram"
+  },
+  "Mizoram|Mamit": {
+   "court": "https://mamit.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mamit",
+   "notice": "https://mamit.nic.in/notice_category/recruitment/",
+   "state": "Mizoram"
+  },
+  "Mizoram|Serchhip": {
+   "court": "https://serchhip.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Serchhip",
+   "state": "Mizoram"
+  },
+  "Nagaland|Dimapur": {
+   "court": "https://dimapur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dimapur",
+   "notice": "https://dimapur.nic.in/notice_category/recruitment/",
+   "state": "Nagaland"
+  },
+  "Nagaland|Kiphire": {
+   "district": "Kiphire",
+   "notice": "https://kiphire.nic.in/notice_category/recruitment/",
+   "state": "Nagaland"
+  },
+  "Nagaland|Kohima": {
+   "court": "https://kohima.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kohima",
+   "notice": "https://kohima.nic.in/notice_category/recruitment/",
+   "state": "Nagaland"
+  },
+  "Nagaland|Longleng": {
+   "court": "https://longleng.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Longleng",
+   "notice": "https://longleng.nic.in/notice_category/recruitment/",
+   "state": "Nagaland"
+  },
+  "Nagaland|Mokokchung": {
+   "court": "https://mokokchung.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mokokchung",
+   "notice": "https://mokokchung.nic.in/notice_category/recruitment/",
+   "state": "Nagaland"
+  },
+  "Nagaland|Mon": {
+   "court": "https://mon.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mon",
+   "notice": "https://mon.nic.in/notice_category/recruitment/",
+   "state": "Nagaland"
+  },
+  "Nagaland|Peren": {
+   "court": "https://peren.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Peren",
+   "state": "Nagaland"
+  },
+  "Nagaland|Phek": {
+   "court": "https://phek.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Phek",
+   "notice": "https://phek.nic.in/notice_category/recruitment/",
+   "state": "Nagaland"
+  },
+  "Nagaland|Tuensang": {
+   "court": "https://tuensang.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Tuensang",
+   "notice": "https://tuensang.nic.in/notice_category/recruitment/",
+   "state": "Nagaland"
+  },
+  "Nagaland|Wokha": {
+   "court": "https://wokha.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Wokha",
+   "notice": "https://wokha.nic.in/notice_category/recruitment/",
+   "state": "Nagaland"
+  },
+  "Nagaland|Zunheboto": {
+   "court": "https://zunheboto.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Zunheboto",
+   "notice": "https://zunheboto.nic.in/notice_category/recruitment/",
+   "state": "Nagaland"
+  },
+  "Odisha|Angul": {
+   "court": "https://angul.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Angul",
+   "state": "Odisha"
+  },
+  "Odisha|Balangir": {
+   "court": "https://balangir.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Balangir",
+   "state": "Odisha"
+  },
+  "Odisha|Balasore": {
+   "court": "https://balasore.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Balasore",
+   "state": "Odisha"
+  },
+  "Odisha|Bargarh": {
+   "court": "https://bargarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bargarh",
+   "state": "Odisha"
+  },
+  "Odisha|Bhadrak": {
+   "court": "https://bhadrak.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bhadrak",
+   "state": "Odisha"
+  },
+  "Odisha|Boudh": {
+   "court": "https://boudh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Boudh",
+   "state": "Odisha"
+  },
+  "Odisha|Cuttack": {
+   "court": "https://cuttack.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Cuttack",
+   "state": "Odisha"
+  },
+  "Odisha|Deogarh": {
+   "court": "https://deogarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Deogarh",
+   "state": "Odisha"
+  },
+  "Odisha|Dhenkanal": {
+   "court": "https://dhenkanal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dhenkanal",
+   "state": "Odisha"
+  },
+  "Odisha|Gajapati": {
+   "court": "https://gajapati.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Gajapati",
+   "state": "Odisha"
+  },
+  "Odisha|Ganjam": {
+   "court": "https://ganjam.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ganjam",
+   "state": "Odisha"
+  },
+  "Odisha|Jajpur": {
+   "court": "https://jajpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jajpur",
+   "state": "Odisha"
+  },
+  "Odisha|Jharsuguda": {
+   "court": "https://jharsuguda.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jharsuguda",
+   "state": "Odisha"
+  },
+  "Odisha|Kalahandi": {
+   "court": "https://kalahandi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kalahandi",
+   "state": "Odisha"
+  },
+  "Odisha|Kandhamal": {
+   "court": "https://kandhamal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kandhamal",
+   "state": "Odisha"
+  },
+  "Odisha|Kendrapara": {
+   "court": "https://kendrapara.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kendrapara",
+   "state": "Odisha"
+  },
+  "Odisha|Koraput": {
+   "court": "https://koraput.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Koraput",
+   "state": "Odisha"
+  },
+  "Odisha|Malkangiri": {
+   "court": "https://malkangiri.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Malkangiri",
+   "state": "Odisha"
+  },
+  "Odisha|Mayurbhanj": {
+   "court": "https://mayurbhanj.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mayurbhanj",
+   "state": "Odisha"
+  },
+  "Odisha|Nabarangpur": {
+   "court": "https://nabarangpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nabarangpur",
+   "state": "Odisha"
+  },
+  "Odisha|Nayagarh": {
+   "court": "https://nayagarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nayagarh",
+   "state": "Odisha"
+  },
+  "Odisha|Nuapada": {
+   "court": "https://nuapada.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nuapada",
+   "state": "Odisha"
+  },
+  "Odisha|Puri": {
+   "court": "https://puri.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Puri",
+   "state": "Odisha"
+  },
+  "Odisha|Rayagada": {
+   "court": "https://rayagada.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Rayagada",
+   "state": "Odisha"
+  },
+  "Odisha|Sambalpur": {
+   "court": "https://sambalpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sambalpur",
+   "state": "Odisha"
+  },
+  "Odisha|Sonepur": {
+   "court": "https://sonepur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sonepur",
+   "state": "Odisha"
+  },
+  "Odisha|Sundargarh": {
+   "court": "https://sundargarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sundargarh",
+   "state": "Odisha"
+  },
+  "Puducherry|Karaikal": {
+   "court": "https://karaikal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Karaikal",
+   "notice": "https://karaikal.gov.in/notice_category/recruitment/",
+   "state": "Puducherry"
+  },
+  "Puducherry|Mahe": {
+   "court": "https://mahe.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mahe",
+   "notice": "https://mahe.gov.in/notice_category/recruitment/",
+   "state": "Puducherry"
+  },
+  "Puducherry|Yanam": {
+   "court": "https://yanam.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Yanam",
+   "notice": "https://yanam.gov.in/notice_category/recruitment/",
+   "state": "Puducherry"
+  },
+  "Punjab|Amritsar": {
+   "court": "https://amritsar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Amritsar",
+   "notice": "https://amritsar.nic.in/notice_category/recruitment/",
+   "state": "Punjab"
+  },
+  "Punjab|Barnala": {
+   "court": "https://barnala.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Barnala",
+   "notice": "https://barnala.gov.in/notice_category/recruitment/",
+   "state": "Punjab"
+  },
+  "Punjab|Bathinda": {
+   "court": "https://bathinda.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bathinda",
+   "notice": "https://bathinda.nic.in/notice_category/recruitment/",
+   "state": "Punjab"
+  },
+  "Punjab|Faridkot": {
+   "court": "https://faridkot.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Faridkot",
+   "state": "Punjab"
+  },
+  "Punjab|Fatehgarh Sahib": {
+   "court": "https://fatehgarhsahib.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Fatehgarh Sahib",
+   "state": "Punjab"
+  },
+  "Punjab|Fazilka": {
+   "court": "https://fazilka.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Fazilka",
+   "notice": "https://fazilka.nic.in/notice_category/recruitment/",
+   "state": "Punjab"
+  },
+  "Punjab|Ferozepur": {
+   "court": "https://ferozepur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ferozepur",
+   "notice": "https://ferozepur.nic.in/notice_category/recruitment/",
+   "state": "Punjab"
+  },
+  "Punjab|Gurdaspur": {
+   "court": "https://gurdaspur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Gurdaspur",
+   "state": "Punjab"
+  },
+  "Punjab|Hoshiarpur": {
+   "court": "https://hoshiarpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Hoshiarpur",
+   "notice": "https://hoshiarpur.nic.in/notice_category/recruitment/",
+   "state": "Punjab"
+  },
+  "Punjab|Jalandhar": {
+   "court": "https://jalandhar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jalandhar",
+   "notice": "https://jalandhar.nic.in/notice_category/recruitment/",
+   "state": "Punjab"
+  },
+  "Punjab|Kapurthala": {
+   "court": "https://kapurthala.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kapurthala",
+   "notice": "https://kapurthala.gov.in/notice_category/recruitment/",
+   "state": "Punjab"
+  },
+  "Punjab|Ludhiana": {
+   "court": "https://ludhiana.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ludhiana",
+   "notice": "https://ludhiana.nic.in/notice_category/recruitment/",
+   "state": "Punjab"
+  },
+  "Punjab|Mansa": {
+   "court": "https://mansa.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mansa",
+   "state": "Punjab"
+  },
+  "Punjab|Moga": {
+   "court": "https://moga.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Moga",
+   "notice": "https://moga.nic.in/notice_category/recruitment/",
+   "state": "Punjab"
+  },
+  "Punjab|Nawanshahr (Shahid Bhagat Singh Nagar)": {
+   "district": "Nawanshahr (Shahid Bhagat Singh Nagar)",
+   "notice": "https://nawanshahr.nic.in/notice_category/recruitment/",
+   "state": "Punjab"
+  },
+  "Punjab|Pathankot": {
+   "court": "https://pathankot.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Pathankot",
+   "state": "Punjab"
+  },
+  "Punjab|Patiala": {
+   "court": "https://patiala.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Patiala",
+   "notice": "https://patiala.nic.in/notice_category/recruitment/",
+   "state": "Punjab"
+  },
+  "Punjab|Rupnagar": {
+   "court": "https://rupnagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Rupnagar",
+   "notice": "https://rupnagar.nic.in/notice_category/recruitment/",
+   "state": "Punjab"
+  },
+  "Punjab|Sangrur": {
+   "court": "https://sangrur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sangrur",
+   "notice": "https://sangrur.nic.in/notice_category/recruitment/",
+   "state": "Punjab"
+  },
+  "Punjab|Tarn Taran": {
+   "court": "https://tarntaran.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Tarn Taran",
+   "notice": "https://tarntaran.nic.in/notice_category/recruitment/",
+   "state": "Punjab"
+  },
+  "Rajasthan|Ajmer": {
+   "court": "https://ajmer.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ajmer",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Alwar": {
+   "court": "https://alwar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Alwar",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Banswara": {
+   "court": "https://banswara.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Banswara",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Baran": {
+   "court": "https://baran.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Baran",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Barmer": {
+   "court": "https://barmer.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Barmer",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Bharatpur": {
+   "court": "https://bharatpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bharatpur",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Bhilwara": {
+   "court": "https://bhilwara.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bhilwara",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Bikaner": {
+   "court": "https://bikaner.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bikaner",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Bundi": {
+   "court": "https://bundi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bundi",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Chittorgarh": {
+   "court": "https://chittorgarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Chittorgarh",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Churu": {
+   "court": "https://churu.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Churu",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Dausa": {
+   "court": "https://dausa.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dausa",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Dholpur": {
+   "court": "https://dholpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dholpur",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Dungarpur": {
+   "court": "https://dungarpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dungarpur",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Hanumangarh": {
+   "court": "https://hanumangarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Hanumangarh",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Jaisalmer": {
+   "court": "https://jaisalmer.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jaisalmer",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Jalore": {
+   "court": "https://jalore.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jalore",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Jhalawar": {
+   "court": "https://jhalawar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jhalawar",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Jhunjhunu": {
+   "court": "https://jhunjhunu.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jhunjhunu",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Jodhpur": {
+   "court": "https://jodhpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jodhpur",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Karauli": {
+   "court": "https://karauli.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Karauli",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Kota": {
+   "court": "https://kota.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kota",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Nagaur": {
+   "court": "https://nagaur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nagaur",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Pali": {
+   "court": "https://pali.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Pali",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Pratapgarh": {
+   "court": "https://pratapgarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Pratapgarh",
+   "notice": "https://pratapgarh.nic.in/notice_category/recruitment/",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Rajsamand": {
+   "court": "https://rajsamand.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Rajsamand",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Sawai Madhopur": {
+   "court": "https://sawaimadhopur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sawai Madhopur",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Sikar": {
+   "court": "https://sikar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sikar",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Sirohi": {
+   "court": "https://sirohi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sirohi",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Tonk": {
+   "court": "https://tonk.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Tonk",
+   "state": "Rajasthan"
+  },
+  "Rajasthan|Udaipur": {
+   "court": "https://udaipur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Udaipur",
+   "state": "Rajasthan"
+  },
+  "Tamil Nadu|Ariyalur": {
+   "court": "https://ariyalur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ariyalur",
+   "notice": "https://ariyalur.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Chennai": {
+   "court": "https://chennai.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Chennai",
+   "notice": "https://chennai.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Coimbatore": {
+   "court": "https://coimbatore.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Coimbatore",
+   "notice": "https://coimbatore.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Cuddalore": {
+   "court": "https://cuddalore.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Cuddalore",
+   "notice": "https://cuddalore.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Dharmapuri": {
+   "court": "https://dharmapuri.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dharmapuri",
+   "notice": "https://dharmapuri.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Dindigul": {
+   "court": "https://dindigul.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dindigul",
+   "notice": "https://dindigul.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Erode": {
+   "court": "https://erode.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Erode",
+   "notice": "https://erode.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Kanchipuram": {
+   "court": "https://kanchipuram.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kanchipuram",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Karur": {
+   "court": "https://karur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Karur",
+   "notice": "https://karur.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Krishnagiri": {
+   "court": "https://krishnagiri.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Krishnagiri",
+   "notice": "https://krishnagiri.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Madurai": {
+   "court": "https://madurai.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Madurai",
+   "notice": "https://madurai.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Nagapattinam": {
+   "court": "https://nagapattinam.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nagapattinam",
+   "notice": "https://nagapattinam.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Namakkal": {
+   "court": "https://namakkal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Namakkal",
+   "notice": "https://namakkal.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Nilgiris": {
+   "court": "https://nilgiris.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nilgiris",
+   "notice": "https://nilgiris.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Perambalur": {
+   "court": "https://perambalur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Perambalur",
+   "notice": "https://perambalur.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Pudukkottai": {
+   "court": "https://pudukkottai.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Pudukkottai",
+   "notice": "https://pudukkottai.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Ramanathapuram": {
+   "court": "https://ramanathapuram.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ramanathapuram",
+   "notice": "https://ramanathapuram.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Salem": {
+   "court": "https://salem.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Salem",
+   "notice": "https://salem.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Sivaganga": {
+   "district": "Sivaganga",
+   "notice": "https://sivaganga.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Thanjavur": {
+   "court": "https://thanjavur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Thanjavur",
+   "notice": "https://thanjavur.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Theni": {
+   "court": "https://theni.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Theni",
+   "notice": "https://theni.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Thoothukudi (Tuticorin)": {
+   "court": "https://thoothukudi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Thoothukudi (Tuticorin)",
+   "notice": "https://thoothukudi.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Tiruchirappalli": {
+   "court": "https://tiruchirappalli.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Tiruchirappalli",
+   "notice": "https://tiruchirappalli.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Tirunelveli": {
+   "court": "https://tirunelveli.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Tirunelveli",
+   "notice": "https://tirunelveli.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Tiruppur": {
+   "court": "https://tiruppur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Tiruppur",
+   "notice": "https://tiruppur.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Tiruvallur": {
+   "court": "https://tiruvallur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Tiruvallur",
+   "notice": "https://tiruvallur.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Tiruvannamalai": {
+   "court": "https://tiruvannamalai.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Tiruvannamalai",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Tiruvarur": {
+   "court": "https://tiruvarur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Tiruvarur",
+   "notice": "https://tiruvarur.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Vellore": {
+   "court": "https://vellore.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Vellore",
+   "notice": "https://vellore.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Viluppuram": {
+   "court": "https://viluppuram.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Viluppuram",
+   "notice": "https://viluppuram.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Tamil Nadu|Virudhunagar": {
+   "court": "https://virudhunagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Virudhunagar",
+   "notice": "https://virudhunagar.nic.in/notice_category/recruitment/",
+   "state": "Tamil Nadu"
+  },
+  "Telangana|Adilabad": {
+   "district": "Adilabad",
+   "notice": "https://adilabad.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Hyderabad": {
+   "district": "Hyderabad",
+   "notice": "https://hyderabad.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Jagtial": {
+   "district": "Jagtial",
+   "notice": "https://jagtial.telangana.gov.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Jangaon": {
+   "district": "Jangaon",
+   "notice": "https://jangaon.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Kamareddy": {
+   "court": "https://kamareddy.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kamareddy",
+   "notice": "https://kamareddy.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Karimnagar": {
+   "court": "https://karimnagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Karimnagar",
+   "notice": "https://karimnagar.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Khammam": {
+   "court": "https://khammam.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Khammam",
+   "notice": "https://khammam.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Mahabubabad": {
+   "court": "https://mahabubabad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mahabubabad",
+   "notice": "https://mahabubabad.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Mahabubnagar": {
+   "court": "https://mahabubnagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mahabubnagar",
+   "notice": "https://mahabubnagar.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Mancherial": {
+   "court": "https://mancherial.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mancherial",
+   "notice": "https://mancherial.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Medak": {
+   "court": "https://medak.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Medak",
+   "notice": "https://medak.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Nagarkurnool": {
+   "court": "https://nagarkurnool.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nagarkurnool",
+   "state": "Telangana"
+  },
+  "Telangana|Nalgonda": {
+   "court": "https://nalgonda.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nalgonda",
+   "notice": "https://nalgonda.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Nirmal": {
+   "court": "https://nirmal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nirmal",
+   "notice": "https://nirmal.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Nizamabad": {
+   "court": "https://nizamabad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nizamabad",
+   "notice": "https://nizamabad.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Peddapalli": {
+   "court": "https://peddapalli.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Peddapalli",
+   "notice": "https://peddapalli.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Rajanna Sircilla": {
+   "court": "https://rajannasircilla.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Rajanna Sircilla",
+   "notice": "https://rajannasircilla.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Rangareddy": {
+   "court": "https://rangareddy.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Rangareddy",
+   "state": "Telangana"
+  },
+  "Telangana|Sangareddy": {
+   "court": "https://sangareddy.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sangareddy",
+   "notice": "https://sangareddy.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Siddipet": {
+   "court": "https://siddipet.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Siddipet",
+   "state": "Telangana"
+  },
+  "Telangana|Suryapet": {
+   "court": "https://suryapet.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Suryapet",
+   "notice": "https://suryapet.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Vikarabad": {
+   "court": "https://vikarabad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Vikarabad",
+   "notice": "https://vikarabad.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Wanaparthy": {
+   "court": "https://wanaparthy.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Wanaparthy",
+   "notice": "https://wanaparthy.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Warangal (Rural)": {
+   "court": "https://warangal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Warangal (Rural)",
+   "notice": "https://warangal.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Telangana|Warangal (Urban)": {
+   "court": "https://warangal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Warangal (Urban)",
+   "notice": "https://warangal.nic.in/notice_category/recruitment/",
+   "state": "Telangana"
+  },
+  "Tripura|Dhalai": {
+   "district": "Dhalai",
+   "notice": "https://dhalai.nic.in/notice_category/recruitment/",
+   "state": "Tripura"
+  },
+  "Tripura|Gomati": {
+   "district": "Gomati",
+   "notice": "https://gomati.nic.in/notice_category/recruitment/",
+   "state": "Tripura"
+  },
+  "Tripura|Khowai": {
+   "district": "Khowai",
+   "notice": "https://khowai.nic.in/notice_category/recruitment/",
+   "state": "Tripura"
+  },
+  "Tripura|North Tripura": {
+   "court": "https://northtripura.dcourts.gov.in/notice-category/recruitments/",
+   "district": "North Tripura",
+   "notice": "https://northtripura.nic.in/notice_category/recruitment/",
+   "state": "Tripura"
+  },
+  "Tripura|Sepahijala": {
+   "district": "Sepahijala",
+   "notice": "https://sepahijala.nic.in/notice_category/recruitment/",
+   "state": "Tripura"
+  },
+  "Tripura|South Tripura": {
+   "court": "https://southtripura.dcourts.gov.in/notice-category/recruitments/",
+   "district": "South Tripura",
+   "notice": "https://southtripura.nic.in/notice_category/recruitment/",
+   "state": "Tripura"
+  },
+  "Tripura|Unakoti": {
+   "district": "Unakoti",
+   "notice": "https://unakoti.nic.in/notice_category/recruitment/",
+   "state": "Tripura"
+  },
+  "Tripura|West Tripura": {
+   "district": "West Tripura",
+   "notice": "https://westtripura.nic.in/notice_category/recruitment/",
+   "state": "Tripura"
+  },
+  "Uttar Pradesh|Agra": {
+   "court": "https://agra.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Agra",
+   "notice": "https://agra.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Aligarh": {
+   "court": "https://aligarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Aligarh",
+   "notice": "https://aligarh.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Allahabad": {
+   "district": "Allahabad",
+   "notice": "https://allahabad.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Ambedkar Nagar": {
+   "court": "https://ambedkarnagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ambedkar Nagar",
+   "notice": "https://ambedkarnagar.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Amethi (Chatrapati Sahuji Mahraj Nagar)": {
+   "district": "Amethi (Chatrapati Sahuji Mahraj Nagar)",
+   "notice": "https://amethi.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Amroha (J.P. Nagar)": {
+   "court": "https://amroha.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Amroha (J.P. Nagar)",
+   "notice": "https://amroha.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Auraiya": {
+   "court": "https://auraiya.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Auraiya",
+   "notice": "https://auraiya.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Azamgarh": {
+   "court": "https://azamgarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Azamgarh",
+   "notice": "https://azamgarh.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Baghpat": {
+   "court": "https://baghpat.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Baghpat",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Bahraich": {
+   "court": "https://bahraich.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bahraich",
+   "notice": "https://bahraich.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Ballia": {
+   "court": "https://ballia.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ballia",
+   "notice": "https://ballia.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Balrampur": {
+   "court": "https://balrampur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Balrampur",
+   "notice": "https://balrampur.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Banda": {
+   "court": "https://banda.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Banda",
+   "notice": "https://banda.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Barabanki": {
+   "court": "https://barabanki.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Barabanki",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Bareilly": {
+   "court": "https://bareilly.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bareilly",
+   "notice": "https://bareilly.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Basti": {
+   "court": "https://basti.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Basti",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Bhadohi": {
+   "court": "https://bhadohi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bhadohi",
+   "notice": "https://bhadohi.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Bijnor": {
+   "court": "https://bijnor.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bijnor",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Budaun": {
+   "court": "https://budaun.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Budaun",
+   "notice": "https://budaun.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Chandauli": {
+   "court": "https://chandauli.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Chandauli",
+   "notice": "https://chandauli.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Chitrakoot": {
+   "court": "https://chitrakoot.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Chitrakoot",
+   "notice": "https://chitrakoot.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Deoria": {
+   "court": "https://deoria.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Deoria",
+   "notice": "https://deoria.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Etah": {
+   "court": "https://etah.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Etah",
+   "notice": "https://etah.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Etawah": {
+   "court": "https://etawah.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Etawah",
+   "notice": "https://etawah.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Farrukhabad": {
+   "court": "https://farrukhabad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Farrukhabad",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Fatehpur": {
+   "court": "https://fatehpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Fatehpur",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Firozabad": {
+   "court": "https://firozabad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Firozabad",
+   "notice": "https://firozabad.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Ghaziabad": {
+   "court": "https://ghaziabad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ghaziabad",
+   "notice": "https://ghaziabad.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Ghazipur": {
+   "court": "https://ghazipur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Ghazipur",
+   "notice": "https://ghazipur.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Gonda": {
+   "court": "https://gonda.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Gonda",
+   "notice": "https://gonda.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Gorakhpur": {
+   "court": "https://gorakhpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Gorakhpur",
+   "notice": "https://gorakhpur.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Hamirpur": {
+   "court": "https://hamirpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Hamirpur",
+   "notice": "https://hamirpur.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Hapur (Panchsheel Nagar)": {
+   "court": "https://hapur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Hapur (Panchsheel Nagar)",
+   "notice": "https://hapur.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Hardoi": {
+   "court": "https://hardoi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Hardoi",
+   "notice": "https://hardoi.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Hathras": {
+   "court": "https://hathras.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Hathras",
+   "notice": "https://hathras.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Jalaun": {
+   "court": "https://jalaun.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jalaun",
+   "notice": "https://jalaun.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Jaunpur": {
+   "court": "https://jaunpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jaunpur",
+   "notice": "https://jaunpur.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Jhansi": {
+   "court": "https://jhansi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jhansi",
+   "notice": "https://jhansi.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Kannauj": {
+   "court": "https://kannauj.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kannauj",
+   "notice": "https://kannauj.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Kanpur Dehat": {
+   "court": "https://kanpurdehat.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kanpur Dehat",
+   "notice": "https://kanpurdehat.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Kanpur Nagar": {
+   "court": "https://kanpurnagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kanpur Nagar",
+   "notice": "https://kanpurnagar.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Kaushambi": {
+   "court": "https://kaushambi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kaushambi",
+   "notice": "https://kaushambi.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Kushinagar (Padrauna)": {
+   "court": "https://kushinagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kushinagar (Padrauna)",
+   "notice": "https://kushinagar.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Lalitpur": {
+   "court": "https://lalitpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Lalitpur",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Lucknow": {
+   "court": "https://lucknow.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Lucknow",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Maharajganj": {
+   "court": "https://maharajganj.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Maharajganj",
+   "notice": "https://maharajganj.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Mahoba": {
+   "court": "https://mahoba.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mahoba",
+   "notice": "https://mahoba.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Mainpuri": {
+   "court": "https://mainpuri.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mainpuri",
+   "notice": "https://mainpuri.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Mathura": {
+   "court": "https://mathura.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mathura",
+   "notice": "https://mathura.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Mau": {
+   "court": "https://mau.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mau",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Meerut": {
+   "court": "https://meerut.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Meerut",
+   "notice": "https://meerut.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Mirzapur": {
+   "court": "https://mirzapur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Mirzapur",
+   "notice": "https://mirzapur.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Moradabad": {
+   "court": "https://moradabad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Moradabad",
+   "notice": "https://moradabad.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Muzaffarnagar": {
+   "court": "https://muzaffarnagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Muzaffarnagar",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Pilibhit": {
+   "court": "https://pilibhit.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Pilibhit",
+   "notice": "https://pilibhit.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Pratapgarh": {
+   "court": "https://pratapgarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Pratapgarh",
+   "notice": "https://pratapgarh.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|RaeBareli": {
+   "district": "RaeBareli",
+   "notice": "https://raebareli.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Rampur": {
+   "court": "https://rampur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Rampur",
+   "notice": "https://rampur.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Saharanpur": {
+   "court": "https://saharanpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Saharanpur",
+   "notice": "https://saharanpur.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Sambhal (Bhim Nagar)": {
+   "court": "https://sambhal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sambhal (Bhim Nagar)",
+   "notice": "https://sambhal.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Sant Kabir Nagar": {
+   "court": "https://santkabirnagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sant Kabir Nagar",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Shahjahanpur": {
+   "court": "https://shahjahanpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Shahjahanpur",
+   "notice": "https://shahjahanpur.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Shravasti": {
+   "court": "https://shravasti.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Shravasti",
+   "notice": "https://shravasti.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Siddharth Nagar": {
+   "court": "https://siddharthnagar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Siddharth Nagar",
+   "notice": "https://siddharthnagar.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Sitapur": {
+   "court": "https://sitapur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sitapur",
+   "notice": "https://sitapur.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Sonbhadra": {
+   "court": "https://sonbhadra.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sonbhadra",
+   "notice": "https://sonbhadra.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Sultanpur": {
+   "court": "https://sultanpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Sultanpur",
+   "notice": "https://sultanpur.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Unnao": {
+   "court": "https://unnao.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Unnao",
+   "notice": "https://unnao.nic.in/notice_category/recruitment/",
+   "state": "Uttar Pradesh"
+  },
+  "Uttar Pradesh|Varanasi": {
+   "court": "https://varanasi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Varanasi",
+   "state": "Uttar Pradesh"
+  },
+  "Uttarakhand|Almora": {
+   "court": "https://almora.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Almora",
+   "notice": "https://almora.nic.in/notice_category/recruitment/",
+   "state": "Uttarakhand"
+  },
+  "Uttarakhand|Bageshwar": {
+   "court": "https://bageshwar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bageshwar",
+   "notice": "https://bageshwar.nic.in/notice_category/recruitment/",
+   "state": "Uttarakhand"
+  },
+  "Uttarakhand|Chamoli": {
+   "court": "https://chamoli.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Chamoli",
+   "notice": "https://chamoli.nic.in/notice_category/recruitment/",
+   "state": "Uttarakhand"
+  },
+  "Uttarakhand|Champawat": {
+   "court": "https://champawat.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Champawat",
+   "notice": "https://champawat.nic.in/notice_category/recruitment/",
+   "state": "Uttarakhand"
+  },
+  "Uttarakhand|Dehradun": {
+   "court": "https://dehradun.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dehradun",
+   "notice": "https://dehradun.nic.in/notice_category/recruitment/",
+   "state": "Uttarakhand"
+  },
+  "Uttarakhand|Haridwar": {
+   "court": "https://haridwar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Haridwar",
+   "notice": "https://haridwar.nic.in/notice_category/recruitment/",
+   "state": "Uttarakhand"
+  },
+  "Uttarakhand|Nainital": {
+   "court": "https://nainital.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nainital",
+   "notice": "https://nainital.nic.in/notice_category/recruitment/",
+   "state": "Uttarakhand"
+  },
+  "Uttarakhand|Pauri Garhwal": {
+   "court": "https://paurigarhwal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Pauri Garhwal",
+   "state": "Uttarakhand"
+  },
+  "Uttarakhand|Pithoragarh": {
+   "court": "https://pithoragarh.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Pithoragarh",
+   "notice": "https://pithoragarh.nic.in/notice_category/recruitment/",
+   "state": "Uttarakhand"
+  },
+  "Uttarakhand|Rudraprayag": {
+   "court": "https://rudraprayag.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Rudraprayag",
+   "notice": "https://rudraprayag.nic.in/notice_category/recruitment/",
+   "state": "Uttarakhand"
+  },
+  "Uttarakhand|Tehri Garhwal": {
+   "court": "https://tehrigarhwal.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Tehri Garhwal",
+   "state": "Uttarakhand"
+  },
+  "Uttarakhand|Uttarkashi": {
+   "court": "https://uttarkashi.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Uttarkashi",
+   "notice": "https://uttarkashi.nic.in/notice_category/recruitment/",
+   "state": "Uttarakhand"
+  },
+  "West Bengal|Alipurduar": {
+   "court": "https://alipurduar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Alipurduar",
+   "notice": "https://alipurduar.gov.in/notice_category/recruitment/",
+   "state": "West Bengal"
+  },
+  "West Bengal|Bankura": {
+   "court": "https://bankura.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Bankura",
+   "notice": "https://bankura.gov.in/notice_category/recruitment/",
+   "state": "West Bengal"
+  },
+  "West Bengal|Birbhum": {
+   "court": "https://birbhum.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Birbhum",
+   "notice": "https://birbhum.nic.in/notice_category/recruitment/",
+   "state": "West Bengal"
+  },
+  "West Bengal|Cooch Behar": {
+   "court": "https://coochbehar.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Cooch Behar",
+   "notice": "https://coochbehar.nic.in/notice_category/recruitment/",
+   "state": "West Bengal"
+  },
+  "West Bengal|Dakshin Dinajpur (South Dinajpur)": {
+   "court": "https://dakshindinajpur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Dakshin Dinajpur (South Dinajpur)",
+   "state": "West Bengal"
+  },
+  "West Bengal|Darjeeling": {
+   "court": "https://darjeeling.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Darjeeling",
+   "notice": "https://darjeeling.nic.in/notice_category/recruitment/",
+   "state": "West Bengal"
+  },
+  "West Bengal|Hooghly": {
+   "court": "https://hooghly.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Hooghly",
+   "notice": "https://hooghly.nic.in/notice_category/recruitment/",
+   "state": "West Bengal"
+  },
+  "West Bengal|Howrah": {
+   "court": "https://howrah.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Howrah",
+   "notice": "https://howrah.gov.in/notice_category/recruitment/",
+   "state": "West Bengal"
+  },
+  "West Bengal|Jalpaiguri": {
+   "court": "https://jalpaiguri.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Jalpaiguri",
+   "notice": "https://jalpaiguri.gov.in/notice_category/recruitment/",
+   "state": "West Bengal"
+  },
+  "West Bengal|Kalimpong": {
+   "court": "https://kalimpong.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Kalimpong",
+   "notice": "https://kalimpong.gov.in/notice_category/recruitment/",
+   "state": "West Bengal"
+  },
+  "West Bengal|Malda": {
+   "court": "https://malda.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Malda",
+   "notice": "https://malda.gov.in/notice_category/recruitment/",
+   "state": "West Bengal"
+  },
+  "West Bengal|Murshidabad": {
+   "court": "https://murshidabad.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Murshidabad",
+   "notice": "https://murshidabad.nic.in/notice_category/recruitment/",
+   "state": "West Bengal"
+  },
+  "West Bengal|Nadia": {
+   "court": "https://nadia.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Nadia",
+   "notice": "https://nadia.nic.in/notice_category/recruitment/",
+   "state": "West Bengal"
+  },
+  "West Bengal|Paschim Medinipur (West Medinipur)": {
+   "court": "https://paschimmedinipur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Paschim Medinipur (West Medinipur)",
+   "notice": "https://paschimmedinipur.gov.in/notice_category/recruitment/",
+   "state": "West Bengal"
+  },
+  "West Bengal|Purba Medinipur (East Medinipur)": {
+   "court": "https://purbamedinipur.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Purba Medinipur (East Medinipur)",
+   "notice": "https://purbamedinipur.gov.in/notice_category/recruitment/",
+   "state": "West Bengal"
+  },
+  "West Bengal|Purulia": {
+   "court": "https://purulia.dcourts.gov.in/notice-category/recruitments/",
+   "district": "Purulia",
+   "notice": "https://purulia.nic.in/notice_category/recruitment/",
+   "state": "West Bengal"
+  },
+  "West Bengal|Uttar Dinajpur (North Dinajpur)": {
+   "district": "Uttar Dinajpur (North Dinajpur)",
+   "notice": "https://uttardinajpur.nic.in/notice_category/recruitment/",
+   "state": "West Bengal"
+  }
+ },
+ "tried": {
+  "Andaman and Nicobar Islands|Nicobar": "2026-12-19",
+  "Andaman and Nicobar Islands|North and Middle Andaman": "2026-12-19",
+  "Andaman and Nicobar Islands|South Andaman": "2026-12-19",
+  "Andhra Pradesh|Anantapur": "2026-12-19",
+  "Andhra Pradesh|Chittoor": "2026-12-19",
+  "Andhra Pradesh|East Godavari": "2026-12-19",
+  "Andhra Pradesh|Guntur": "2026-12-19",
+  "Andhra Pradesh|Krishna": "2026-12-19",
+  "Andhra Pradesh|Kurnool": "2026-12-19",
+  "Andhra Pradesh|Nellore": "2026-12-19",
+  "Andhra Pradesh|Prakasam": "2026-12-19",
+  "Andhra Pradesh|Srikakulam": "2026-12-19",
+  "Andhra Pradesh|Visakhapatnam": "2026-12-19",
+  "Andhra Pradesh|Vizianagaram": "2026-12-19",
+  "Andhra Pradesh|West Godavari": "2026-12-19",
+  "Andhra Pradesh|YSR Kadapa": "2026-12-19",
+  "Arunachal Pradesh|Anjaw": "2026-12-19",
+  "Arunachal Pradesh|Changlang": "2026-12-19",
+  "Arunachal Pradesh|Dibang Valley": "2026-12-19",
+  "Arunachal Pradesh|East Kameng": "2026-12-19",
+  "Arunachal Pradesh|East Siang": "2026-12-19",
+  "Arunachal Pradesh|Kra Daadi": "2026-12-19",
+  "Arunachal Pradesh|Kurung Kumey": "2026-12-19",
+  "Arunachal Pradesh|Lohit": "2026-12-19",
+  "Arunachal Pradesh|Longding": "2026-12-19",
+  "Arunachal Pradesh|Lower Dibang Valley": "2026-12-19",
+  "Arunachal Pradesh|Lower Siang": "2026-12-19",
+  "Arunachal Pradesh|Lower Subansiri": "2026-12-19",
+  "Arunachal Pradesh|Namsai": "2026-12-19",
+  "Arunachal Pradesh|Papum Pare": "2026-12-19",
+  "Arunachal Pradesh|Siang": "2026-12-19",
+  "Arunachal Pradesh|Tawang": "2026-12-19",
+  "Arunachal Pradesh|Tirap": "2026-12-19",
+  "Arunachal Pradesh|Upper Siang": "2026-12-19",
+  "Arunachal Pradesh|Upper Subansiri": "2026-12-19",
+  "Arunachal Pradesh|West Kameng": "2026-12-19",
+  "Arunachal Pradesh|West Siang": "2026-12-19",
+  "Assam|Baksa": "2026-12-19",
+  "Assam|Barpeta": "2026-12-19",
+  "Assam|Biswanath": "2026-12-19",
+  "Assam|Bongaigaon": "2026-12-19",
+  "Assam|Cachar": "2026-12-19",
+  "Assam|Charaideo": "2026-12-19",
+  "Assam|Chirang": "2026-12-19",
+  "Assam|Darrang": "2026-12-19",
+  "Assam|Dhemaji": "2026-12-19",
+  "Assam|Dhubri": "2026-12-19",
+  "Assam|Dibrugarh": "2026-12-19",
+  "Assam|Dima Hasao": "2026-12-19",
+  "Assam|Goalpara": "2026-12-19",
+  "Assam|Golaghat": "2026-12-19",
+  "Assam|Hailakandi": "2026-12-19",
+  "Assam|Hojai": "2026-12-19",
+  "Assam|Jorhat": "2026-12-19",
+  "Assam|Kamrup": "2026-12-19",
+  "Assam|Kamrup Metropolitan": "2026-12-19",
+  "Assam|Karbi Anglong": "2026-12-19",
+  "Assam|Karimganj": "2026-12-19",
+  "Assam|Kokrajhar": "2026-12-19",
+  "Assam|Lakhimpur": "2026-12-19",
+  "Assam|Majuli": "2026-12-19",
+  "Assam|Morigaon": "2026-12-19",
+  "Assam|Nagaon": "2026-12-19",
+  "Assam|Nalbari": "2026-12-19",
+  "Assam|Sivasagar": "2026-12-19",
+  "Assam|Sonitpur": "2026-12-19",
+  "Assam|South Salmara-Mankachar": "2026-12-19",
+  "Assam|Tinsukia": "2026-12-19",
+  "Assam|Udalguri": "2026-12-19",
+  "Assam|West Karbi Anglong": "2026-12-19",
+  "Bihar|Araria": "2026-12-19",
+  "Bihar|Arwal": "2026-12-19",
+  "Bihar|Aurangabad": "2026-12-19",
+  "Bihar|Banka": "2026-12-19",
+  "Bihar|Begusarai": "2026-12-19",
+  "Bihar|Bhagalpur": "2026-12-19",
+  "Bihar|Bhojpur": "2026-12-19",
+  "Bihar|Buxar": "2026-12-19",
+  "Bihar|Darbhanga": "2026-12-19",
+  "Bihar|East Champaran (Motihari)": "2026-12-19",
+  "Bihar|Gaya": "2026-12-19",
+  "Bihar|Gopalganj": "2026-12-19",
+  "Bihar|Jamui": "2026-12-19",
+  "Bihar|Jehanabad": "2026-12-19",
+  "Bihar|Kaimur (Bhabua)": "2026-12-19",
+  "Bihar|Katihar": "2026-12-19",
+  "Bihar|Khagaria": "2026-12-19",
+  "Bihar|Kishanganj": "2026-12-19",
+  "Bihar|Lakhisarai": "2026-12-19",
+  "Bihar|Madhepura": "2026-12-19",
+  "Bihar|Madhubani": "2026-12-19",
+  "Bihar|Munger (Monghyr)": "2026-12-19",
+  "Bihar|Muzaffarpur": "2026-12-19",
+  "Bihar|Nalanda": "2026-12-19",
+  "Bihar|Nawada": "2026-12-19",
+  "Bihar|Patna": "2026-12-19",
+  "Bihar|Purnia (Purnea)": "2026-12-19",
+  "Bihar|Rohtas": "2026-12-19",
+  "Bihar|Saharsa": "2026-12-19",
+  "Bihar|Samastipur": "2026-12-19",
+  "Bihar|Saran": "2026-12-19",
+  "Bihar|Sheikhpura": "2026-12-19",
+  "Bihar|Sheohar": "2026-12-19",
+  "Bihar|Sitamarhi": "2026-12-19",
+  "Bihar|Siwan": "2026-12-19",
+  "Bihar|Supaul": "2026-12-19",
+  "Bihar|Vaishali": "2026-12-19",
+  "Bihar|West Champaran": "2026-12-19",
+  "Chandigarh|Chandigarh": "2026-12-19",
+  "Chhattisgarh|Balod": "2026-12-19",
+  "Chhattisgarh|Baloda Bazar": "2026-12-19",
+  "Chhattisgarh|Balrampur": "2026-12-19",
+  "Chhattisgarh|Bastar": "2026-12-19",
+  "Chhattisgarh|Bemetara": "2026-12-19",
+  "Chhattisgarh|Bijapur": "2026-12-19",
+  "Chhattisgarh|Bilaspur": "2026-12-19",
+  "Chhattisgarh|Dantewada (South Bastar)": "2026-12-19",
+  "Chhattisgarh|Dhamtari": "2026-12-19",
+  "Chhattisgarh|Durg": "2026-12-19",
+  "Chhattisgarh|Gariyaband": "2026-12-19",
+  "Chhattisgarh|Janjgir-Champa": "2026-12-19",
+  "Chhattisgarh|Jashpur": "2026-12-19",
+  "Chhattisgarh|Kabirdham (Kawardha)": "2026-12-19",
+  "Chhattisgarh|Kanker (North Bastar)": "2026-12-19",
+  "Chhattisgarh|Kondagaon": "2026-12-19",
+  "Chhattisgarh|Korba": "2026-12-19",
+  "Chhattisgarh|Korea (Koriya)": "2026-12-19",
+  "Chhattisgarh|Mahasamund": "2026-12-19",
+  "Chhattisgarh|Mungeli": "2026-12-19",
+  "Chhattisgarh|Narayanpur": "2026-12-19",
+  "Chhattisgarh|Raigarh": "2026-12-19",
+  "Chhattisgarh|Raipur": "2026-12-19",
+  "Chhattisgarh|Rajnandgaon": "2026-12-19",
+  "Chhattisgarh|Sukma": "2026-12-19",
+  "Chhattisgarh|Surajpur": "2026-12-19",
+  "Chhattisgarh|Surguja": "2026-12-19",
+  "Dadra and Nagar Haveli and Daman and Diu|Dadra & Nagar Haveli": "2026-12-19",
+  "Dadra and Nagar Haveli and Daman and Diu|Daman": "2026-12-19",
+  "Dadra and Nagar Haveli and Daman and Diu|Diu": "2026-12-19",
+  "Delhi|Central Delhi": "2026-12-19",
+  "Delhi|East Delhi": "2026-12-19",
+  "Delhi|New Delhi": "2026-12-19",
+  "Delhi|North Delhi": "2026-12-19",
+  "Delhi|North East Delhi": "2026-12-19",
+  "Delhi|North West Delhi": "2026-12-19",
+  "Delhi|Shahdara": "2026-12-19",
+  "Delhi|South Delhi": "2026-12-19",
+  "Delhi|South East Delhi": "2026-12-19",
+  "Delhi|South West Delhi": "2026-12-19",
+  "Delhi|West Delhi": "2026-12-19",
+  "Goa|North Goa": "2026-12-19",
+  "Goa|South Goa": "2026-12-19",
+  "Gujarat|Ahmedabad": "2026-12-19",
+  "Gujarat|Amreli": "2026-12-19",
+  "Gujarat|Anand": "2026-12-19",
+  "Gujarat|Aravalli": "2026-12-19",
+  "Gujarat|Banaskantha (Palanpur)": "2026-12-19",
+  "Gujarat|Bharuch": "2026-12-19",
+  "Gujarat|Bhavnagar": "2026-12-19",
+  "Gujarat|Botad": "2026-12-19",
+  "Gujarat|Chhota Udepur": "2026-12-19",
+  "Gujarat|Dahod": "2026-12-19",
+  "Gujarat|Dangs (Ahwa)": "2026-12-19",
+  "Gujarat|Devbhoomi Dwarka": "2026-12-19",
+  "Gujarat|Gandhinagar": "2026-12-19",
+  "Gujarat|Gir Somnath": "2026-12-19",
+  "Gujarat|Jamnagar": "2026-12-19",
+  "Gujarat|Junagadh": "2026-12-19",
+  "Gujarat|Kachchh": "2026-12-19",
+  "Gujarat|Kheda (Nadiad)": "2026-12-19",
+  "Gujarat|Mahisagar": "2026-12-19",
+  "Gujarat|Mehsana": "2026-12-19",
+  "Gujarat|Morbi": "2026-12-19",
+  "Gujarat|Narmada (Rajpipla)": "2026-12-19",
+  "Gujarat|Navsari": "2026-12-19",
+  "Gujarat|Panchmahal (Godhra)": "2026-12-19",
+  "Gujarat|Patan": "2026-12-19",
+  "Gujarat|Porbandar": "2026-12-19",
+  "Gujarat|Rajkot": "2026-12-19",
+  "Gujarat|Sabarkantha (Himmatnagar)": "2026-12-19",
+  "Gujarat|Surat": "2026-12-19",
+  "Gujarat|Surendranagar": "2026-12-19",
+  "Gujarat|Tapi (Vyara)": "2026-12-19",
+  "Gujarat|Vadodara": "2026-12-19",
+  "Gujarat|Valsad": "2026-12-19",
+  "Haryana|Ambala": "2026-12-19",
+  "Haryana|Bhiwani": "2026-12-19",
+  "Haryana|Charkhi Dadri": "2026-12-19",
+  "Haryana|Faridabad": "2026-12-19",
+  "Haryana|Fatehabad": "2026-12-19",
+  "Haryana|Gurgaon": "2026-12-19",
+  "Haryana|Hisar": "2026-12-19",
+  "Haryana|Jhajjar": "2026-12-19",
+  "Haryana|Jind": "2026-12-19",
+  "Haryana|Kaithal": "2026-12-19",
+  "Haryana|Karnal": "2026-12-19",
+  "Haryana|Kurukshetra": "2026-12-19",
+  "Haryana|Mahendragarh": "2026-12-19",
+  "Haryana|Mewat": "2026-12-19",
+  "Haryana|Palwal": "2026-12-19",
+  "Haryana|Panchkula": "2026-12-19",
+  "Haryana|Panipat": "2026-12-19",
+  "Haryana|Rewari": "2026-12-19",
+  "Haryana|Rohtak": "2026-12-19",
+  "Haryana|Sirsa": "2026-12-19",
+  "Haryana|Sonipat": "2026-12-19",
+  "Haryana|Yamunanagar": "2026-12-19",
+  "Himachal Pradesh|Bilaspur": "2026-12-19",
+  "Himachal Pradesh|Chamba": "2026-12-19",
+  "Himachal Pradesh|Hamirpur": "2026-12-19",
+  "Himachal Pradesh|Kangra": "2026-12-19",
+  "Himachal Pradesh|Kinnaur": "2026-12-19",
+  "Himachal Pradesh|Kullu": "2026-12-19",
+  "Himachal Pradesh|Mandi": "2026-12-19",
+  "Himachal Pradesh|Shimla": "2026-12-19",
+  "Himachal Pradesh|Sirmaur (Sirmour)": "2026-12-19",
+  "Himachal Pradesh|Solan": "2026-12-19",
+  "Himachal Pradesh|Una": "2026-12-19",
+  "Jammu and Kashmir|Anantnag": "2026-12-19",
+  "Jammu and Kashmir|Bandipore": "2026-12-19",
+  "Jammu and Kashmir|Baramulla": "2026-12-19",
+  "Jammu and Kashmir|Budgam": "2026-12-19",
+  "Jammu and Kashmir|Doda": "2026-12-19",
+  "Jammu and Kashmir|Ganderbal": "2026-12-19",
+  "Jammu and Kashmir|Jammu": "2026-12-19",
+  "Jammu and Kashmir|Kargil": "2026-12-19",
+  "Jammu and Kashmir|Kathua": "2026-12-19",
+  "Jammu and Kashmir|Kishtwar": "2026-12-19",
+  "Jammu and Kashmir|Kulgam": "2026-12-19",
+  "Jammu and Kashmir|Kupwara": "2026-12-19",
+  "Jammu and Kashmir|Leh": "2026-12-19",
+  "Jammu and Kashmir|Poonch": "2026-12-19",
+  "Jammu and Kashmir|Pulwama": "2026-12-19",
+  "Jammu and Kashmir|Rajouri": "2026-12-19",
+  "Jammu and Kashmir|Ramban": "2026-12-19",
+  "Jammu and Kashmir|Reasi": "2026-12-19",
+  "Jammu and Kashmir|Samba": "2026-12-19",
+  "Jammu and Kashmir|Shopian": "2026-12-19",
+  "Jammu and Kashmir|Srinagar": "2026-12-19",
+  "Jammu and Kashmir|Udhampur": "2026-12-19",
+  "Jharkhand|Bokaro": "2026-12-19",
+  "Jharkhand|Chatra": "2026-12-19",
+  "Jharkhand|Deoghar": "2026-12-19",
+  "Jharkhand|Dhanbad": "2026-12-19",
+  "Jharkhand|Dumka": "2026-12-19",
+  "Jharkhand|East Singhbhum": "2026-12-19",
+  "Jharkhand|Garhwa": "2026-12-19",
+  "Jharkhand|Giridih": "2026-12-19",
+  "Jharkhand|Godda": "2026-12-19",
+  "Jharkhand|Gumla": "2026-12-19",
+  "Jharkhand|Hazaribag": "2026-12-19",
+  "Jharkhand|Jamtara": "2026-12-19",
+  "Jharkhand|Khunti": "2026-12-19",
+  "Jharkhand|Koderma": "2026-12-19",
+  "Jharkhand|Latehar": "2026-12-19",
+  "Jharkhand|Lohardaga": "2026-12-19",
+  "Jharkhand|Pakur": "2026-12-19",
+  "Jharkhand|Palamu": "2026-12-19",
+  "Jharkhand|Ramgarh": "2026-12-19",
+  "Jharkhand|Ranchi": "2026-12-19",
+  "Jharkhand|Sahibganj": "2026-12-19",
+  "Jharkhand|Seraikela-Kharsawan": "2026-12-19",
+  "Jharkhand|Simdega": "2026-12-19",
+  "Jharkhand|West Singhbhum": "2026-12-19",
+  "Karnataka|Bagalkot": "2026-12-19",
+  "Karnataka|Ballari (Bellary)": "2026-12-19",
+  "Karnataka|Belagavi (Belgaum)": "2026-12-19",
+  "Karnataka|Bengaluru (Bangalore) Rural": "2026-12-19",
+  "Karnataka|Bengaluru (Bangalore) Urban": "2026-12-19",
+  "Karnataka|Bidar": "2026-12-19",
+  "Karnataka|Chamarajanagar": "2026-12-19",
+  "Karnataka|Chikballapur": "2026-12-19",
+  "Karnataka|Chikkamagaluru (Chikmagalur)": "2026-12-19",
+  "Karnataka|Chitradurga": "2026-12-19",
+  "Karnataka|Dakshina Kannada": "2026-12-19",
+  "Karnataka|Davangere": "2026-12-19",
+  "Karnataka|Dharwad": "2026-12-19",
+  "Karnataka|Gadag": "2026-12-19",
+  "Karnataka|Hassan": "2026-12-19",
+  "Karnataka|Haveri": "2026-12-19",
+  "Karnataka|Kalaburagi (Gulbarga)": "2026-12-19",
+  "Karnataka|Kodagu": "2026-12-19",
+  "Karnataka|Kolar": "2026-12-19",
+  "Karnataka|Koppal": "2026-12-19",
+  "Karnataka|Mandya": "2026-12-19",
+  "Karnataka|Mysuru (Mysore)": "2026-12-19",
+  "Karnataka|Raichur": "2026-12-19",
+  "Karnataka|Ramanagara": "2026-12-19",
+  "Karnataka|Shivamogga (Shimoga)": "2026-12-19",
+  "Karnataka|Tumakuru (Tumkur)": "2026-12-19",
+  "Karnataka|Udupi": "2026-12-19",
+  "Karnataka|Uttara Kannada (Karwar)": "2026-12-19",
+  "Karnataka|Vijayapura (Bijapur)": "2026-12-19",
+  "Karnataka|Yadgir": "2026-12-19",
+  "Kerala|Alappuzha": "2026-12-19",
+  "Kerala|Ernakulam": "2026-12-19",
+  "Kerala|Idukki": "2026-12-19",
+  "Kerala|Kannur": "2026-12-19",
+  "Kerala|Kasaragod": "2026-12-19",
+  "Kerala|Kollam": "2026-12-19",
+  "Kerala|Kottayam": "2026-12-19",
+  "Kerala|Kozhikode": "2026-12-19",
+  "Kerala|Malappuram": "2026-12-19",
+  "Kerala|Palakkad": "2026-12-19",
+  "Kerala|Pathanamthitta": "2026-12-19",
+  "Kerala|Thiruvananthapuram": "2026-12-19",
+  "Kerala|Thrissur": "2026-12-19",
+  "Kerala|Wayanad": "2026-12-19",
+  "Ladakh|Kargil": "2026-12-19",
+  "Ladakh|Leh": "2026-12-19",
+  "Lakshadweep|Agatti": "2026-12-19",
+  "Lakshadweep|Amini": "2026-12-19",
+  "Lakshadweep|Androth": "2026-12-19",
+  "Lakshadweep|Bithra": "2026-12-19",
+  "Lakshadweep|Chethlath": "2026-12-19",
+  "Lakshadweep|Kadmath": "2026-12-19",
+  "Lakshadweep|Kalpeni": "2026-12-19",
+  "Lakshadweep|Kavaratti": "2026-12-19",
+  "Lakshadweep|Kilthan": "2026-12-19",
+  "Lakshadweep|Minicoy": "2026-12-19",
+  "Madhya Pradesh|Agar Malwa": "2026-12-19",
+  "Madhya Pradesh|Alirajpur": "2026-12-19",
+  "Madhya Pradesh|Anuppur": "2026-12-19",
+  "Madhya Pradesh|Ashoknagar": "2026-12-19",
+  "Madhya Pradesh|Balaghat": "2026-12-19",
+  "Madhya Pradesh|Barwani": "2026-12-19",
+  "Madhya Pradesh|Betul": "2026-12-19",
+  "Madhya Pradesh|Bhind": "2026-12-19",
+  "Madhya Pradesh|Bhopal": "2026-12-19",
+  "Madhya Pradesh|Burhanpur": "2026-12-19",
+  "Madhya Pradesh|Chhatarpur": "2026-12-19",
+  "Madhya Pradesh|Chhindwara": "2026-12-19",
+  "Madhya Pradesh|Damoh": "2026-12-19",
+  "Madhya Pradesh|Datia": "2026-12-19",
+  "Madhya Pradesh|Dewas": "2026-12-19",
+  "Madhya Pradesh|Dhar": "2026-12-19",
+  "Madhya Pradesh|Dindori": "2026-12-19",
+  "Madhya Pradesh|Guna": "2026-12-19",
+  "Madhya Pradesh|Gwalior": "2026-12-19",
+  "Madhya Pradesh|Harda": "2026-12-19",
+  "Madhya Pradesh|Hoshangabad": "2026-12-19",
+  "Madhya Pradesh|Indore": "2026-12-19",
+  "Madhya Pradesh|Jabalpur": "2026-12-19",
+  "Madhya Pradesh|Jhabua": "2026-12-19",
+  "Madhya Pradesh|Katni": "2026-12-19",
+  "Madhya Pradesh|Khandwa": "2026-12-19",
+  "Madhya Pradesh|Khargone": "2026-12-19",
+  "Madhya Pradesh|Mandla": "2026-12-19",
+  "Madhya Pradesh|Mandsaur": "2026-12-19",
+  "Madhya Pradesh|Morena": "2026-12-19",
+  "Madhya Pradesh|Narsinghpur": "2026-12-19",
+  "Madhya Pradesh|Neemuch": "2026-12-19",
+  "Madhya Pradesh|Panna": "2026-12-19",
+  "Madhya Pradesh|Raisen": "2026-12-19",
+  "Madhya Pradesh|Rajgarh": "2026-12-19",
+  "Madhya Pradesh|Ratlam": "2026-12-19",
+  "Madhya Pradesh|Rewa": "2026-12-19",
+  "Madhya Pradesh|Sagar": "2026-12-19",
+  "Madhya Pradesh|Satna": "2026-12-19",
+  "Madhya Pradesh|Sehore": "2026-12-19",
+  "Madhya Pradesh|Seoni": "2026-12-19",
+  "Madhya Pradesh|Shahdol": "2026-12-19",
+  "Madhya Pradesh|Shajapur": "2026-12-19",
+  "Madhya Pradesh|Sheopur": "2026-12-19",
+  "Madhya Pradesh|Shivpuri": "2026-12-19",
+  "Madhya Pradesh|Sidhi": "2026-12-19",
+  "Madhya Pradesh|Singrauli": "2026-12-19",
+  "Madhya Pradesh|Tikamgarh": "2026-12-19",
+  "Madhya Pradesh|Ujjain": "2026-12-19",
+  "Madhya Pradesh|Umaria": "2026-12-19",
+  "Madhya Pradesh|Vidisha": "2026-12-19",
+  "Maharashtra|Ahilyanagar": "2026-12-19",
+  "Maharashtra|Ahmednagar": "2026-12-19",
+  "Maharashtra|Akola": "2026-12-19",
+  "Maharashtra|Amravati": "2026-12-19",
+  "Maharashtra|Aurangabad": "2026-12-19",
+  "Maharashtra|Beed": "2026-12-19",
+  "Maharashtra|Bhandara": "2026-12-19",
+  "Maharashtra|Buldhana": "2026-12-19",
+  "Maharashtra|Chandrapur": "2026-12-19",
+  "Maharashtra|Chhatrapati Sambhajinagar": "2026-12-19",
+  "Maharashtra|Dharashiv": "2026-12-19",
+  "Maharashtra|Dhule": "2026-12-19",
+  "Maharashtra|Gadchiroli": "2026-12-19",
+  "Maharashtra|Gondia": "2026-12-19",
+  "Maharashtra|Hingoli": "2026-12-19",
+  "Maharashtra|Jalgaon": "2026-12-19",
+  "Maharashtra|Jalna": "2026-12-19",
+  "Maharashtra|Kolhapur": "2026-12-19",
+  "Maharashtra|Latur": "2026-12-19",
+  "Maharashtra|Mumbai City": "2026-12-19",
+  "Maharashtra|Mumbai Suburban": "2026-12-19",
+  "Maharashtra|Nagpur": "2026-12-19",
+  "Maharashtra|Nanded": "2026-12-19",
+  "Maharashtra|Nandurbar": "2026-12-19",
+  "Maharashtra|Nashik": "2026-12-19",
+  "Maharashtra|Osmanabad": "2026-12-19",
+  "Maharashtra|Palghar": "2026-12-19",
+  "Maharashtra|Parbhani": "2026-12-19",
+  "Maharashtra|Pune": "2026-12-19",
+  "Maharashtra|Raigad": "2026-12-19",
+  "Maharashtra|Ratnagiri": "2026-12-19",
+  "Maharashtra|Sangli": "2026-12-19",
+  "Maharashtra|Satara": "2026-12-19",
+  "Maharashtra|Sindhudurg": "2026-12-19",
+  "Maharashtra|Solapur": "2026-12-19",
+  "Maharashtra|Thane": "2026-12-19",
+  "Maharashtra|Wardha": "2026-12-19",
+  "Maharashtra|Washim": "2026-12-19",
+  "Maharashtra|Yavatmal": "2026-12-19",
+  "Manipur|Bishnupur": "2026-12-19",
+  "Manipur|Chandel": "2026-12-19",
+  "Manipur|Churachandpur": "2026-12-19",
+  "Manipur|Imphal East": "2026-12-19",
+  "Manipur|Imphal West": "2026-12-19",
+  "Manipur|Jiribam": "2026-12-19",
+  "Manipur|Kakching": "2026-12-19",
+  "Manipur|Kamjong": "2026-12-19",
+  "Manipur|Kangpokpi": "2026-12-19",
+  "Manipur|Noney": "2026-12-19",
+  "Manipur|Pherzawl": "2026-12-19",
+  "Manipur|Senapati": "2026-12-19",
+  "Manipur|Tamenglong": "2026-12-19",
+  "Manipur|Tengnoupal": "2026-12-19",
+  "Manipur|Thoubal": "2026-12-19",
+  "Manipur|Ukhrul": "2026-12-19",
+  "Meghalaya|East Garo Hills": "2026-12-19",
+  "Meghalaya|East Jaintia Hills": "2026-12-19",
+  "Meghalaya|East Khasi Hills": "2026-12-19",
+  "Meghalaya|North Garo Hills": "2026-12-19",
+  "Meghalaya|Ri Bhoi": "2026-12-19",
+  "Meghalaya|South Garo Hills": "2026-12-19",
+  "Meghalaya|South West Garo Hills": "2026-12-19",
+  "Meghalaya|South West Khasi Hills": "2026-12-19",
+  "Meghalaya|West Garo Hills": "2026-12-19",
+  "Meghalaya|West Jaintia Hills": "2026-12-19",
+  "Meghalaya|West Khasi Hills": "2026-12-19",
+  "Mizoram|Aizawl": "2026-12-19",
+  "Mizoram|Champhai": "2026-12-19",
+  "Mizoram|Kolasib": "2026-12-19",
+  "Mizoram|Lawngtlai": "2026-12-19",
+  "Mizoram|Lunglei": "2026-12-19",
+  "Mizoram|Mamit": "2026-12-19",
+  "Mizoram|Saiha": "2026-12-19",
+  "Mizoram|Serchhip": "2026-12-19",
+  "Nagaland|Dimapur": "2026-12-19",
+  "Nagaland|Kiphire": "2026-12-19",
+  "Nagaland|Kohima": "2026-12-19",
+  "Nagaland|Longleng": "2026-12-19",
+  "Nagaland|Mokokchung": "2026-12-19",
+  "Nagaland|Mon": "2026-12-19",
+  "Nagaland|Peren": "2026-12-19",
+  "Nagaland|Phek": "2026-12-19",
+  "Nagaland|Tuensang": "2026-12-19",
+  "Nagaland|Wokha": "2026-12-19",
+  "Nagaland|Zunheboto": "2026-12-19",
+  "Odisha|Angul": "2026-12-19",
+  "Odisha|Balangir": "2026-12-19",
+  "Odisha|Balasore": "2026-12-19",
+  "Odisha|Bargarh": "2026-12-19",
+  "Odisha|Bhadrak": "2026-12-19",
+  "Odisha|Boudh": "2026-12-19",
+  "Odisha|Cuttack": "2026-12-19",
+  "Odisha|Deogarh": "2026-12-19",
+  "Odisha|Dhenkanal": "2026-12-19",
+  "Odisha|Gajapati": "2026-12-19",
+  "Odisha|Ganjam": "2026-12-19",
+  "Odisha|Jagatsinghapur": "2026-12-19",
+  "Odisha|Jajpur": "2026-12-19",
+  "Odisha|Jharsuguda": "2026-12-19",
+  "Odisha|Kalahandi": "2026-12-19",
+  "Odisha|Kandhamal": "2026-12-19",
+  "Odisha|Kendrapara": "2026-12-19",
+  "Odisha|Kendujhar (Keonjhar)": "2026-12-19",
+  "Odisha|Khordha": "2026-12-19",
+  "Odisha|Koraput": "2026-12-19",
+  "Odisha|Malkangiri": "2026-12-19",
+  "Odisha|Mayurbhanj": "2026-12-19",
+  "Odisha|Nabarangpur": "2026-12-19",
+  "Odisha|Nayagarh": "2026-12-19",
+  "Odisha|Nuapada": "2026-12-19",
+  "Odisha|Puri": "2026-12-19",
+  "Odisha|Rayagada": "2026-12-19",
+  "Odisha|Sambalpur": "2026-12-19",
+  "Odisha|Sonepur": "2026-12-19",
+  "Odisha|Sundargarh": "2026-12-19",
+  "Puducherry|Karaikal": "2026-12-19",
+  "Puducherry|Mahe": "2026-12-19",
+  "Puducherry|Pondicherry": "2026-12-19",
+  "Puducherry|Yanam": "2026-12-19",
+  "Punjab|Amritsar": "2026-12-19",
+  "Punjab|Barnala": "2026-12-19",
+  "Punjab|Bathinda": "2026-12-19",
+  "Punjab|Faridkot": "2026-12-19",
+  "Punjab|Fatehgarh Sahib": "2026-12-19",
+  "Punjab|Fazilka": "2026-12-19",
+  "Punjab|Ferozepur": "2026-12-19",
+  "Punjab|Gurdaspur": "2026-12-19",
+  "Punjab|Hoshiarpur": "2026-12-19",
+  "Punjab|Jalandhar": "2026-12-19",
+  "Punjab|Kapurthala": "2026-12-19",
+  "Punjab|Ludhiana": "2026-12-19",
+  "Punjab|Mansa": "2026-12-19",
+  "Punjab|Moga": "2026-12-19",
+  "Punjab|Muktsar": "2026-12-19",
+  "Punjab|Nawanshahr (Shahid Bhagat Singh Nagar)": "2026-12-19",
+  "Punjab|Pathankot": "2026-12-19",
+  "Punjab|Patiala": "2026-12-19",
+  "Punjab|Rupnagar": "2026-12-19",
+  "Punjab|Sahibzada Ajit Singh Nagar (Mohali)": "2026-12-19",
+  "Punjab|Sangrur": "2026-12-19",
+  "Punjab|Tarn Taran": "2026-12-19",
+  "Rajasthan|Ajmer": "2026-12-19",
+  "Rajasthan|Alwar": "2026-12-19",
+  "Rajasthan|Banswara": "2026-12-19",
+  "Rajasthan|Baran": "2026-12-19",
+  "Rajasthan|Barmer": "2026-12-19",
+  "Rajasthan|Bharatpur": "2026-12-19",
+  "Rajasthan|Bhilwara": "2026-12-19",
+  "Rajasthan|Bikaner": "2026-12-19",
+  "Rajasthan|Bundi": "2026-12-19",
+  "Rajasthan|Chittorgarh": "2026-12-19",
+  "Rajasthan|Churu": "2026-12-19",
+  "Rajasthan|Dausa": "2026-12-19",
+  "Rajasthan|Dholpur": "2026-12-19",
+  "Rajasthan|Dungarpur": "2026-12-19",
+  "Rajasthan|Hanumangarh": "2026-12-19",
+  "Rajasthan|Jaipur": "2026-12-19",
+  "Rajasthan|Jaisalmer": "2026-12-19",
+  "Rajasthan|Jalore": "2026-12-19",
+  "Rajasthan|Jhalawar": "2026-12-19",
+  "Rajasthan|Jhunjhunu": "2026-12-19",
+  "Rajasthan|Jodhpur": "2026-12-19",
+  "Rajasthan|Karauli": "2026-12-19",
+  "Rajasthan|Kota": "2026-12-19",
+  "Rajasthan|Nagaur": "2026-12-19",
+  "Rajasthan|Pali": "2026-12-19",
+  "Rajasthan|Pratapgarh": "2026-12-19",
+  "Rajasthan|Rajsamand": "2026-12-19",
+  "Rajasthan|Sawai Madhopur": "2026-12-19",
+  "Rajasthan|Sikar": "2026-12-19",
+  "Rajasthan|Sirohi": "2026-12-19",
+  "Rajasthan|Sri Ganganagar": "2026-12-19",
+  "Rajasthan|Tonk": "2026-12-19",
+  "Rajasthan|Udaipur": "2026-12-19",
+  "Sikkim|East Sikkim": "2026-12-19",
+  "Sikkim|North Sikkim": "2026-12-19",
+  "Sikkim|South Sikkim": "2026-12-19",
+  "Sikkim|West Sikkim": "2026-12-19",
+  "Tamil Nadu|Ariyalur": "2026-12-19",
+  "Tamil Nadu|Chennai": "2026-12-19",
+  "Tamil Nadu|Coimbatore": "2026-12-19",
+  "Tamil Nadu|Cuddalore": "2026-12-19",
+  "Tamil Nadu|Dharmapuri": "2026-12-19",
+  "Tamil Nadu|Dindigul": "2026-12-19",
+  "Tamil Nadu|Erode": "2026-12-19",
+  "Tamil Nadu|Kanchipuram": "2026-12-19",
+  "Tamil Nadu|Kanyakumari": "2026-12-19",
+  "Tamil Nadu|Karur": "2026-12-19",
+  "Tamil Nadu|Krishnagiri": "2026-12-19",
+  "Tamil Nadu|Madurai": "2026-12-19",
+  "Tamil Nadu|Nagapattinam": "2026-12-19",
+  "Tamil Nadu|Namakkal": "2026-12-19",
+  "Tamil Nadu|Nilgiris": "2026-12-19",
+  "Tamil Nadu|Perambalur": "2026-12-19",
+  "Tamil Nadu|Pudukkottai": "2026-12-19",
+  "Tamil Nadu|Ramanathapuram": "2026-12-19",
+  "Tamil Nadu|Salem": "2026-12-19",
+  "Tamil Nadu|Sivaganga": "2026-12-19",
+  "Tamil Nadu|Thanjavur": "2026-12-19",
+  "Tamil Nadu|Theni": "2026-12-19",
+  "Tamil Nadu|Thoothukudi (Tuticorin)": "2026-12-19",
+  "Tamil Nadu|Tiruchirappalli": "2026-12-19",
+  "Tamil Nadu|Tirunelveli": "2026-12-19",
+  "Tamil Nadu|Tiruppur": "2026-12-19",
+  "Tamil Nadu|Tiruvallur": "2026-12-19",
+  "Tamil Nadu|Tiruvannamalai": "2026-12-19",
+  "Tamil Nadu|Tiruvarur": "2026-12-19",
+  "Tamil Nadu|Vellore": "2026-12-19",
+  "Tamil Nadu|Viluppuram": "2026-12-19",
+  "Tamil Nadu|Virudhunagar": "2026-12-19",
+  "Telangana|Adilabad": "2026-12-19",
+  "Telangana|Bhadradri Kothagudem": "2026-12-19",
+  "Telangana|Hyderabad": "2026-12-19",
+  "Telangana|Jagtial": "2026-12-19",
+  "Telangana|Jangaon": "2026-12-19",
+  "Telangana|Jayashankar Bhoopalpally": "2026-12-19",
+  "Telangana|Jogulamba Gadwal": "2026-12-19",
+  "Telangana|Kamareddy": "2026-12-19",
+  "Telangana|Karimnagar": "2026-12-19",
+  "Telangana|Khammam": "2026-12-19",
+  "Telangana|Komaram Bheem Asifabad": "2026-12-19",
+  "Telangana|Mahabubabad": "2026-12-19",
+  "Telangana|Mahabubnagar": "2026-12-19",
+  "Telangana|Mancherial": "2026-12-19",
+  "Telangana|Medak": "2026-12-19",
+  "Telangana|Medchal": "2026-12-19",
+  "Telangana|Nagarkurnool": "2026-12-19",
+  "Telangana|Nalgonda": "2026-12-19",
+  "Telangana|Nirmal": "2026-12-19",
+  "Telangana|Nizamabad": "2026-12-19",
+  "Telangana|Peddapalli": "2026-12-19",
+  "Telangana|Rajanna Sircilla": "2026-12-19",
+  "Telangana|Rangareddy": "2026-12-19",
+  "Telangana|Sangareddy": "2026-12-19",
+  "Telangana|Siddipet": "2026-12-19",
+  "Telangana|Suryapet": "2026-12-19",
+  "Telangana|Vikarabad": "2026-12-19",
+  "Telangana|Wanaparthy": "2026-12-19",
+  "Telangana|Warangal (Rural)": "2026-12-19",
+  "Telangana|Warangal (Urban)": "2026-12-19",
+  "Telangana|Yadadri Bhuvanagiri": "2026-12-19",
+  "Tripura|Dhalai": "2026-12-19",
+  "Tripura|Gomati": "2026-12-19",
+  "Tripura|Khowai": "2026-12-19",
+  "Tripura|North Tripura": "2026-12-19",
+  "Tripura|Sepahijala": "2026-12-19",
+  "Tripura|South Tripura": "2026-12-19",
+  "Tripura|Unakoti": "2026-12-19",
+  "Tripura|West Tripura": "2026-12-19",
+  "Uttar Pradesh|Agra": "2026-12-19",
+  "Uttar Pradesh|Aligarh": "2026-12-19",
+  "Uttar Pradesh|Allahabad": "2026-12-19",
+  "Uttar Pradesh|Ambedkar Nagar": "2026-12-19",
+  "Uttar Pradesh|Amethi (Chatrapati Sahuji Mahraj Nagar)": "2026-12-19",
+  "Uttar Pradesh|Amroha (J.P. Nagar)": "2026-12-19",
+  "Uttar Pradesh|Auraiya": "2026-12-19",
+  "Uttar Pradesh|Azamgarh": "2026-12-19",
+  "Uttar Pradesh|Baghpat": "2026-12-19",
+  "Uttar Pradesh|Bahraich": "2026-12-19",
+  "Uttar Pradesh|Ballia": "2026-12-19",
+  "Uttar Pradesh|Balrampur": "2026-12-19",
+  "Uttar Pradesh|Banda": "2026-12-19",
+  "Uttar Pradesh|Barabanki": "2026-12-19",
+  "Uttar Pradesh|Bareilly": "2026-12-19",
+  "Uttar Pradesh|Basti": "2026-12-19",
+  "Uttar Pradesh|Bhadohi": "2026-12-19",
+  "Uttar Pradesh|Bijnor": "2026-12-19",
+  "Uttar Pradesh|Budaun": "2026-12-19",
+  "Uttar Pradesh|Bulandshahr": "2026-12-19",
+  "Uttar Pradesh|Chandauli": "2026-12-19",
+  "Uttar Pradesh|Chitrakoot": "2026-12-19",
+  "Uttar Pradesh|Deoria": "2026-12-19",
+  "Uttar Pradesh|Etah": "2026-12-19",
+  "Uttar Pradesh|Etawah": "2026-12-19",
+  "Uttar Pradesh|Faizabad": "2026-12-19",
+  "Uttar Pradesh|Farrukhabad": "2026-12-19",
+  "Uttar Pradesh|Fatehpur": "2026-12-19",
+  "Uttar Pradesh|Firozabad": "2026-12-19",
+  "Uttar Pradesh|Gautam Buddha Nagar": "2026-12-19",
+  "Uttar Pradesh|Ghaziabad": "2026-12-19",
+  "Uttar Pradesh|Ghazipur": "2026-12-19",
+  "Uttar Pradesh|Gonda": "2026-12-19",
+  "Uttar Pradesh|Gorakhpur": "2026-12-19",
+  "Uttar Pradesh|Hamirpur": "2026-12-19",
+  "Uttar Pradesh|Hapur (Panchsheel Nagar)": "2026-12-19",
+  "Uttar Pradesh|Hardoi": "2026-12-19",
+  "Uttar Pradesh|Hathras": "2026-12-19",
+  "Uttar Pradesh|Jalaun": "2026-12-19",
+  "Uttar Pradesh|Jaunpur": "2026-12-19",
+  "Uttar Pradesh|Jhansi": "2026-12-19",
+  "Uttar Pradesh|Kannauj": "2026-12-19",
+  "Uttar Pradesh|Kanpur Dehat": "2026-12-19",
+  "Uttar Pradesh|Kanpur Nagar": "2026-12-19",
+  "Uttar Pradesh|Kanshiram Nagar (Kasganj)": "2026-12-19",
+  "Uttar Pradesh|Kaushambi": "2026-12-19",
+  "Uttar Pradesh|Kushinagar (Padrauna)": "2026-12-19",
+  "Uttar Pradesh|Lakhimpur - Kheri": "2026-12-19",
+  "Uttar Pradesh|Lalitpur": "2026-12-19",
+  "Uttar Pradesh|Lucknow": "2026-12-19",
+  "Uttar Pradesh|Maharajganj": "2026-12-19",
+  "Uttar Pradesh|Mahoba": "2026-12-19",
+  "Uttar Pradesh|Mainpuri": "2026-12-19",
+  "Uttar Pradesh|Mathura": "2026-12-19",
+  "Uttar Pradesh|Mau": "2026-12-19",
+  "Uttar Pradesh|Meerut": "2026-12-19",
+  "Uttar Pradesh|Mirzapur": "2026-12-19",
+  "Uttar Pradesh|Moradabad": "2026-12-19",
+  "Uttar Pradesh|Muzaffarnagar": "2026-12-19",
+  "Uttar Pradesh|Pilibhit": "2026-12-19",
+  "Uttar Pradesh|Pratapgarh": "2026-12-19",
+  "Uttar Pradesh|RaeBareli": "2026-12-19",
+  "Uttar Pradesh|Rampur": "2026-12-19",
+  "Uttar Pradesh|Saharanpur": "2026-12-19",
+  "Uttar Pradesh|Sambhal (Bhim Nagar)": "2026-12-19",
+  "Uttar Pradesh|Sant Kabir Nagar": "2026-12-19",
+  "Uttar Pradesh|Shahjahanpur": "2026-12-19",
+  "Uttar Pradesh|Shamali (Prabuddh Nagar)": "2026-12-19",
+  "Uttar Pradesh|Shravasti": "2026-12-19",
+  "Uttar Pradesh|Siddharth Nagar": "2026-12-19",
+  "Uttar Pradesh|Sitapur": "2026-12-19",
+  "Uttar Pradesh|Sonbhadra": "2026-12-19",
+  "Uttar Pradesh|Sultanpur": "2026-12-19",
+  "Uttar Pradesh|Unnao": "2026-12-19",
+  "Uttar Pradesh|Varanasi": "2026-12-19",
+  "Uttarakhand|Almora": "2026-12-19",
+  "Uttarakhand|Bageshwar": "2026-12-19",
+  "Uttarakhand|Chamoli": "2026-12-19",
+  "Uttarakhand|Champawat": "2026-12-19",
+  "Uttarakhand|Dehradun": "2026-12-19",
+  "Uttarakhand|Haridwar": "2026-12-19",
+  "Uttarakhand|Nainital": "2026-12-19",
+  "Uttarakhand|Pauri Garhwal": "2026-12-19",
+  "Uttarakhand|Pithoragarh": "2026-12-19",
+  "Uttarakhand|Rudraprayag": "2026-12-19",
+  "Uttarakhand|Tehri Garhwal": "2026-12-19",
+  "Uttarakhand|Udham Singh Nagar": "2026-12-19",
+  "Uttarakhand|Uttarkashi": "2026-12-19",
+  "West Bengal|Alipurduar": "2026-12-19",
+  "West Bengal|Bankura": "2026-12-19",
+  "West Bengal|Birbhum": "2026-12-19",
+  "West Bengal|Burdwan (Bardhaman)": "2026-12-19",
+  "West Bengal|Cooch Behar": "2026-12-19",
+  "West Bengal|Dakshin Dinajpur (South Dinajpur)": "2026-12-19",
+  "West Bengal|Darjeeling": "2026-12-19",
+  "West Bengal|Hooghly": "2026-12-19",
+  "West Bengal|Howrah": "2026-12-19",
+  "West Bengal|Jalpaiguri": "2026-12-19",
+  "West Bengal|Kalimpong": "2026-12-19",
+  "West Bengal|Kolkata": "2026-12-19",
+  "West Bengal|Malda": "2026-12-19",
+  "West Bengal|Murshidabad": "2026-12-19",
+  "West Bengal|Nadia": "2026-12-19",
+  "West Bengal|Paschim Medinipur (West Medinipur)": "2026-12-19",
+  "West Bengal|Purba Medinipur (East Medinipur)": "2026-12-19",
+  "West Bengal|Purulia": "2026-12-19",
+  "West Bengal|Uttar Dinajpur (North Dinajpur)": "2026-12-19"
+ }
+}

@@ -1,7 +1,13 @@
 {
- "checked": null,
- "pages": 195,
- "opened": 0,
+ "checked": "2026-12-19",
+ "pages": 1240,
+ "opened": 1109,
+ "by_level": {
+  "central": 51,
+  "state": 129,
+  "city": 15,
+  "district": 1045
+ },
  "states": 36,
- "notices": 0
+ "notices": 176
 }
