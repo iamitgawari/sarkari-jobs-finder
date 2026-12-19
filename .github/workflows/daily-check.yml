@@ -1,10 +1,12 @@
-# Every morning: read official recruitment pages, list new notices in one GitHub issue,
-# remove listings that closed more than a week ago, and check that notice links still open.
+# Every morning: read official recruitment pages across India, add new official notices to the
+# site's notice list, list them in one GitHub issue, and remove listings that closed over a week ago.
+# On Sundays (and on a manual run) it also searches for district and district court websites.
 name: Daily listings check
 
 on:
   schedule:
-    - cron: "30 0 * * *"   # 06:00 India time
+    - cron: "30 0 * * *"   # 06:00 India time, every day
+    - cron: "0 23 * * 6"   # 04:30 India time on Sunday: also search for district websites
   workflow_dispatch: {}
 
 permissions:
@@ -18,23 +20,27 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+
+      - name: Find district websites (weekly)
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 23 * * 6' || hashFiles('state/district_sites.json') == ''
+        run: python3 -I scripts/find_district_sites.py
 
       - name: Read official pages and check listings
         id: check
         run: python3 -I scripts/check_sources.py
 
-      - name: Save what was seen and any removed listings
+      - name: Save notices, coverage and seen links
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/seen.json jobs.json
+          git add state/ jobs.json notices.json coverage.json
           if git diff --cached --quiet; then
             echo "Nothing to save."
           else
-            git commit -m "Daily check: update seen notices and remove closed listings"
+            git commit -m "Daily check: new official notices and coverage"
             git push
           fi
 

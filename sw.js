@@ -1,7 +1,7 @@
 // Keeps the jobs finder working offline. Stores only the site's own files and fonts.
 // The page and jobs.json are fetched from the network first, so new listings show at once.
-const CACHE = "jobs-finder-v1";
-const FILES = ["./", "index.html", "jobs.json", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"];
+const CACHE = "jobs-finder-v2";
+const FILES = ["./", "index.html", "jobs.json", "notices.json", "coverage.json", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
 });

@@ -715,6 +715,455 @@
       "apply": "https://mandya.dcourts.gov.in/online-recruitment/",
       "checked": "2026-12-19",
       "src": "secondary"
+    },
+    {
+      "id": "gsssb-fso-2026",
+      "level": "state",
+      "state": "Gujarat",
+      "type": "health",
+      "places": [],
+      "edu": 5,
+      "posts": 90,
+      "opens": "2026-10-27",
+      "last": "2026-12-28T23:59+05:30",
+      "en": {
+        "org": "Gujarat Subordinate Service Selection Board",
+        "title": "Food Safety Officer (Class 3)",
+        "edu": "Master's in Chemistry, or a degree in food technology, agriculture, biotech, microbiology, medicine or a related field.",
+        "age": "18 to 37 years, with relaxation.",
+        "fee": "₹500. ₹400 for some categories."
+      },
+      "hi": {
+        "org": "गुजरात गौण सेवा पसंदगी मंडल",
+        "title": "खाद्य सुरक्षा अधिकारी (वर्ग 3)",
+        "edu": "रसायन में स्नातकोत्तर, या खाद्य तकनीक, कृषि, बायोटेक, सूक्ष्मजीव विज्ञान, चिकित्सा या संबंधित डिग्री।",
+        "age": "18 से 37 साल, छूट के साथ।",
+        "fee": "₹500. कुछ वर्गों के लिए ₹400।"
+      },
+      "notice": "https://ojas.gujarat.gov.in/ojas1/AdvtDetailFiles/GSSSB_202627_465.pdf",
+      "apply": "https://ojas.gujarat.gov.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "wbpsc-lda-2026",
+      "level": "state",
+      "state": "West Bengal",
+      "type": "exam",
+      "places": [],
+      "edu": 1,
+      "posts": 270,
+      "opens": "2026-12-07",
+      "last": "2026-12-27T15:00+05:30",
+      "en": {
+        "org": "West Bengal Public Service Commission",
+        "title": "Livestock Development Assistant",
+        "edu": "Madhyamik (10th) and a one-year Prani Sampad Bikash training certificate.",
+        "age": "18 to 45 years on 1 January 2024, as the notice states.",
+        "fee": "No fee."
+      },
+      "hi": {
+        "org": "पश्चिम बंगाल लोक सेवा आयोग",
+        "title": "पशुधन विकास सहायक",
+        "edu": "माध्यमिक (10वीं) और एक साल का प्राणी संपद विकास प्रशिक्षण प्रमाणपत्र।",
+        "age": "नोटिस के अनुसार 1 जनवरी 2024 को 18 से 45 साल।",
+        "fee": "शुल्क नहीं।"
+      },
+      "notice": "https://psc.wb.gov.in/Download?param1=Ad_20261130150624_Detailed_Advt_Livestock_Development_Assistant-23_2024.pdf&param2=advertisement",
+      "apply": "https://psc.wb.gov.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "apsrtc-nellore-iti-2026",
+      "level": "state",
+      "state": "Andhra Pradesh",
+      "type": "apprentice",
+      "places": [
+        "Nellore",
+        "Prakasam",
+        "Tirupati",
+        "Chittoor"
+      ],
+      "edu": 3,
+      "posts": 301,
+      "opens": "2026-12-04",
+      "last": "2026-12-28T23:59+05:30",
+      "en": {
+        "org": "APSRTC, Nellore zone",
+        "title": "ITI apprentices: Diesel Mechanic, Electrician, Fitter and more",
+        "edu": "ITI in the trade from an ITI in Nellore, Prakasam, Markapuram, Tirupati or Chittoor district. Send document copies by 31 December.",
+        "age": "See the notice.",
+        "fee": "₹118, paid at certificate verification."
+      },
+      "hi": {
+        "org": "APSRTC, नेल्लोर ज़ोन",
+        "title": "ITI अप्रेंटिस: डीज़ल मैकेनिक, इलेक्ट्रीशियन, फ़िटर आदि",
+        "edu": "नेल्लोर, प्रकाशम, मरकापुरम, तिरुपति या चित्तूर ज़िले के ITI से उसी ट्रेड में ITI। दस्तावेज़ 31 दिसंबर तक भेजें।",
+        "age": "नोटिस देखें।",
+        "fee": "₹118, प्रमाणपत्र जाँच के समय।"
+      },
+      "notice": "https://apsrtc.ap.gov.in/Tenders/ITI%20Apprenti-NLR281226.pdf",
+      "apply": "https://www.apprenticeshipindia.gov.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "appsc-diet-2026",
+      "level": "state",
+      "state": "Andhra Pradesh",
+      "type": "education",
+      "places": [],
+      "edu": 5,
+      "posts": 160,
+      "opens": "2026-12-07",
+      "last": "2026-12-31T23:55+05:30",
+      "en": {
+        "org": "Andhra Pradesh Public Service Commission",
+        "title": "Senior Lecturer and Lecturer, DIET and SCERT",
+        "edu": "Master's with 55%, B.Ed and M.Ed. SCERT Lecturer also needs NET/APSET or a PhD.",
+        "age": "18 to 44 years on 1 July 2026.",
+        "fee": "₹250 processing plus ₹120 exam fee."
+      },
+      "hi": {
+        "org": "आंध्र प्रदेश लोक सेवा आयोग",
+        "title": "वरिष्ठ व्याख्याता और व्याख्याता, DIET और SCERT",
+        "edu": "55% के साथ स्नातकोत्तर, B.Ed और M.Ed. SCERT व्याख्याता के लिए NET/APSET या PhD भी।",
+        "age": "1 जुलाई 2026 को 18 से 44 साल।",
+        "fee": "₹250 प्रोसेसिंग और ₹120 परीक्षा शुल्क।"
+      },
+      "notice": "https://psc.ap.gov.in/Documents/NotificationDocuments/DIET_DetailedNotification_07122026.pdf",
+      "apply": "https://psc.ap.gov.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "kerala-hc-sysasst-2026",
+      "level": "state",
+      "state": "Kerala",
+      "type": "court",
+      "places": [],
+      "edu": 3,
+      "posts": 90,
+      "opens": "2026-12-20",
+      "last": "2026-12-29T23:59+05:30",
+      "en": {
+        "org": "High Court of Kerala",
+        "title": "System Assistant, district courts (contract)",
+        "edu": "3-year diploma in computer or electronics, or B.Sc Computer Science or BCA, plus 2 years of hardware work.",
+        "age": "Born on or after 2 January 1985.",
+        "fee": "No fee."
+      },
+      "hi": {
+        "org": "केरल उच्च न्यायालय",
+        "title": "सिस्टम असिस्टेंट, ज़िला न्यायालय (अनुबंध)",
+        "edu": "कंप्यूटर या इलेक्ट्रॉनिक्स में 3 साल का डिप्लोमा, या B.Sc कंप्यूटर साइंस या BCA, और 2 साल का हार्डवेयर अनुभव।",
+        "age": "जन्म 2 जनवरी 1985 या उसके बाद।",
+        "fee": "शुल्क नहीं।"
+      },
+      "notice": "https://hckrecruitment.keralacourts.in/",
+      "apply": "https://hckrecruitment.keralacourts.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "kerala-psc-dec-2026",
+      "level": "state",
+      "state": "Kerala",
+      "type": "exam",
+      "places": [],
+      "edu": 1,
+      "posts": 62,
+      "opens": null,
+      "last": "2026-12-30T23:59+05:30",
+      "en": {
+        "org": "Kerala Public Service Commission",
+        "title": "Beat Forest Officer, Electrician, Fitter, Pharmacist, Assistant Professor and more",
+        "edu": "Depends on the post: from SSLC with ITI up to MS/DNB. Some posts are only for certain communities or districts.",
+        "age": "Depends on the post, mostly 18 to 40.",
+        "fee": "No fee."
+      },
+      "hi": {
+        "org": "केरल लोक सेवा आयोग",
+        "title": "बीट वन अधिकारी, इलेक्ट्रीशियन, फ़िटर, फ़ार्मासिस्ट, सहायक प्रोफ़ेसर आदि",
+        "edu": "पद के अनुसार: ITI के साथ SSLC से लेकर MS/DNB तक। कुछ पद केवल कुछ समुदायों या ज़िलों के लिए।",
+        "age": "पद के अनुसार, ज़्यादातर 18 से 40।",
+        "fee": "शुल्क नहीं।"
+      },
+      "notice": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30112026",
+      "apply": "https://thulasi.psc.kerala.gov.in/thulasi/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "ossc-ile21-2026",
+      "level": "state",
+      "state": "Odisha",
+      "type": "exam",
+      "places": [],
+      "edu": 2,
+      "posts": 132,
+      "opens": "2026-11-25",
+      "last": "2026-12-28T23:59+05:30",
+      "en": {
+        "org": "Odisha Staff Selection Commission",
+        "title": "Tax and Fees Collector, Technical Assistant, Weaving Supervisor and more",
+        "edu": "12th for Tax and Fees Collector (80 posts, SC/ST special drive); diploma or training for the other posts. Pay the fee by 24 December.",
+        "age": "18 or 21 to 42 years on 1 January 2026.",
+        "fee": "₹500. No fee for SC/ST/PwD."
+      },
+      "hi": {
+        "org": "ओडिशा कर्मचारी चयन आयोग",
+        "title": "कर एवं शुल्क संग्रहकर्ता, तकनीकी सहायक, बुनाई पर्यवेक्षक आदि",
+        "edu": "कर संग्रहकर्ता (80 पद, SC/ST विशेष भर्ती) के लिए 12वीं; बाकी के लिए डिप्लोमा या प्रशिक्षण। शुल्क 24 दिसंबर तक।",
+        "age": "1 जनवरी 2026 को 18 या 21 से 42 साल।",
+        "fee": "₹500. SC/ST/PwD के लिए शुल्क नहीं।"
+      },
+      "notice": "https://www.ossc.gov.in/Public/OSSC/Default.aspx",
+      "apply": "https://www.ossc.gov.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "siddipet-pwd-backlog-2026",
+      "level": "district",
+      "state": "Telangana",
+      "type": "revenue",
+      "places": [
+        "Siddipet"
+      ],
+      "edu": 0,
+      "posts": 30,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:00+05:30",
+      "en": {
+        "org": "Collectorate, Siddipet",
+        "title": "Backlog posts for persons with disabilities: Office Subordinate, Junior Assistant and more",
+        "edu": "Only for persons with 40% or more disability who studied 4 years in Siddipet district. From reading and writing up to a degree, by post.",
+        "age": "18 to 54 years on 1 July 2026.",
+        "fee": "Apply on paper to the District Collector, Siddipet."
+      },
+      "hi": {
+        "org": "कलेक्टरेट, सिद्दीपेट",
+        "title": "दिव्यांगजनों के लिए बैकलॉग पद: ऑफ़िस सबऑर्डिनेट, जूनियर असिस्टेंट आदि",
+        "edu": "केवल 40% या ज़्यादा दिव्यांगता वाले, जिन्होंने सिद्दीपेट ज़िले में 4 साल पढ़ाई की हो। पद के अनुसार पढ़ना-लिखना से स्नातक तक।",
+        "age": "1 जुलाई 2026 को 18 से 54 साल।",
+        "fee": "ज़िला कलेक्टर, सिद्दीपेट को काग़ज़ी आवेदन।"
+      },
+      "notice": "https://cdn.s3waas.gov.in/s38613985ec49eb8f757ae6439e879bb2a/uploads/2026/12/17974053844360.pdf",
+      "apply": "https://siddipet.telangana.gov.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "pspcl-lineman-2026",
+      "level": "state",
+      "state": "Punjab",
+      "type": "apprentice",
+      "places": [],
+      "edu": 3,
+      "posts": 2500,
+      "opens": "2026-12-01",
+      "last": "2026-12-29T23:59+05:30",
+      "en": {
+        "org": "PSPCL and PSTCL (Punjab power companies)",
+        "title": "Lineman (Apprentice)",
+        "edu": "ITI in Electrician or Wireman, Punjabi at matric level, Punjab domicile. Pay the fee by 31 December.",
+        "age": "At least 18 on 1 January 2026.",
+        "fee": "₹1,416. ₹708 for SC/PwD."
+      },
+      "hi": {
+        "org": "PSPCL और PSTCL (पंजाब बिजली कंपनियाँ)",
+        "title": "लाइनमैन (अप्रेंटिस)",
+        "edu": "इलेक्ट्रीशियन या वायरमैन में ITI, मैट्रिक स्तर पर पंजाबी, पंजाब निवासी। शुल्क 31 दिसंबर तक।",
+        "age": "1 जनवरी 2026 को कम से कम 18 साल।",
+        "fee": "₹1,416. SC/PwD के लिए ₹708।"
+      },
+      "notice": "https://home.pspcl.in/LatestNewsDoc/Advertisement2026-27-FINAL(1)-30_11_2026_04_33_05.pdf",
+      "apply": "https://recruitment.pspcl.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "kokrajhar-dcpu-2026",
+      "level": "district",
+      "state": "Assam",
+      "type": "other",
+      "places": [
+        "Kokrajhar"
+      ],
+      "edu": 0,
+      "posts": 25,
+      "opens": null,
+      "last": "2027-01-07T23:59+05:30",
+      "en": {
+        "org": "District Child Protection Unit, Kokrajhar",
+        "title": "Ayah, Nurse, Cook, Accountant, Counsellor and more",
+        "edu": "From 8th pass (Ayah, Chowkidar) up to a postgraduate degree. Many posts are for local candidates.",
+        "age": "As per Assam government rules.",
+        "fee": "Apply on paper to the DCPU office, Kokrajhar."
+      },
+      "hi": {
+        "org": "ज़िला बाल संरक्षण इकाई, कोकराझार",
+        "title": "आया, नर्स, रसोइया, लेखाकार, परामर्शदाता आदि",
+        "edu": "8वीं पास (आया, चौकीदार) से स्नातकोत्तर तक। कई पद स्थानीय उम्मीदवारों के लिए।",
+        "age": "असम सरकार के नियमों के अनुसार।",
+        "fee": "DCPU कार्यालय, कोकराझार में काग़ज़ी आवेदन।"
+      },
+      "notice": "https://kokrajhar.assam.gov.in/sites/default/files/public_utility/DCPU%20Recruitment%202026_0.pdf",
+      "apply": null,
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "ramgarh-court-2026",
+      "level": "district",
+      "state": "Jharkhand",
+      "type": "court",
+      "places": [
+        "Ramgarh"
+      ],
+      "edu": 1,
+      "posts": 13,
+      "opens": null,
+      "last": "2027-01-13T17:00+05:30",
+      "en": {
+        "org": "Civil Court, Ramgarh",
+        "title": "Peon / Orderly and Sweeper",
+        "edu": "10th pass. Sweeper also needs 2 years of experience.",
+        "age": "18 to 35 (37 BC/EBC, 38 women, 40 SC/ST) on 14 December 2026.",
+        "fee": "Handwritten application by post or by hand; it must reach the court by the last date."
+      },
+      "hi": {
+        "org": "सिविल कोर्ट, रामगढ़",
+        "title": "चपरासी / आदेशपाल और सफ़ाईकर्मी",
+        "edu": "10वीं पास। सफ़ाईकर्मी के लिए 2 साल का अनुभव भी।",
+        "age": "14 दिसंबर 2026 को 18 से 35 (BC/EBC 37, महिलाएँ 38, SC/ST 40)।",
+        "fee": "हाथ से लिखा आवेदन डाक से या हाथ से; अंतिम तारीख तक कोर्ट पहुँचे।"
+      },
+      "notice": "https://cdnbbsr.s3waas.gov.in/s3ec02d9896106ca98d3d05b8cbdf4fd8b/uploads/2026/12/2026121142.pdf",
+      "apply": "https://ramgarh.dcourts.gov.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "cgssb-subengineer-2026",
+      "level": "state",
+      "state": "Chhattisgarh",
+      "type": "exam",
+      "places": [],
+      "edu": 3,
+      "posts": 215,
+      "opens": "2026-12-15",
+      "last": "2027-01-08T17:00+05:30",
+      "en": {
+        "org": "Chhattisgarh Staff Selection Board",
+        "title": "Sub Engineer (Civil, Electrical)",
+        "edu": "3-year engineering diploma or B.E./B.Tech in the branch.",
+        "age": "21 to 45 years (with relaxation) on 1 January 2026.",
+        "fee": "₹350. ₹250 OBC, ₹200 SC/ST/PwBD."
+      },
+      "hi": {
+        "org": "छत्तीसगढ़ कर्मचारी चयन मंडल",
+        "title": "उप अभियंता (सिविल, विद्युत)",
+        "edu": "शाखा में 3 साल का इंजीनियरिंग डिप्लोमा या B.E./B.Tech।",
+        "age": "1 जनवरी 2026 को 21 से 45 साल (छूट सहित)।",
+        "fee": "₹350. OBC ₹250, SC/ST/PwBD ₹200।"
+      },
+      "notice": "https://cgssb.cgstate.gov.in/Post?PostID=G10027ONLINE",
+      "apply": "https://cgssb.cgstate.gov.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "orchha-grs-2026",
+      "level": "panchayat",
+      "state": "Chhattisgarh",
+      "type": "local",
+      "places": [
+        "Narayanpur",
+        "Orchha"
+      ],
+      "edu": 2,
+      "posts": 33,
+      "opens": null,
+      "last": "2027-01-04T17:30+05:30",
+      "en": {
+        "org": "Janpad Panchayat Orchha, Narayanpur district",
+        "title": "Gram Rozgar Sahayak, 33 gram panchayats",
+        "edu": "12th pass (10th for SC/ST, 8th accepted in Bastar and Surguja divisions). Must live in that gram panchayat.",
+        "age": "21 to 40 years on 1 January 2026.",
+        "fee": "Apply on paper to the CEO, Janpad Panchayat Orchha."
+      },
+      "hi": {
+        "org": "जनपद पंचायत ओरछा, नारायणपुर ज़िला",
+        "title": "ग्राम रोज़गार सहायक, 33 ग्राम पंचायतें",
+        "edu": "12वीं पास (SC/ST के लिए 10वीं, बस्तर और सरगुजा संभाग में 8वीं)। उसी ग्राम पंचायत के निवासी हों।",
+        "age": "1 जनवरी 2026 को 21 से 40 साल।",
+        "fee": "मुख्य कार्यपालन अधिकारी, जनपद पंचायत ओरछा को काग़ज़ी आवेदन।"
+      },
+      "notice": "https://cdn.s3waas.gov.in/s32afe4567e1bf64d32a5527244d104cea/uploads/2026/12/17973130018313.pdf",
+      "apply": "https://www.narayanpur.gov.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "uksssc-constable-2026",
+      "level": "state",
+      "state": "Uttarakhand",
+      "type": "police",
+      "places": [],
+      "edu": 2,
+      "posts": 1684,
+      "opens": "2026-12-08",
+      "last": "2026-12-30T23:59+05:30",
+      "en": {
+        "org": "Uttarakhand Subordinate Service Selection Commission",
+        "title": "Constable, Fireman, Forest Guard, Jail Guard and more",
+        "edu": "12th pass, with post-wise physical standards.",
+        "age": "18 to 25 for constable and fireman; up to 35 for some posts, on 1 July 2026.",
+        "fee": "₹300. ₹150 for UK SC/ST/EWS/PwD. No fee for orphans."
+      },
+      "hi": {
+        "org": "उत्तराखंड अधीनस्थ सेवा चयन आयोग",
+        "title": "आरक्षी, फ़ायरमैन, वन आरक्षी, बंदी रक्षक आदि",
+        "edu": "12वीं पास, पद के अनुसार शारीरिक मानक।",
+        "age": "1 जुलाई 2026 को आरक्षी और फ़ायरमैन 18 से 25; कुछ पदों के लिए 35 तक।",
+        "fee": "₹300. UK SC/ST/EWS/PwD के लिए ₹150. अनाथ के लिए शुल्क नहीं।"
+      },
+      "notice": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
+      "apply": "https://sssc.uk.gov.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "hprca-fire-2026",
+      "level": "state",
+      "state": "Himachal Pradesh",
+      "type": "police",
+      "places": [],
+      "edu": 2,
+      "posts": 232,
+      "opens": "2026-12-21T10:00+05:30",
+      "last": "2027-01-15T23:59+05:30",
+      "en": {
+        "org": "HP Rajya Chayan Aayog",
+        "title": "Fireman and Sub Fire Officer (job trainee)",
+        "edu": "Fireman: Home Guards member or ex-serviceman with 12th and fire training. Sub Fire Officer: science graduate or B.E.",
+        "age": "18 to 45 years on 1 January 2026.",
+        "fee": "₹800."
+      },
+      "hi": {
+        "org": "हिमाचल प्रदेश राज्य चयन आयोग",
+        "title": "फ़ायरमैन और सब फ़ायर ऑफ़िसर (जॉब ट्रेनी)",
+        "edu": "फ़ायरमैन: 12वीं और अग्निशमन प्रशिक्षण के साथ होम गार्ड सदस्य या पूर्व सैनिक। सब फ़ायर ऑफ़िसर: विज्ञान स्नातक या B.E.",
+        "age": "1 जनवरी 2026 को 18 से 45 साल।",
+        "fee": "₹800।"
+      },
+      "notice": "https://hprca.hp.gov.in/",
+      "apply": "https://hprca.hp.gov.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
     }
   ],
   "upcoming": [

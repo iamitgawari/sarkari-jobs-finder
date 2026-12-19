@@ -64,6 +64,12 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--link);outline-offse
 .note{background:var(--chklt);border-radius:14px;padding:12px 14px;font-size:15px;margin:18px 0 0}
 h2{font-size:21px;margin:26px 0 10px}
 .empty{padding:16px;text-align:center;color:var(--soft)}
+.hint{font-size:15px;color:var(--soft);margin:-4px 0 10px}
+.nl{display:grid;gap:8px}
+.n{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.n a{color:var(--link);font-weight:600;text-underline-offset:3px;overflow-wrap:anywhere}
+.n p{margin:2px 0 0;font-size:13px;color:var(--soft)}
+.more{margin-top:12px;min-height:48px;padding:0 20px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 16px Mukta,sans-serif;cursor:pointer}
 footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--soft);font-size:14px}
 footer p{margin:0 0 8px}
 </style>
@@ -94,9 +100,10 @@ footer p{margin:0 0 8px}
   <p class="count" id="count" aria-live="polite"></p>
   <div class="list" id="list"></div>
   <div id="up"></div>
+  <div id="nt"></div>
   <p class="note" id="safe"></p>
 </main>
-<footer><p id="foot"></p><p id="foot2"></p></footer>
+<footer><p id="foot"></p><p id="cov"></p><p id="foot2"></p></footer>
 
 <script>
 // States and union territories: [value used in jobs.json, Hindi name]
@@ -120,7 +127,10 @@ up:"Announced, not open yet",upnote:"Official page",
 safe:"Applying for a government job never needs an agent or a payment outside the official website. Only pay the fee shown in the notice, on the official site. If someone promises a job for money, it is a fraud.",
 foot:d=>`Listings updated on ${d}. Closed jobs hide on their own after the last date. New notices from official recruitment pages are checked every day, and each one is added after a person reads it.`,
 foot2:"This is an independent helper, not a government website. Always read the official notice before applying.",
-sh:(j,d)=>`${j.title} (${j.org}). Last date: ${d}. Official notice: `,err:"The job list couldn't load. Check your connection and try again.",time:"at"},
+sh:(j,d)=>`${j.title} (${j.org}). Last date: ${d}. Official notice: `,err:"The job list couldn't load. Check your connection and try again.",time:"at",
+nt:n=>`Latest official notices (${n.toLocaleString("en-IN")})`,nthint:"Found automatically each day on official recruitment pages in the last 45 days. Open a notice to see who can apply and the last date.",
+ntnone:"No new official notice matches these choices yet.",seen:d=>`first seen ${d}`,more:"Show more notices",
+cov:(c,d)=>`Watching ${c.pages.toLocaleString("en-IN")} official recruitment pages across ${c.states} states and union territories.`+(c.checked?` ${c.opened.toLocaleString("en-IN")} opened in the last check on ${d}.`:"")},
 hi:{tag:"स्वतंत्र सहायक · सरकारी वेबसाइट नहीं",h1:"खुली सरकारी नौकरियाँ",sub:"पूरे भारत की केंद्र, राज्य, ज़िला, शहर और ग्राम पंचायत भर्तियाँ, हर एक के साथ आधिकारिक नोटिस और अंतिम तारीख।",
 where:"भर्ती कौन कर रहा है",w:{all:"सभी",central:"केंद्र",state:"राज्य",district:"ज़िला",city:"शहर",panchayat:"ग्राम पंचायत"},lbedu:"आपकी सबसे ऊँची पढ़ाई",lbq:"खोजें",qph:"पद, विभाग, ज़िला या शहर",
 lbstate:"राज्य या केंद्र शासित प्रदेश",allst:"पूरा भारत",lbtype:"नौकरी का प्रकार",ty:TY_HI,
@@ -136,12 +146,15 @@ up:"घोषणा हुई, आवेदन अभी शुरू नही�
 safe:"सरकारी नौकरी के आवेदन के लिए किसी एजेंट या आधिकारिक वेबसाइट के बाहर पैसे की ज़रूरत नहीं होती। केवल नोटिस में लिखा शुल्क, आधिकारिक साइट पर ही भरें। पैसे लेकर नौकरी का वादा करने वाला धोखेबाज़ है।",
 foot:d=>`सूची ${d} को अपडेट की गई। अंतिम तारीख के बाद बंद नौकरियाँ अपने-आप छिप जाती हैं। आधिकारिक भर्ती पेजों के नए नोटिस हर दिन जाँचे जाते हैं, और हर एक को पढ़कर ही जोड़ा जाता है।`,
 foot2:"यह एक स्वतंत्र सहायक है, सरकारी वेबसाइट नहीं। आवेदन से पहले हमेशा आधिकारिक नोटिस पढ़ें।",
-sh:(j,d)=>`${j.title} (${j.org})। अंतिम तारीख: ${d}। आधिकारिक नोटिस: `,err:"नौकरियों की सूची नहीं खुल सकी। इंटरनेट जाँचकर फिर कोशिश करें।",time:"समय"}
+sh:(j,d)=>`${j.title} (${j.org})। अंतिम तारीख: ${d}। आधिकारिक नोटिस: `,err:"नौकरियों की सूची नहीं खुल सकी। इंटरनेट जाँचकर फिर कोशिश करें।",time:"समय",
+nt:n=>`ताज़ा आधिकारिक नोटिस (${n.toLocaleString("en-IN")})`,nthint:"पिछले 45 दिनों में आधिकारिक भर्ती पेजों से हर दिन अपने-आप जुटाए गए। कौन आवेदन कर सकता है और अंतिम तारीख जानने के लिए नोटिस खोलें।",
+ntnone:"इन विकल्पों से अभी कोई नया आधिकारिक नोटिस नहीं मिला।",seen:d=>`पहली बार ${d} को दिखा`,more:"और नोटिस दिखाएँ",
+cov:(c,d)=>`${c.states} राज्यों और केंद्र शासित प्रदेशों के ${c.pages.toLocaleString("en-IN")} आधिकारिक भर्ती पेजों पर नज़र।`+(c.checked?` ${d} की पिछली जाँच में ${c.opened.toLocaleString("en-IN")} पेज खुले।`:"")}
 };
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https:\/\//i.test(u||"")?u:"";
-let st={lang:/^hi/i.test(navigator.language||"")?"hi":"en",w:"all",state:"",type:"all",edu:6,q:""},D=null;
+let st={lang:/^hi/i.test(navigator.language||"")?"hi":"en",w:"all",state:"",type:"all",edu:6,q:"",shown:50},D=null,N=null,C=null;
 const L=()=>T[st.lang];
 // Dates are compared on India time, whatever the phone's own time zone.
 const istDay=t=>new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata",year:"numeric",month:"2-digit",day:"2-digit"}).format(t);
@@ -161,7 +174,7 @@ let built="";
 function controls(t){if(built==st.lang){$("where").querySelectorAll("[data-w]").forEach(b=>b.setAttribute("aria-pressed",st.w==b.dataset.w));return}built=st.lang;
 $("where").setAttribute("aria-label",t.where);
 $("where").innerHTML=Object.keys(t.w).map(k=>`<button type="button" class="chip" data-w="${k}" aria-pressed="${st.w==k}">${esc(t.w[k])}</button>`).join("");
-$("where").querySelectorAll("[data-w]").forEach(b=>b.addEventListener("click",()=>{st.w=b.dataset.w;render()}));
+$("where").querySelectorAll("[data-w]").forEach(b=>b.addEventListener("click",()=>{st.w=b.dataset.w;st.shown=50;render()}));
 $("lb-state").textContent=t.lbstate;$("lb-type").textContent=t.lbtype;
 const sEl=$("state"),sorted=[...STATES].sort((a,b)=>(st.lang=="hi"?a[1].localeCompare(b[1],"hi"):a[0].localeCompare(b[0])));
 sEl.innerHTML=`<option value="">${esc(t.allst)}</option>`+sorted.map(x=>`<option value="${esc(x[0])}">${esc(st.lang=="hi"?x[1]:x[0])}</option>`).join("");sEl.value=st.state;
@@ -171,7 +184,7 @@ function head(){const t=L();document.documentElement.lang=st.lang;["tag","h1","s
 $("lb-where").textContent=t.where;$("lb-edu").textContent=t.lbedu;$("lb-q").textContent=t.lbq;$("q").placeholder=t.qph;$("safe").textContent=t.safe;
 controls(t);
 $("l-hi").setAttribute("aria-pressed",st.lang=="hi");$("l-en").setAttribute("aria-pressed",st.lang=="en");
-if(D){$("foot").textContent=t.foot(fmt(D.updated));}$("foot2").textContent=t.foot2}
+if(D){$("foot").textContent=t.foot(fmt(D.updated));}$("cov").textContent=C?t.cov(C,C.checked?fmt(C.checked):""):"";$("foot2").textContent=t.foot2}
 function card(j,t){const d=j[st.lang],now=Date.now(),notYet=j.opens&&at(j.opens)>now,left=daysTo(j.last);
 const status=notYet?`<span class="pill up">${esc(t.opensOn(fmt(j.opens)))}</span>`:`<span class="pill ${left<=3?"soon":"ok"}">${esc(t.left(left))}</span>`;
 const n=safeUrl(j.notice),a=safeUrl(j.apply),lastTxt=fmt(j.last,true);
@@ -190,15 +203,26 @@ $("count").innerHTML=t.count(m.length,hidden);
 $("list").innerHTML=m.length?m.map(j=>card(j,t)).join(""):`<div class="j empty">${esc(t.none)}</div>`;
 const ups=(D.upcoming||[]).filter(j=>fits(j,q));
 $("up").innerHTML=ups.length?`<h2>${esc(t.up)}</h2><div class="list">${ups.map(j=>{const d=j[st.lang],n=safeUrl(j.notice);
-return`<article class="j"><div class="k"><span class="pill lv">${esc(t.lv[j.level])}</span><span class="org">${esc(d.org)}</span></div><h3>${esc(d.title)}</h3><p>${esc(d.note)}</p>${n?`<div class="acts"><a href="${esc(n)}" target="_blank" rel="noopener">${esc(t.upnote)} ↗</a></div>`:""}</article>`}).join("")}</div>`:""}
-$("edu").addEventListener("change",e=>{st.edu=+e.target.value;render()});
-$("state").addEventListener("change",e=>{st.state=e.target.value;render()});
-$("type").addEventListener("change",e=>{st.type=e.target.value;render()});
-$("q").addEventListener("input",e=>{st.q=e.target.value;render()});
+return`<article class="j"><div class="k"><span class="pill lv">${esc(t.lv[j.level])}</span><span class="org">${esc(d.org)}</span></div><h3>${esc(d.title)}</h3><p>${esc(d.note)}</p>${n?`<div class="acts"><a href="${esc(n)}" target="_blank" rel="noopener">${esc(t.upnote)} ↗</a></div>`:""}</article>`}).join("")}</div>`:"";
+notices(t,q)}
+// Notices found automatically on official pages. Level, state and search apply; education and type are unknown.
+function notices(t,q){if(!N){$("nt").innerHTML="";return}
+const m=N.notices.filter(n=>(st.w=="all"||n.lv==st.w)&&(!st.state||n.st==st.state||n.lv=="central")&&(st.type=="all")&&(!q||[n.t,n.src,n.st,stName(n.st)].join(" ").toLowerCase().includes(q)));
+const list=m.slice(0,st.shown).map(n=>{const u=safeUrl(n.u);if(!u)return"";const where=n.st&&n.st!="All India"?` · ${esc(stName(n.st))}`:"";
+return`<div class="n"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n.t)} ↗</a><p>${esc(n.src)}${where} · ${esc(t.seen(fmt(n.seen)))}</p></div>`}).join("");
+$("nt").innerHTML=`<h2>${esc(t.nt(m.length))}</h2><p class="hint">${esc(t.nthint)}</p>`+(m.length?`<div class="nl">${list}</div>`:`<div class="j empty">${esc(t.ntnone)}</div>`)+(m.length>st.shown?`<button type="button" class="more" id="more">${esc(t.more)}</button>`:"");
+$("more")?.addEventListener("click",()=>{st.shown+=100;notices(L(),st.q.trim().toLowerCase())})}
+$("edu").addEventListener("change",e=>{st.edu=+e.target.value;st.shown=50;render()});
+$("state").addEventListener("change",e=>{st.state=e.target.value;st.shown=50;render()});
+$("type").addEventListener("change",e=>{st.type=e.target.value;st.shown=50;render()});
+$("q").addEventListener("input",e=>{st.q=e.target.value;st.shown=50;render()});
 $("l-hi").addEventListener("click",()=>{st.lang="hi";render()});
 $("l-en").addEventListener("click",()=>{st.lang="en";render()});
 render();
-fetch("jobs.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;render()}).catch(()=>{$("list").innerHTML=`<div class="j empty">${esc(L().err)}</div>`});
+const get=f=>fetch(f,{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()});
+get("jobs.json").then(d=>{D=d;render()}).catch(()=>{$("list").innerHTML=`<div class="j empty">${esc(L().err)}</div>`});
+get("notices.json").then(d=>{N=d;render()}).catch(()=>{});
+get("coverage.json").then(d=>{C=d;render()}).catch(()=>{});
 if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
 </script>
 </body>

@@ -6,11 +6,15 @@
 2. Looks at jobs.json: which listings close soon, which have closed, and
    whether each open listing's notice link still opens.
 3. Removes listings whose last date passed more than PRUNE_DAYS ago.
-4. Writes report.md, and prints "changes=yes" to $GITHUB_OUTPUT when the
-   report has something new to review.
+4. Writes notices.json: every new recruitment notice link found on an official
+   page in the last NOTICE_DAYS days, which the site shows as a separate list
+   of official notices (title, link, source, date first seen). Details such as
+   the last date are not guessed; people open the notice to read them.
+5. Writes coverage.json (how many pages were read) and report.md, and prints
+   "changes=yes" to $GITHUB_OUTPUT when the report has something to review.
 
-It never adds a job by itself: a person checks each new notice and adds it
-to jobs.json, because a wrong last date would mislead applicants.
+Checked listings with summaries live in jobs.json and are added by a person,
+because a wrong last date would mislead applicants.
 Uses only the Python standard library.
 """
 import argparse, concurrent.futures as cf, datetime as dt, hashlib, html.parser, json, os, re, sys, urllib.error, urllib.parse, urllib.request
@@ -18,12 +22,19 @@ import argparse, concurrent.futures as cf, datetime as dt, hashlib, html.parser,
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 UA = "Mozilla/5.0 (compatible; sarkari-jobs-finder-check/1.0)"
 PRUNE_DAYS = 7
+NOTICE_DAYS = 45
+NOTICE_MAX = 6000
 SOON_DAYS = 3
 WORDS = re.compile(
     r"recruit|advert|advt|vacanc|notification|notice|walk.?in|apprentice|post|bharti|"
     r"exam|engagement|contract|deputation|भरती|भर्ती|जाहिरात|रिक्त|पद|अधिसूचना|विज्ञापन",
     re.I)
 SKIP = re.compile(r"^(javascript:|mailto:|tel:|#)", re.I)
+# Stricter test for the public list of notices: recruitment words only, and no results or admit cards.
+HIRE = re.compile(r"recruit|advertis|advt|vacanc|walk.?in|apprentic|engagement|contractual|on contract|deputation|"
+                  r"bharti|bharati|भरती|भर्ती|जाहिरात|रिक्त|नियुक्ति|विज्ञापन|appointment of|posts? of|filling up", re.I)
+NOT_HIRE = re.compile(r"result|answer.?key|admit.?card|call.?letter|syllabus|merit.?list|marks|selected|"
+                      r"tender|auction|quotation|cancel|परिणाम|निकाल|प्रवेश पत्र", re.I)
 
 
 class Links(html.parser.HTMLParser):
@@ -109,6 +120,15 @@ def main():
     root = a.root
     now = dt.datetime.now(IST)
     sources = json.load(open(os.path.join(root, "scripts", "sources.json"), encoding="utf-8"))["sources"]
+    ds_path = os.path.join(root, "state", "district_sites.json")
+    if os.path.exists(ds_path):
+        # Written weekly by find_district_sites.py: "notice" is the district's recruitment page, "court" the district court's.
+        for key, d in json.load(open(ds_path, encoding="utf-8")).get("sites", {}).items():
+            slug = re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-")
+            for kind, label in (("notice", "district"), ("court", "district court")):
+                if d.get(kind):
+                    sources.append({"id": f"{kind}-{slug}", "level": "district", "state": d["state"],
+                                    "name": f"{d['district']} {label}", "url": d[kind]})
     state_path = os.path.join(root, "state", "seen.json")
     state = json.load(open(state_path, encoding="utf-8")) if os.path.exists(state_path) else {}
     jobs_path = os.path.join(root, "jobs.json")
@@ -124,20 +144,40 @@ def main():
 
     with cf.ThreadPoolExecutor(max_workers=8) as pool:
         results = list(pool.map(read, sources))
+    notices_path = os.path.join(root, "notices.json")
+    feed = json.load(open(notices_path, encoding="utf-8")).get("notices", []) if os.path.exists(notices_path) else []
+    in_feed = {n["k"] for n in feed}
+    today = now.date().isoformat()
+    years = (str(now.year), str(now.year + 1))
+    opened = 0
+
+    def hiring(l):
+        words = l["text"] + " " + urllib.parse.unquote(l["url"])
+        return bool(HIRE.search(words)) and not NOT_HIRE.search(words)
+
     for s, page, err in results:
         if err:
             failed.append((s, err))
             continue
+        opened += 1
         links = notice_links(s["url"], page)
         if not links:
             empty.append(s)
         old = set(state.get(s["id"], []))
         if s["id"] not in state:
             first_seen.append((s, len(links)))  # first time: remember, don't flood the report
+            # On a page's first read, only notices that name this year or next go on the public list.
+            to_feed = [l for l in links if any(y in l["text"] + l["url"] for y in years)]
         else:
             fresh = [l for l in links if l["key"] not in old]
             if fresh:
                 new_by_source[s["id"]] = (s, fresh)
+            to_feed = fresh
+        for l in to_feed:
+            if hiring(l) and l["key"] not in in_feed and l["url"].startswith("https://"):
+                in_feed.add(l["key"])
+                feed.append({"k": l["key"], "t": l["text"], "u": l["url"], "src": s["name"], "st": s.get("state", ""),
+                             "lv": s["level"], "seen": today})
         # Keep the old keys too, so a notice that drops off the page and comes back isn't "new".
         state[s["id"]] = sorted(old | {l["key"] for l in links})[-3000:]
 
@@ -162,6 +202,19 @@ def main():
             json.dump(data, f, ensure_ascii=False, indent=2)
             f.write("\n")
 
+    cutoff = (now - dt.timedelta(days=NOTICE_DAYS)).date().isoformat()
+    feed = sorted((n for n in feed if n["seen"] >= cutoff), key=lambda n: n["seen"], reverse=True)[:NOTICE_MAX]
+    with open(notices_path, "w", encoding="utf-8") as f:
+        json.dump({"updated": today, "notices": feed}, f, ensure_ascii=False, indent=0)
+        f.write("\n")
+    by_level = {}
+    for s in sources:
+        by_level[s["level"]] = by_level.get(s["level"], 0) + 1
+    states_watched = sorted({s.get("state") for s in sources if s.get("state") and s.get("state") != "All India"})
+    with open(os.path.join(root, "coverage.json"), "w", encoding="utf-8") as f:
+        json.dump({"checked": today, "pages": len(sources), "opened": opened, "by_level": by_level,
+                   "states": len(states_watched), "notices": len(feed)}, f, indent=1)
+        f.write("\n")
     os.makedirs(os.path.dirname(state_path), exist_ok=True)
     with open(state_path, "w", encoding="utf-8") as f:
         json.dump(state, f, indent=0, sort_keys=True)
@@ -171,6 +224,7 @@ def main():
     n_new = sum(len(v[1]) for v in new_by_source.values())
     L.append(f"- New notice links to review: **{n_new}**")
     L.append(f"- Pages that couldn't be read: **{len(failed)}** of {len(sources)}")
+    L.append(f"- Official notices now on the site's notice list: {len(feed)}")
     L.append(f"- Listings closing within {SOON_DAYS} days: {len(soon)}; closed (hidden on the site): {len(closed)}; removed from jobs.json: {len(pruned)}")
     L.append("")
     if new_by_source:
