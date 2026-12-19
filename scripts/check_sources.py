@@ -33,8 +33,13 @@ SKIP = re.compile(r"^(javascript:|mailto:|tel:|#)", re.I)
 # Stricter test for the public list of notices: recruitment words only, and no results or admit cards.
 HIRE = re.compile(r"recruit|advertis|advt|vacanc|walk.?in|apprentic|engagement|contractual|on contract|deputation|"
                   r"bharti|bharati|भरती|भर्ती|जाहिरात|रिक्त|नियुक्ति|विज्ञापन|appointment of|posts? of|filling up", re.I)
-NOT_HIRE = re.compile(r"result|answer.?key|admit.?card|call.?letter|syllabus|merit.?list|marks|selected|"
-                      r"tender|auction|quotation|cancel|परिणाम|निकाल|प्रवेश पत्र", re.I)
+NOT_HIRE = re.compile(r"result|answer.?key|admit.?card|call.?letter|syllabus|merit.?list|marks|selected|selection.?list|"
+                      r"tender|auction|quotation|cancel|response.?sheet|exam.?(date|city|centre|center|schedule)|district.?slip|"
+                      r"physical.?(efficiency|standard|test)|\bPET\b|\bPST\b|counsel+ing|document.?verification|"
+                      r"documents? to be submitted|fake news|interview schedule|revised (date|schedule)|postpone|rules,? 20|"
+                      r"allotment|allocation|seniority|transfer|promotion|retire|pension|"
+                      r"list of|eligible|rejected|candidates for|amendment|\bact\b|press release regarding (result|exam)|efficiency test|\bDET\b|\bCBT\b|skill test|typing test|written exam|schedule|correction|corrigendum to (result|list)|"
+                      r"परिणाम|निकाल|प्रवेश पत्र|चयन सूची|गुणवत्ता|आवंटन|स्थानांतरण|पदोन्नति|शारीरिक|टंकण|पात्र|सूची|समुपदेशन|संस्तुति|अपात्र", re.I)
 
 
 class Links(html.parser.HTMLParser):
@@ -87,21 +92,25 @@ def notice_links(base, page):
 
 
 def opens(url):
+    """False only when the server says the notice is gone (404 or 410). Timeouts and refusals,
+    common when Indian government sites are read from abroad, are not counted as broken."""
     try:
         req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=30) as r:
             return r.status < 400
     except urllib.error.HTTPError as e:
-        if e.code in (403, 405, 501):  # some servers refuse HEAD; try a small GET
-            try:
+        if e.code in (404, 410):
+            try:  # some servers answer HEAD wrongly; confirm with a small GET
                 req = urllib.request.Request(url, headers={"User-Agent": UA, "Range": "bytes=0-2047"})
                 with urllib.request.urlopen(req, timeout=30) as r:
                     return r.status < 400
+            except urllib.error.HTTPError as e2:
+                return e2.code not in (404, 410)
             except Exception:
-                return False
-        return False
+                return True
+        return True
     except Exception:
-        return False
+        return True
 
 
 def parse_when(s):
@@ -153,7 +162,11 @@ def main():
 
     def hiring(l):
         words = l["text"] + " " + urllib.parse.unquote(l["url"])
-        return bool(HIRE.search(words)) and not NOT_HIRE.search(words)
+        return len(l["text"]) >= 12 and bool(HIRE.search(words)) and not NOT_HIRE.search(words)
+
+    # Re-apply the current filter to notices already on the list, so a tighter filter also cleans old entries.
+    feed = [n for n in feed if hiring({"text": n["t"], "url": n["u"]})]
+    in_feed = {n["k"] for n in feed}
 
     for s, page, err in results:
         if err:
@@ -260,8 +273,18 @@ def main():
         L += [f"- {j['en']['title']} ({j['en']['org']})" for j in pruned]
         L.append("")
     report = "\n".join(L) + "\n"
-    with open(os.path.join(root, "report.md"), "w", encoding="utf-8") as f:
+    with open(os.path.join(root, "state", "last_report.md"), "w", encoding="utf-8") as f:
         f.write(report)
+    # GitHub issues take at most 65,536 characters, so the issue gets a shortened copy.
+    short, size = [], 0
+    for line in L:
+        if size + len(line) > 55000:
+            short.append("\n…the rest is in `state/last_report.md` in the repository.")
+            break
+        short.append(line)
+        size += len(line) + 1
+    with open(os.path.join(root, "report.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(short) + "\n")
     print(report)
     changes = bool(new_by_source or broken or soon or first_seen)
     out = os.environ.get("GITHUB_OUTPUT")

@@ -19,7 +19,7 @@ The site shows two lists:
 A GitHub Action (`.github/workflows/daily-check.yml`) runs every morning at 06:00 India time:
 
 1. `scripts/check_sources.py` reads every page in `scripts/sources.json` (195 official pages across all 36 states and union territories: central commissions, defence and paramilitary forces, railways, banks, PSUs, every state's public service commission and staff selection board, police recruitment boards, health missions, high courts, panchayat raj departments, union territory administrations and big city corporations) plus every district and district court site found by the weekly search.
-2. New recruitment notices go onto the notices list, and the day's report is posted to one GitHub issue labelled `listings-review`, with pages that couldn't be read. Some government sites block automated visits or visits from outside India, and some addresses may need fixing after the first run.
+2. New recruitment notices go onto the notices list. The full report is saved as `state/last_report.md`, and a shortened copy is posted to one GitHub issue labelled `listings-review`, with pages that couldn't be read. Some government sites block automated visits or visits from outside India, and some addresses may need fixing after the first run.
 3. Listings whose last date passed more than a week ago are removed from `jobs.json`, and open listings whose notice link no longer opens are flagged.
 4. `coverage.json` records how many pages were watched and how many opened, which the site shows in its footer.
 
