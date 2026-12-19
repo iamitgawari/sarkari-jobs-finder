@@ -1,0 +1,600 @@
+{
+ "_about": "Official pages the daily check reads. Each run lists notice links that are new since the last run. Add a page with a short id, its level (central, state, district or city), its state ('All India' for central) and its address. District websites built on the government's S3WaaS platform list recruitment at <district site>/notice_category/recruitment/, and gram panchayat, zilla parishad and anganwadi posts usually appear there. The first run shows which addresses don't open, so they can be fixed or removed.",
+ "sources": [
+  {
+   "id": "upsc-adverts",
+   "level": "central",
+   "state": "All India",
+   "name": "UPSC recruitment advertisements",
+   "url": "https://upsc.gov.in/advertisements/"
+  },
+  {
+   "id": "upsc-exams",
+   "level": "central",
+   "state": "All India",
+   "name": "UPSC exam notifications",
+   "url": "https://www.upsc.gov.in/exam-notification/"
+  },
+  {
+   "id": "ssc",
+   "level": "central",
+   "state": "All India",
+   "name": "Staff Selection Commission",
+   "url": "https://ssc.gov.in/"
+  },
+  {
+   "id": "dopt-vacancy",
+   "level": "central",
+   "state": "All India",
+   "name": "DoPT central vacancy circulars",
+   "url": "https://vacancy.dopt.gov.in/"
+  },
+  {
+   "id": "employment-news",
+   "level": "central",
+   "state": "All India",
+   "name": "Employment News",
+   "url": "https://www.employmentnews.gov.in/"
+  },
+  {
+   "id": "ncs",
+   "level": "central",
+   "state": "All India",
+   "name": "National Career Service",
+   "url": "https://www.ncs.gov.in/"
+  },
+  {
+   "id": "rrb",
+   "level": "central",
+   "state": "All India",
+   "name": "Railway Recruitment Boards",
+   "url": "https://www.rrbcdg.gov.in/"
+  },
+  {
+   "id": "rrc-er",
+   "level": "central",
+   "state": "All India",
+   "name": "Railway Recruitment Cell, Eastern Railway",
+   "url": "https://www.rrcer.org/"
+  },
+  {
+   "id": "ibps",
+   "level": "central",
+   "state": "All India",
+   "name": "IBPS (public sector banks)",
+   "url": "https://www.ibps.in/"
+  },
+  {
+   "id": "sbi",
+   "level": "central",
+   "state": "All India",
+   "name": "SBI careers",
+   "url": "https://sbi.co.in/web/careers"
+  },
+  {
+   "id": "rbi",
+   "level": "central",
+   "state": "All India",
+   "name": "RBI opportunities",
+   "url": "https://opportunities.rbi.org.in/"
+  },
+  {
+   "id": "army",
+   "level": "central",
+   "state": "All India",
+   "name": "Join Indian Army",
+   "url": "https://joinindianarmy.nic.in/"
+  },
+  {
+   "id": "navy",
+   "level": "central",
+   "state": "All India",
+   "name": "Join Indian Navy",
+   "url": "https://www.joinindiannavy.gov.in/"
+  },
+  {
+   "id": "airforce",
+   "level": "central",
+   "state": "All India",
+   "name": "Indian Air Force Agniveervayu",
+   "url": "https://agnipathvayu.cdac.in/"
+  },
+  {
+   "id": "coastguard",
+   "level": "central",
+   "state": "All India",
+   "name": "Indian Coast Guard",
+   "url": "https://joinindiancoastguard.cdac.in/"
+  },
+  {
+   "id": "bsf",
+   "level": "central",
+   "state": "All India",
+   "name": "Border Security Force",
+   "url": "https://bsf.mha.gov.in/"
+  },
+  {
+   "id": "crpf",
+   "level": "central",
+   "state": "All India",
+   "name": "CRPF",
+   "url": "https://crpf.gov.in/"
+  },
+  {
+   "id": "cisf",
+   "level": "central",
+   "state": "All India",
+   "name": "CISF",
+   "url": "https://cisf.gov.in/"
+  },
+  {
+   "id": "itbp",
+   "level": "central",
+   "state": "All India",
+   "name": "ITBP recruitment",
+   "url": "https://recruitment.itbpolice.nic.in/"
+  },
+  {
+   "id": "ssb-force",
+   "level": "central",
+   "state": "All India",
+   "name": "Sashastra Seema Bal",
+   "url": "https://ssb.gov.in/"
+  },
+  {
+   "id": "indiapost",
+   "level": "central",
+   "state": "All India",
+   "name": "India Post GDS",
+   "url": "https://indiapostgdsonline.gov.in/"
+  },
+  {
+   "id": "esic",
+   "level": "central",
+   "state": "All India",
+   "name": "ESIC recruitment",
+   "url": "https://www.esic.gov.in/recruitments"
+  },
+  {
+   "id": "kvs",
+   "level": "central",
+   "state": "All India",
+   "name": "Kendriya Vidyalaya Sangathan",
+   "url": "https://kvsangathan.nic.in/"
+  },
+  {
+   "id": "nvs",
+   "level": "central",
+   "state": "All India",
+   "name": "Navodaya Vidyalaya Samiti",
+   "url": "https://navodaya.gov.in/"
+  },
+  {
+   "id": "aiims",
+   "level": "central",
+   "state": "All India",
+   "name": "AIIMS New Delhi",
+   "url": "https://www.aiims.edu/"
+  },
+  {
+   "id": "apprentice",
+   "level": "central",
+   "state": "All India",
+   "name": "Apprenticeship India portal",
+   "url": "https://www.apprenticeshipindia.gov.in/"
+  },
+  {
+   "id": "nats",
+   "level": "central",
+   "state": "All India",
+   "name": "National Apprenticeship Training Scheme",
+   "url": "https://nats.education.gov.in/"
+  },
+  {
+   "id": "drdo",
+   "level": "central",
+   "state": "All India",
+   "name": "DRDO careers",
+   "url": "https://www.drdo.gov.in/drdo/careers"
+  },
+  {
+   "id": "isro",
+   "level": "central",
+   "state": "All India",
+   "name": "ISRO careers",
+   "url": "https://www.isro.gov.in/Careers.html"
+  },
+  {
+   "id": "bhel",
+   "level": "central",
+   "state": "All India",
+   "name": "BHEL careers",
+   "url": "https://careers.bhel.in/"
+  },
+  {
+   "id": "ntpc",
+   "level": "central",
+   "state": "All India",
+   "name": "NTPC careers",
+   "url": "https://careers.ntpc.co.in/"
+  },
+  {
+   "id": "ap-psc",
+   "level": "state",
+   "state": "Andhra Pradesh",
+   "name": "APPSC",
+   "url": "https://psc.ap.gov.in/"
+  },
+  {
+   "id": "arunachal-psc",
+   "level": "state",
+   "state": "Arunachal Pradesh",
+   "name": "Arunachal PSC",
+   "url": "https://appsc.gov.in/"
+  },
+  {
+   "id": "assam-psc",
+   "level": "state",
+   "state": "Assam",
+   "name": "Assam PSC",
+   "url": "https://apsc.nic.in/"
+  },
+  {
+   "id": "bihar-psc",
+   "level": "state",
+   "state": "Bihar",
+   "name": "BPSC",
+   "url": "https://bpsc.bihar.gov.in/"
+  },
+  {
+   "id": "bihar-ssc",
+   "level": "state",
+   "state": "Bihar",
+   "name": "Bihar SSC",
+   "url": "https://bssc.bihar.gov.in/"
+  },
+  {
+   "id": "cg-psc",
+   "level": "state",
+   "state": "Chhattisgarh",
+   "name": "Chhattisgarh PSC",
+   "url": "https://psc.cg.gov.in/"
+  },
+  {
+   "id": "goa-psc",
+   "level": "state",
+   "state": "Goa",
+   "name": "Goa PSC",
+   "url": "https://gpsc.goa.gov.in/"
+  },
+  {
+   "id": "gujarat-psc",
+   "level": "state",
+   "state": "Gujarat",
+   "name": "GPSC",
+   "url": "https://gpsc.gujarat.gov.in/"
+  },
+  {
+   "id": "gujarat-sssb",
+   "level": "state",
+   "state": "Gujarat",
+   "name": "GSSSB",
+   "url": "https://gsssb.gujarat.gov.in/"
+  },
+  {
+   "id": "haryana-psc",
+   "level": "state",
+   "state": "Haryana",
+   "name": "HPSC",
+   "url": "https://hpsc.gov.in/"
+  },
+  {
+   "id": "haryana-ssc",
+   "level": "state",
+   "state": "Haryana",
+   "name": "HSSC",
+   "url": "https://hssc.gov.in/"
+  },
+  {
+   "id": "hp-psc",
+   "level": "state",
+   "state": "Himachal Pradesh",
+   "name": "HPPSC",
+   "url": "https://hppsc.hp.gov.in/"
+  },
+  {
+   "id": "jharkhand-psc",
+   "level": "state",
+   "state": "Jharkhand",
+   "name": "JPSC",
+   "url": "https://www.jpsc.gov.in/"
+  },
+  {
+   "id": "jharkhand-ssc",
+   "level": "state",
+   "state": "Jharkhand",
+   "name": "JSSC",
+   "url": "https://jssc.jharkhand.gov.in/"
+  },
+  {
+   "id": "karnataka-psc",
+   "level": "state",
+   "state": "Karnataka",
+   "name": "KPSC",
+   "url": "https://kpsc.kar.nic.in/"
+  },
+  {
+   "id": "karnataka-kea",
+   "level": "state",
+   "state": "Karnataka",
+   "name": "Karnataka Examinations Authority",
+   "url": "https://cetonline.karnataka.gov.in/kea/"
+  },
+  {
+   "id": "kerala-psc",
+   "level": "state",
+   "state": "Kerala",
+   "name": "Kerala PSC",
+   "url": "https://www.keralapsc.gov.in/"
+  },
+  {
+   "id": "mp-psc",
+   "level": "state",
+   "state": "Madhya Pradesh",
+   "name": "MPPSC",
+   "url": "https://mppsc.mp.gov.in/"
+  },
+  {
+   "id": "mp-esb",
+   "level": "state",
+   "state": "Madhya Pradesh",
+   "name": "MP Employees Selection Board",
+   "url": "https://esb.mp.gov.in/"
+  },
+  {
+   "id": "mpsc",
+   "level": "state",
+   "state": "Maharashtra",
+   "name": "MPSC advertisements",
+   "url": "https://mpsc.gov.in/adv_notification/8"
+  },
+  {
+   "id": "mahapolice",
+   "level": "state",
+   "state": "Maharashtra",
+   "name": "Maharashtra Police",
+   "url": "https://www.mahapolice.gov.in/"
+  },
+  {
+   "id": "manipur-psc",
+   "level": "state",
+   "state": "Manipur",
+   "name": "Manipur PSC",
+   "url": "https://mpscmanipur.gov.in/"
+  },
+  {
+   "id": "meghalaya-psc",
+   "level": "state",
+   "state": "Meghalaya",
+   "name": "Meghalaya PSC",
+   "url": "https://mpsc.nic.in/"
+  },
+  {
+   "id": "mizoram-psc",
+   "level": "state",
+   "state": "Mizoram",
+   "name": "Mizoram PSC",
+   "url": "https://mpsc.mizoram.gov.in/"
+  },
+  {
+   "id": "nagaland-psc",
+   "level": "state",
+   "state": "Nagaland",
+   "name": "Nagaland PSC",
+   "url": "https://npsc.nagaland.gov.in/"
+  },
+  {
+   "id": "odisha-psc",
+   "level": "state",
+   "state": "Odisha",
+   "name": "OPSC",
+   "url": "https://www.opsc.gov.in/"
+  },
+  {
+   "id": "odisha-ssc",
+   "level": "state",
+   "state": "Odisha",
+   "name": "OSSC",
+   "url": "https://www.ossc.gov.in/"
+  },
+  {
+   "id": "punjab-psc",
+   "level": "state",
+   "state": "Punjab",
+   "name": "PPSC",
+   "url": "https://ppsc.gov.in/"
+  },
+  {
+   "id": "punjab-sssb",
+   "level": "state",
+   "state": "Punjab",
+   "name": "PSSSB",
+   "url": "https://sssb.punjab.gov.in/"
+  },
+  {
+   "id": "rajasthan-psc",
+   "level": "state",
+   "state": "Rajasthan",
+   "name": "RPSC",
+   "url": "https://rpsc.rajasthan.gov.in/"
+  },
+  {
+   "id": "rajasthan-ssb",
+   "level": "state",
+   "state": "Rajasthan",
+   "name": "RSSB (RSMSSB)",
+   "url": "https://rsmssb.rajasthan.gov.in/"
+  },
+  {
+   "id": "sikkim-psc",
+   "level": "state",
+   "state": "Sikkim",
+   "name": "Sikkim PSC",
+   "url": "https://spsc.sikkim.gov.in/"
+  },
+  {
+   "id": "tn-psc",
+   "level": "state",
+   "state": "Tamil Nadu",
+   "name": "TNPSC",
+   "url": "https://www.tnpsc.gov.in/"
+  },
+  {
+   "id": "tn-usrb",
+   "level": "state",
+   "state": "Tamil Nadu",
+   "name": "TN Uniformed Services Recruitment Board",
+   "url": "https://www.tnusrb.tn.gov.in/"
+  },
+  {
+   "id": "telangana-psc",
+   "level": "state",
+   "state": "Telangana",
+   "name": "TGPSC",
+   "url": "https://www.tgpsc.gov.in/"
+  },
+  {
+   "id": "tripura-psc",
+   "level": "state",
+   "state": "Tripura",
+   "name": "Tripura PSC",
+   "url": "https://tpsc.tripura.gov.in/"
+  },
+  {
+   "id": "up-psc",
+   "level": "state",
+   "state": "Uttar Pradesh",
+   "name": "UPPSC",
+   "url": "https://uppsc.up.nic.in/"
+  },
+  {
+   "id": "up-sssc",
+   "level": "state",
+   "state": "Uttar Pradesh",
+   "name": "UPSSSC",
+   "url": "https://upsssc.gov.in/"
+  },
+  {
+   "id": "up-police",
+   "level": "state",
+   "state": "Uttar Pradesh",
+   "name": "UP Police Recruitment Board",
+   "url": "https://uppbpb.gov.in/"
+  },
+  {
+   "id": "uk-psc",
+   "level": "state",
+   "state": "Uttarakhand",
+   "name": "UKPSC",
+   "url": "https://psc.uk.gov.in/"
+  },
+  {
+   "id": "uk-sssc",
+   "level": "state",
+   "state": "Uttarakhand",
+   "name": "UKSSSC",
+   "url": "https://sssc.uk.gov.in/"
+  },
+  {
+   "id": "wb-psc",
+   "level": "state",
+   "state": "West Bengal",
+   "name": "WBPSC",
+   "url": "https://wbpsc.gov.in/"
+  },
+  {
+   "id": "delhi-dsssb",
+   "level": "state",
+   "state": "Delhi",
+   "name": "DSSSB",
+   "url": "https://dsssb.delhi.gov.in/"
+  },
+  {
+   "id": "jk-psc",
+   "level": "state",
+   "state": "Jammu and Kashmir",
+   "name": "JKPSC",
+   "url": "https://jkpsc.nic.in/"
+  },
+  {
+   "id": "jk-ssb",
+   "level": "state",
+   "state": "Jammu and Kashmir",
+   "name": "JKSSB",
+   "url": "https://jkssb.nic.in/"
+  },
+  {
+   "id": "pune-district",
+   "level": "district",
+   "state": "Maharashtra",
+   "name": "Pune district notices",
+   "url": "https://pune.gov.in/notice_category/recruitment/"
+  },
+  {
+   "id": "mumbai-city-district",
+   "level": "district",
+   "state": "Maharashtra",
+   "name": "Mumbai City district notices",
+   "url": "https://mumbaicity.gov.in/notice_category/recruitment/"
+  },
+  {
+   "id": "nashik-district",
+   "level": "district",
+   "state": "Maharashtra",
+   "name": "Nashik district notices",
+   "url": "https://nashik.gov.in/notice_category/recruitment/"
+  },
+  {
+   "id": "nagpur-district",
+   "level": "district",
+   "state": "Maharashtra",
+   "name": "Nagpur district notices",
+   "url": "https://nagpur.gov.in/notice_category/recruitment/"
+  },
+  {
+   "id": "jalgaon-district",
+   "level": "district",
+   "state": "Maharashtra",
+   "name": "Jalgaon district notices",
+   "url": "https://jalgaon.gov.in/notice_category/recruitment/"
+  },
+  {
+   "id": "pmc",
+   "level": "city",
+   "state": "Maharashtra",
+   "name": "Pune Municipal Corporation",
+   "url": "https://www.pmc.gov.in/en/recruitment"
+  },
+  {
+   "id": "pcmc",
+   "level": "city",
+   "state": "Maharashtra",
+   "name": "Pimpri Chinchwad Municipal Corporation",
+   "url": "https://www.pcmcindia.gov.in/"
+  },
+  {
+   "id": "bmc",
+   "level": "city",
+   "state": "Maharashtra",
+   "name": "Brihanmumbai Municipal Corporation",
+   "url": "https://portal.mcgm.gov.in/"
+  },
+  {
+   "id": "mcd",
+   "level": "city",
+   "state": "Delhi",
+   "name": "Municipal Corporation of Delhi",
+   "url": "https://mcdonline.nic.in/"
+  }
+ ]
+}

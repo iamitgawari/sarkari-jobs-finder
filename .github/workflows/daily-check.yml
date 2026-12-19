@@ -1,0 +1,52 @@
+# Every morning: read official recruitment pages, list new notices in one GitHub issue,
+# remove listings that closed more than a week ago, and check that notice links still open.
+name: Daily listings check
+
+on:
+  schedule:
+    - cron: "30 0 * * *"   # 06:00 India time
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: daily-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read official pages and check listings
+        id: check
+        run: python3 -I scripts/check_sources.py
+
+      - name: Save what was seen and any removed listings
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/seen.json jobs.json
+          if git diff --cached --quiet; then
+            echo "Nothing to save."
+          else
+            git commit -m "Daily check: update seen notices and remove closed listings"
+            git push
+          fi
+
+      - name: Post the report to the review issue
+        if: steps.check.outputs.changes == 'yes'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create listings-review --color 2f6fd6 --description "New notices to review" --force
+          num=$(gh issue list --label listings-review --state open --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --body-file report.md
+          else
+            gh issue create --title "New government job notices to review" --label listings-review --body-file report.md
+          fi

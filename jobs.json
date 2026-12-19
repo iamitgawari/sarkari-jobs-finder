@@ -1,0 +1,742 @@
+{
+  "updated": "2026-12-19",
+  "jobs": [
+    {
+      "id": "upsc-nda-1-2027",
+      "level": "central",
+      "state": "All India",
+      "type": "defence",
+      "places": [],
+      "edu": 2,
+      "posts": 394,
+      "opens": "2026-12-02",
+      "last": "2026-12-22T18:00+05:30",
+      "en": {
+        "org": "UPSC",
+        "title": "NDA & Naval Academy Exam (I), 2027",
+        "edu": "12th pass or appearing. Physics, Chemistry and Maths needed for Air Force, Navy and Naval Academy.",
+        "age": "About 16½ to 19½ years. Check the exact birth-date range in the notice. Unmarried candidates only.",
+        "fee": "₹100. No fee for women, SC/ST and wards of JCOs/NCOs/ORs."
+      },
+      "hi": {
+        "org": "संघ लोक सेवा आयोग (UPSC)",
+        "title": "एनडीए और नौसेना अकादमी परीक्षा (I), 2027",
+        "edu": "12वीं पास या परीक्षा दे रहे हों। वायु सेना, नौसेना और नौसेना अकादमी के लिए भौतिकी, रसायन और गणित ज़रूरी।",
+        "age": "लगभग 16½ से 19½ साल। जन्म तिथि की सही सीमा नोटिस में देखें। केवल अविवाहित उम्मीदवार।",
+        "fee": "₹100. महिलाओं, SC/ST और JCO/NCO/OR के बच्चों के लिए शुल्क नहीं।"
+      },
+      "notice": "https://www.upsc.gov.in/exam-notification/",
+      "apply": "https://upsconline.nic.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "upsc-cds-1-2027",
+      "level": "central",
+      "state": "All India",
+      "type": "defence",
+      "places": [],
+      "edu": 4,
+      "posts": 451,
+      "opens": "2026-12-02",
+      "last": "2026-12-22T18:00+05:30",
+      "en": {
+        "org": "UPSC",
+        "title": "Combined Defence Services Exam (I), 2027",
+        "edu": "Graduate. Navy needs an engineering degree or B.Sc with Physics; Air Force needs Physics and Maths in 12th.",
+        "age": "19 to 25 years, depending on the academy.",
+        "fee": "₹200. No fee for women and SC/ST."
+      },
+      "hi": {
+        "org": "संघ लोक सेवा आयोग (UPSC)",
+        "title": "संयुक्त रक्षा सेवा परीक्षा (I), 2027",
+        "edu": "स्नातक। नौसेना के लिए इंजीनियरिंग या भौतिकी के साथ B.Sc; वायु सेना के लिए 12वीं में भौतिकी और गणित।",
+        "age": "अकादमी के अनुसार 19 से 25 साल।",
+        "fee": "₹200. महिलाओं और SC/ST के लिए शुल्क नहीं।"
+      },
+      "notice": "https://www.upsc.gov.in/exam-notification/",
+      "apply": "https://upsconline.nic.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "rbi-grade-a-2026",
+      "level": "central",
+      "state": "All India",
+      "type": "bank",
+      "places": [],
+      "edu": 4,
+      "posts": 40,
+      "opens": "2026-12-04",
+      "last": "2026-12-24T18:00+05:30",
+      "en": {
+        "org": "Reserve Bank of India",
+        "title": "Officer in Grade A (General)",
+        "edu": "Graduate with 55% (45% for SC/ST/PwBD), or a postgraduate degree.",
+        "age": "21 to below 28 years on 1 December 2026, with relaxation for reserved categories.",
+        "fee": "₹1,003 incl. GST. ₹118 for SC/ST/PwBD."
+      },
+      "hi": {
+        "org": "भारतीय रिज़र्व बैंक",
+        "title": "ग्रेड A अधिकारी (सामान्य)",
+        "edu": "55% के साथ स्नातक (SC/ST/PwBD के लिए 45%), या स्नातकोत्तर।",
+        "age": "1 दिसंबर 2026 को 21 से 28 साल से कम, आरक्षित वर्गों को छूट।",
+        "fee": "₹1,003 (GST सहित)। SC/ST/PwBD के लिए ₹118।"
+      },
+      "notice": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DARODR04122026A37D848FD2444868BB31132061902C99.PDF",
+      "apply": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+      "checked": "2026-12-19",
+      "src": "official"
+    },
+    {
+      "id": "icg-ac-2027",
+      "level": "central",
+      "state": "All India",
+      "type": "defence",
+      "places": [],
+      "edu": 4,
+      "posts": 170,
+      "opens": "2026-12-14",
+      "last": "2026-12-27T23:30+05:30",
+      "en": {
+        "org": "Indian Coast Guard",
+        "title": "Assistant Commandant (General Duty and Technical)",
+        "edu": "General Duty: degree with Maths and Physics up to 12th. Technical: engineering degree in a listed branch.",
+        "age": "21 to 25 years on 1 July 2027.",
+        "fee": "₹550. No fee for SC/ST."
+      },
+      "hi": {
+        "org": "भारतीय तटरक्षक बल",
+        "title": "सहायक कमांडेंट (जनरल ड्यूटी और तकनीकी)",
+        "edu": "जनरल ड्यूटी: 12वीं तक गणित और भौतिकी के साथ स्नातक। तकनीकी: तय शाखा में इंजीनियरिंग डिग्री।",
+        "age": "1 जुलाई 2027 को 21 से 25 साल।",
+        "fee": "₹550. SC/ST के लिए शुल्क नहीं।"
+      },
+      "notice": "https://indiancoastguard.gov.in/",
+      "apply": "https://joinindiancoastguard.cdac.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "bhel-et-st-2027",
+      "level": "central",
+      "state": "All India",
+      "type": "psu",
+      "places": [],
+      "edu": 3,
+      "posts": 415,
+      "opens": "2026-11-25",
+      "last": "2026-12-28T23:45+05:30",
+      "en": {
+        "org": "BHEL",
+        "title": "Engineer, Executive and Supervisor Trainee",
+        "edu": "Engineer Trainee: engineering degree. Supervisor Trainee: engineering diploma with 65%. HR and Finance posts need their own degrees.",
+        "age": "Up to 27 years on 1 November 2026 (29 for Executive Trainee).",
+        "fee": "₹1,072. ₹472 for SC/ST/PwBD/ex-servicemen."
+      },
+      "hi": {
+        "org": "भेल (BHEL)",
+        "title": "इंजीनियर, एग्ज़िक्यूटिव और सुपरवाइज़र ट्रेनी",
+        "edu": "इंजीनियर ट्रेनी: इंजीनियरिंग डिग्री। सुपरवाइज़र ट्रेनी: 65% के साथ इंजीनियरिंग डिप्लोमा। HR और फ़ाइनेंस पदों की अलग डिग्री।",
+        "age": "1 नवंबर 2026 को अधिकतम 27 साल (एग्ज़िक्यूटिव ट्रेनी के लिए 29)।",
+        "fee": "₹1,072. SC/ST/PwBD/पूर्व सैनिकों के लिए ₹472।"
+      },
+      "notice": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf",
+      "apply": "https://careers.bhel.in/index.jsp",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "bom-generalist-2026",
+      "level": "central",
+      "state": "All India",
+      "type": "bank",
+      "places": [],
+      "edu": 4,
+      "posts": 500,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T23:59+05:30",
+      "en": {
+        "org": "Bank of Maharashtra",
+        "title": "Generalist Officer, Scale II",
+        "edu": "Graduate or CA, plus 3 years of officer-level banking experience.",
+        "age": "22 to 35 years on 31 October 2026.",
+        "fee": "₹1,180. ₹118 for SC/ST/PwBD."
+      },
+      "hi": {
+        "org": "बैंक ऑफ़ महाराष्ट्र",
+        "title": "जनरलिस्ट ऑफ़िसर, स्केल II",
+        "edu": "स्नातक या CA, साथ में 3 साल का बैंक अधिकारी अनुभव।",
+        "age": "31 अक्टूबर 2026 को 22 से 35 साल।",
+        "fee": "₹1,180. SC/ST/PwBD के लिए ₹118।"
+      },
+      "notice": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
+      "apply": "https://ibpsreg.ibps.in/bomgeooct26/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "mdl-apprentice-2027",
+      "level": "central",
+      "state": "Maharashtra",
+      "type": "apprentice",
+      "places": [
+        "Mumbai"
+      ],
+      "edu": 3,
+      "posts": 200,
+      "opens": "2026-12-17",
+      "last": "2027-01-06T23:59+05:30",
+      "en": {
+        "org": "Mazagon Dock Shipbuilders",
+        "title": "Graduate and Diploma Apprentice, Mumbai",
+        "edu": "Engineering degree or diploma, or B.Com, BBA, BCA or BSW, passed on or after 1 April 2022.",
+        "age": "18 to 27 years on 1 March 2027.",
+        "fee": "No fee mentioned."
+      },
+      "hi": {
+        "org": "माझगांव डॉक शिपबिल्डर्स",
+        "title": "ग्रेजुएट और डिप्लोमा अप्रेंटिस, मुंबई",
+        "edu": "इंजीनियरिंग डिग्री या डिप्लोमा, या B.Com, BBA, BCA, BSW, जो 1 अप्रैल 2022 या बाद में पास हो।",
+        "age": "1 मार्च 2027 को 18 से 27 साल।",
+        "fee": "शुल्क का उल्लेख नहीं।"
+      },
+      "notice": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
+      "apply": "https://mazagondock.in/app/mdlapprentice/login.aspx",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "nsc-trainee-2026",
+      "level": "central",
+      "state": "All India",
+      "type": "psu",
+      "places": [],
+      "edu": 3,
+      "posts": 177,
+      "opens": "2026-12-09",
+      "last": "2027-01-08T23:59+05:30",
+      "en": {
+        "org": "National Seeds Corporation",
+        "title": "Trainee, Diploma Trainee and Management Trainee",
+        "edu": "Mostly B.Sc Agriculture or B.Com with 60%. Diploma Trainee needs an agriculture or mechanical diploma.",
+        "age": "18 to 27 years on 8 January 2027 (30 for Junior Officer).",
+        "fee": "₹1,350. ₹500 for SC/ST/PwBD/ex-servicemen."
+      },
+      "hi": {
+        "org": "राष्ट्रीय बीज निगम",
+        "title": "ट्रेनी, डिप्लोमा ट्रेनी और मैनेजमेंट ट्रेनी",
+        "edu": "ज़्यादातर पदों के लिए 60% के साथ B.Sc कृषि या B.Com। डिप्लोमा ट्रेनी के लिए कृषि या मैकेनिकल डिप्लोमा।",
+        "age": "8 जनवरी 2027 को 18 से 27 साल (जूनियर ऑफ़िसर के लिए 30)।",
+        "fee": "₹1,350. SC/ST/PwBD/पूर्व सैनिकों के लिए ₹500।"
+      },
+      "notice": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
+      "apply": "https://www.indiaseeds.com/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "navy-btech-jul27",
+      "level": "central",
+      "state": "All India",
+      "type": "defence",
+      "places": [],
+      "edu": 2,
+      "posts": 60,
+      "opens": "2026-12-18",
+      "last": "2027-01-11T23:59+05:30",
+      "en": {
+        "org": "Indian Navy",
+        "title": "10+2 B.Tech Cadet Entry (July 2027 course)",
+        "edu": "12th with 70% in Physics, Chemistry and Maths, 50% in English, and a JEE Main 2026 score.",
+        "age": "Born between 2 January 2008 and 1 July 2010. Unmarried candidates only.",
+        "fee": "No fee mentioned."
+      },
+      "hi": {
+        "org": "भारतीय नौसेना",
+        "title": "10+2 बी.टेक कैडेट एंट्री (जुलाई 2027 कोर्स)",
+        "edu": "12वीं में भौतिकी, रसायन, गणित में 70%, अंग्रेज़ी में 50%, और JEE Main 2026 का स्कोर।",
+        "age": "जन्म 2 जनवरी 2008 से 1 जुलाई 2010 के बीच। केवल अविवाहित उम्मीदवार।",
+        "fee": "शुल्क का उल्लेख नहीं।"
+      },
+      "notice": "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf",
+      "apply": "https://www.joinindiannavy.gov.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "bsf-si-gd-2026",
+      "level": "central",
+      "state": "All India",
+      "type": "defence",
+      "places": [],
+      "edu": 4,
+      "posts": 1167,
+      "opens": "2026-11-12",
+      "last": "2027-01-15T23:59+05:30",
+      "en": {
+        "org": "Border Security Force",
+        "title": "Sub Inspector (GD), for serving CAPF personnel",
+        "edu": "Graduate. Only serving CAPF staff with 4 years of regular service can apply.",
+        "age": "Up to 32 years (37 for SC/ST).",
+        "fee": "See the official portal."
+      },
+      "hi": {
+        "org": "सीमा सुरक्षा बल (BSF)",
+        "title": "सब इंस्पेक्टर (GD), सेवारत CAPF कर्मियों के लिए",
+        "edu": "स्नातक। केवल 4 साल की नियमित सेवा वाले सेवारत CAPF कर्मी आवेदन कर सकते हैं।",
+        "age": "अधिकतम 32 साल (SC/ST के लिए 37)।",
+        "fee": "आधिकारिक पोर्टल देखें।"
+      },
+      "notice": "https://bsf.mha.gov.in/",
+      "apply": "https://bsf.mha.gov.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "rrc-er-apprentice-2027",
+      "level": "central",
+      "state": "All India",
+      "type": "railway",
+      "places": [
+        "Eastern Railway"
+      ],
+      "edu": 3,
+      "posts": 3304,
+      "opens": "2026-12-22T10:00+05:30",
+      "last": "2027-01-21T18:00+05:30",
+      "en": {
+        "org": "Railway Recruitment Cell, Eastern Railway",
+        "title": "Act Apprentices (Fitter, Electrician, Welder and more)",
+        "edu": "10th with 50% plus an ITI certificate (NCVT/SCVT) in the trade.",
+        "age": "15 to 24 years.",
+        "fee": "₹100. No fee for SC/ST/PwBD and women."
+      },
+      "hi": {
+        "org": "रेलवे भर्ती प्रकोष्ठ, पूर्व रेलवे",
+        "title": "अप्रेंटिस (फ़िटर, इलेक्ट्रीशियन, वेल्डर आदि)",
+        "edu": "50% के साथ 10वीं और उसी ट्रेड में ITI (NCVT/SCVT) प्रमाणपत्र।",
+        "age": "15 से 24 साल।",
+        "fee": "₹100. SC/ST/PwBD और महिलाओं के लिए शुल्क नहीं।"
+      },
+      "notice": "https://rrcer.org/Notification%20of%20Act%20Apprentices%202026-27_Final.pdf",
+      "apply": "https://www.rrcer.org",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "esic-imo-2027",
+      "level": "central",
+      "state": "All India",
+      "type": "health",
+      "places": [],
+      "edu": 5,
+      "posts": 871,
+      "opens": null,
+      "last": "2027-02-01T23:59+05:30",
+      "en": {
+        "org": "ESIC",
+        "title": "Insurance Medical Officer Grade II",
+        "edu": "MBBS with internship, and your name on UPSC's CMSE-2025 list on the Pratibha Setu portal.",
+        "age": "Up to 35 years on 1 August 2025.",
+        "fee": "No fee mentioned. Apply by Speed Post."
+      },
+      "hi": {
+        "org": "कर्मचारी राज्य बीमा निगम (ESIC)",
+        "title": "बीमा चिकित्सा अधिकारी ग्रेड II",
+        "edu": "इंटर्नशिप के साथ MBBS, और UPSC के प्रतिभा सेतु पोर्टल पर CMSE-2025 सूची में नाम।",
+        "age": "1 अगस्त 2025 को अधिकतम 35 साल।",
+        "fee": "शुल्क का उल्लेख नहीं। स्पीड पोस्ट से आवेदन।"
+      },
+      "notice": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf",
+      "apply": null,
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "csn-kotwal-2027",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Chhatrapati Sambhajinagar"
+      ],
+      "edu": 0,
+      "posts": 282,
+      "opens": "2026-12-19",
+      "last": "2027-01-03T23:59+05:30",
+      "en": {
+        "org": "Collector Office, Chhatrapati Sambhajinagar",
+        "title": "Revenue Servant (Kotwal), 9 talukas",
+        "edu": "4th pass. You must live in the taluka you apply for, and you can apply for one taluka only.",
+        "age": "18 to 41 years on 3 January 2027. Pay is a ₹15,000 monthly honorarium.",
+        "fee": "₹500. ₹400 for backward classes."
+      },
+      "hi": {
+        "org": "जिलाधिकारी कार्यालय, छत्रपति संभाजीनगर",
+        "title": "महसूल सेवक (कोतवाल), 9 तालुके",
+        "edu": "चौथी पास। जिस तालुके के लिए आवेदन करें वहीं के निवासी हों, और केवल एक तालुके के लिए आवेदन।",
+        "age": "3 जनवरी 2027 को 18 से 41 साल। ₹15,000 मासिक मानधन।",
+        "fee": "₹500. पिछड़े वर्गों के लिए ₹400।"
+      },
+      "notice": "https://cdn.s3waas.gov.in/s318d8042386b79e2c279fd162df0205c8/uploads/2026/12/17975975186811.pdf",
+      "apply": null,
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "amalner-police-patil-2027",
+      "level": "panchayat",
+      "state": "Maharashtra",
+      "type": "police",
+      "places": [
+        "Jalgaon"
+      ],
+      "edu": 1,
+      "posts": 47,
+      "opens": "2026-12-21T10:00+05:30",
+      "last": "2027-01-04T17:00+05:30",
+      "en": {
+        "org": "SDO Amalner, Jalgaon district",
+        "title": "Police Patil, Amalner taluka",
+        "edu": "10th pass. You must be a permanent resident of the village you apply for. Erandol and Faizpur sub-divisions have their own Police Patil posts with the same last date.",
+        "age": "25 to 45 years on 21 December 2026.",
+        "fee": "₹600. ₹500 for reserved categories and EWS."
+      },
+      "hi": {
+        "org": "उपविभागीय अधिकारी, अमळनेर, जलगांव जिला",
+        "title": "पोलीस पाटील, अमळनेर तालुका",
+        "edu": "10वीं पास। जिस गाँव के लिए आवेदन करें वहीं के स्थायी निवासी हों। एरंडोल और फैजपुर उपविभाग में भी पोलीस पाटील पद हैं, अंतिम तारीख वही।",
+        "age": "21 दिसंबर 2026 को 25 से 45 साल।",
+        "fee": "₹600. आरक्षित वर्ग और EWS के लिए ₹500।"
+      },
+      "notice": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17976016218652.pdf",
+      "apply": null,
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "pcmc-specialists-2026",
+      "level": "city",
+      "state": "Maharashtra",
+      "type": "health",
+      "places": [
+        "Pune",
+        "Pimpri-Chinchwad"
+      ],
+      "edu": 5,
+      "posts": 63,
+      "opens": null,
+      "last": "2026-12-31T23:59+05:30",
+      "en": {
+        "org": "Pimpri Chinchwad Municipal Corporation",
+        "title": "Part-time Medical Specialists (walk-in)",
+        "edu": "MD, MS, DNB or diploma in the speciality, with Maharashtra Medical Council registration. Physician, gynaecologist, paediatrician, eye, skin, psychiatry and ENT posts.",
+        "age": "See the notice.",
+        "fee": "Walk-in interview. Check the venue and days in the notice."
+      },
+      "hi": {
+        "org": "पिंपरी चिंचवड महानगरपालिका",
+        "title": "अंशकालिक चिकित्सा विशेषज्ञ (वॉक-इन)",
+        "edu": "संबंधित विषय में MD, MS, DNB या डिप्लोमा, और महाराष्ट्र मेडिकल काउंसिल पंजीकरण। फ़िज़िशियन, स्त्री रोग, बाल रोग, नेत्र, त्वचा, मनोरोग और ENT पद।",
+        "age": "नोटिस देखें।",
+        "fee": "वॉक-इन इंटरव्यू। स्थान और दिन नोटिस में देखें।"
+      },
+      "notice": "https://www.pcmcindia.gov.in/cms_upload/jobs/227.2.pdf",
+      "apply": null,
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "up-police-constable-2026",
+      "level": "state",
+      "state": "Uttar Pradesh",
+      "type": "police",
+      "places": [],
+      "edu": 2,
+      "posts": 2954,
+      "opens": "2026-12-11",
+      "last": "2027-01-10T23:59+05:30",
+      "en": {
+        "org": "UP Police Recruitment and Promotion Board",
+        "title": "Constable, Civil Police and Special Security Force",
+        "edu": "12th pass.",
+        "age": "Men 18 to under 22, women 18 to under 25, on 1 July 2026.",
+        "fee": "₹500. ₹400 for SC/ST."
+      },
+      "hi": {
+        "org": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड",
+        "title": "आरक्षी, नागरिक पुलिस और विशेष सुरक्षा बल",
+        "edu": "12वीं पास।",
+        "age": "1 जुलाई 2026 को पुरुष 18 से 22 से कम, महिलाएँ 18 से 25 से कम।",
+        "fee": "₹500. SC/ST के लिए ₹400।"
+      },
+      "notice": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+      "apply": "https://uppbpb.gov.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "up-police-si-2026",
+      "level": "state",
+      "state": "Uttar Pradesh",
+      "type": "police",
+      "places": [],
+      "edu": 4,
+      "posts": 1668,
+      "opens": "2026-12-05",
+      "last": "2027-01-04T23:59+05:30",
+      "en": {
+        "org": "UP Police Recruitment and Promotion Board",
+        "title": "Sub Inspector, Civil Police, PAC and Special Security Force",
+        "edu": "Graduate.",
+        "age": "21 to 28 years on 1 July 2026.",
+        "fee": "₹500. ₹400 for SC/ST."
+      },
+      "hi": {
+        "org": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड",
+        "title": "उप निरीक्षक, नागरिक पुलिस, PAC और विशेष सुरक्षा बल",
+        "edu": "स्नातक।",
+        "age": "1 जुलाई 2026 को 21 से 28 साल।",
+        "fee": "₹500. SC/ST के लिए ₹400।"
+      },
+      "notice": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+      "apply": "https://uppbpb.gov.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "saharanpur-anganwadi-2026",
+      "level": "district",
+      "state": "Uttar Pradesh",
+      "type": "anganwadi",
+      "places": [
+        "Saharanpur"
+      ],
+      "edu": 2,
+      "posts": 472,
+      "opens": "2026-12-07",
+      "last": "2026-12-29T23:59+05:30",
+      "en": {
+        "org": "District Programme Officer, Saharanpur",
+        "title": "Anganwadi Sahayika (helper)",
+        "edu": "Women only, 12th pass, living in the ward or gram sabha of the post.",
+        "age": "18 to 35 years on 1 July 2026.",
+        "fee": "See the notice."
+      },
+      "hi": {
+        "org": "ज़िला कार्यक्रम अधिकारी, सहारनपुर",
+        "title": "आंगनबाड़ी सहायिका",
+        "edu": "केवल महिलाएँ, 12वीं पास, पद वाले वार्ड या ग्राम सभा की निवासी।",
+        "age": "1 जुलाई 2026 को 18 से 35 साल।",
+        "fee": "नोटिस देखें।"
+      },
+      "notice": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796730606.pdf",
+      "apply": "https://upanganwadibharti.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "bpsc-aedo-2026",
+      "level": "state",
+      "state": "Bihar",
+      "type": "education",
+      "places": [],
+      "edu": 4,
+      "posts": 935,
+      "opens": "2026-12-01",
+      "last": "2026-12-31T23:59+05:30",
+      "en": {
+        "org": "Bihar Public Service Commission",
+        "title": "Assistant Education Development Officer",
+        "edu": "Graduate in any subject. Pay the fee by 30 December.",
+        "age": "21 to 37 years (40 for women and BC/EBC, 42 for SC/ST) on 1 August 2026.",
+        "fee": "₹100 plus charges."
+      },
+      "hi": {
+        "org": "बिहार लोक सेवा आयोग",
+        "title": "सहायक शिक्षा विकास पदाधिकारी",
+        "edu": "किसी भी विषय में स्नातक। शुल्क 30 दिसंबर तक भरें।",
+        "age": "1 अगस्त 2026 को 21 से 37 साल (महिलाएँ और BC/EBC 40, SC/ST 42)।",
+        "fee": "₹100 और शुल्क।"
+      },
+      "notice": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
+      "apply": "https://bpsconline.bihar.gov.in/candidate/login",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "tnpsc-ctse-2-2026",
+      "level": "state",
+      "state": "Tamil Nadu",
+      "type": "exam",
+      "places": [],
+      "edu": 4,
+      "posts": 1166,
+      "opens": "2026-12-08",
+      "last": "2027-01-06T23:59+05:30",
+      "en": {
+        "org": "Tamil Nadu Public Service Commission",
+        "title": "Assistant Engineer, Chemist, Accounts and other technical posts",
+        "edu": "Degree in the post's subject: engineering, B.Sc, CA/CMA, MBA or MSW.",
+        "age": "21 to 35 years on 1 July 2026, with relaxation.",
+        "fee": "₹100, plus ₹150 one-time registration."
+      },
+      "hi": {
+        "org": "तमिलनाडु लोक सेवा आयोग",
+        "title": "सहायक अभियंता, रसायनज्ञ, लेखा और अन्य तकनीकी पद",
+        "edu": "पद के विषय में डिग्री: इंजीनियरिंग, B.Sc, CA/CMA, MBA या MSW।",
+        "age": "1 जुलाई 2026 को 21 से 35 साल, छूट के साथ।",
+        "fee": "₹100 और ₹150 एक बार का पंजीकरण।"
+      },
+      "notice": "https://tnpsc.gov.in/document/english/CTS%20-Non%20Interview-II%20English.pdf",
+      "apply": "https://www.tnpscexams.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "chengalpattu-vps-2026",
+      "level": "panchayat",
+      "state": "Tamil Nadu",
+      "type": "local",
+      "places": [
+        "Chengalpattu"
+      ],
+      "edu": 1,
+      "posts": 73,
+      "opens": "2026-12-12",
+      "last": "2026-12-26T23:59+05:30",
+      "en": {
+        "org": "Rural Development Dept, Chengalpattu district",
+        "title": "Village Panchayat Secretary",
+        "edu": "10th pass, with Tamil studied up to at least 8th.",
+        "age": "18 to 35 years on 1 July 2026 (37 for BC/MBC, 40 for SC/ST and widows).",
+        "fee": "₹100. ₹50 for SC/ST and disabled."
+      },
+      "hi": {
+        "org": "ग्रामीण विकास विभाग, चेंगलपट्टू ज़िला",
+        "title": "ग्राम पंचायत सचिव",
+        "edu": "10वीं पास, कम से कम 8वीं तक तमिल पढ़ी हो।",
+        "age": "1 जुलाई 2026 को 18 से 35 साल (BC/MBC 37, SC/ST और विधवा 40)।",
+        "fee": "₹100. SC/ST और दिव्यांग के लिए ₹50।"
+      },
+      "notice": "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17972437119124.pdf",
+      "apply": "https://www.tnrd.tn.gov.in/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "kptcl-jsa-jpm-2027",
+      "level": "state",
+      "state": "Karnataka",
+      "type": "psu",
+      "places": [],
+      "edu": 1,
+      "posts": 1375,
+      "opens": "2027-01-01",
+      "last": "2027-01-31T23:59+05:30",
+      "en": {
+        "org": "KPTCL (Karnataka power transmission)",
+        "title": "Junior Station Attendant and Junior Powerman",
+        "edu": "10th (SSLC) from a Karnataka institution.",
+        "age": "18 to 40 years on 31 January 2027 (43 for 2A/2B/3A/3B, 45 for SC/ST/Cat-1).",
+        "fee": "₹590. ₹354 for SC/ST. No fee for disabled."
+      },
+      "hi": {
+        "org": "KPTCL (कर्नाटक बिजली ट्रांसमिशन)",
+        "title": "जूनियर स्टेशन अटेंडेंट और जूनियर पावरमैन",
+        "edu": "कर्नाटक के संस्थान से 10वीं (SSLC)।",
+        "age": "31 जनवरी 2027 को 18 से 40 साल (2A/2B/3A/3B 43, SC/ST/श्रेणी-1 45)।",
+        "fee": "₹590. SC/ST के लिए ₹354. दिव्यांग के लिए शुल्क नहीं।"
+      },
+      "notice": "https://kptcl.karnataka.gov.in/uploads/media_to_upload1797335586.pdf",
+      "apply": null,
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "udupi-gp-2026",
+      "level": "panchayat",
+      "state": "Karnataka",
+      "type": "local",
+      "places": [
+        "Udupi"
+      ],
+      "edu": 1,
+      "posts": 194,
+      "opens": "2026-12-21",
+      "last": "2027-01-08T23:59+05:30",
+      "en": {
+        "org": "Udupi Zilla Panchayat (gram panchayats)",
+        "title": "Bill Collector, Clerk-DEO, Water Operator and Cleaner",
+        "edu": "Water Operator and Cleaner: 10th with Kannada. Bill Collector and Clerk: PUC with Kannada and a computer course. Only residents of that gram panchayat.",
+        "age": "See the notice.",
+        "fee": "Apply on paper at the gram panchayat office."
+      },
+      "hi": {
+        "org": "उडुपी ज़िला पंचायत (ग्राम पंचायतें)",
+        "title": "बिल कलेक्टर, क्लर्क-DEO, वॉटर ऑपरेटर और सफ़ाईकर्मी",
+        "edu": "वॉटर ऑपरेटर और सफ़ाईकर्मी: कन्नड़ के साथ 10वीं। बिल कलेक्टर और क्लर्क: कन्नड़ के साथ PUC और कंप्यूटर कोर्स। केवल उसी ग्राम पंचायत के निवासी।",
+        "age": "नोटिस देखें।",
+        "fee": "ग्राम पंचायत कार्यालय में काग़ज़ी आवेदन।"
+      },
+      "notice": "https://zpudupi.karnataka.gov.in/",
+      "apply": null,
+      "checked": "2026-12-19",
+      "src": "secondary"
+    },
+    {
+      "id": "mandya-court-2026",
+      "level": "district",
+      "state": "Karnataka",
+      "type": "court",
+      "places": [
+        "Mandya"
+      ],
+      "edu": 1,
+      "posts": 102,
+      "opens": "2026-12-17",
+      "last": "2027-01-20T23:59+05:30",
+      "en": {
+        "org": "District Court, Mandya",
+        "title": "Peon, Process Server, Typist-Copyist, Data Entry Assistant, Stenographer",
+        "edu": "Peon and Process Server: 10th and able to read and write Kannada. Others: 12th (PUC) with typing.",
+        "age": "18 to 35 years for general merit, more for reserved categories (see notice).",
+        "fee": "₹400. ₹200 for 2A/2B/3A/3B. No fee for SC/ST/Cat-1/disabled."
+      },
+      "hi": {
+        "org": "ज़िला न्यायालय, मंड्या",
+        "title": "चपरासी, प्रोसेस सर्वर, टाइपिस्ट-कॉपीिस्ट, डेटा एंट्री सहायक, स्टेनोग्राफ़र",
+        "edu": "चपरासी और प्रोसेस सर्वर: 10वीं और कन्नड़ पढ़ना-लिखना। बाकी: टाइपिंग के साथ 12वीं (PUC)।",
+        "age": "सामान्य के लिए 18 से 35 साल, आरक्षित वर्गों के लिए ज़्यादा (नोटिस देखें)।",
+        "fee": "₹400. 2A/2B/3A/3B के लिए ₹200. SC/ST/श्रेणी-1/दिव्यांग के लिए शुल्क नहीं।"
+      },
+      "notice": "https://cdnbbsr.s3waas.gov.in/s3ec02731309c4bb223491a9f67eac5214/uploads/2026/12/2026121771.pdf",
+      "apply": "https://mandya.dcourts.gov.in/online-recruitment/",
+      "checked": "2026-12-19",
+      "src": "secondary"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "mh-police-2027",
+      "level": "state",
+      "places": [],
+      "edu": 2,
+      "en": {
+        "org": "Maharashtra Police",
+        "title": "Police Bharti 2027: about 14,360 posts announced",
+        "note": "Includes about 11,762 constable posts. The government has announced it, but the official advertisement and application dates are not out yet."
+      },
+      "hi": {
+        "org": "महाराष्ट्र पुलिस",
+        "title": "पुलिस भर्ती 2027: लगभग 14,360 पदों की घोषणा",
+        "note": "इनमें लगभग 11,762 सिपाही पद हैं। सरकार ने घोषणा की है, पर आधिकारिक विज्ञापन और आवेदन की तारीखें अभी नहीं आई हैं।"
+      },
+      "notice": "https://www.mahapolice.gov.in/",
+      "checked": "2026-12-19",
+      "state": "Maharashtra",
+      "type": "police"
+    }
+  ]
+}

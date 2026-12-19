@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sarkari jobs finder</title>
+<meta name="description" content="Open government jobs across India, from central and state bodies to districts, cities and gram panchayats, in Hindi or English, each linked to its official notice and last date.">
+<meta name="theme-color" content="#2f6fd6">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f8fd,#0f1420);--ink:light-dark(#0d1526,#e9eefa);--soft:light-dark(#53607a,#a3afc8);
+--band:light-dark(#2f6fd6,#1d4a99);--bandink:light-dark(#ffffff,#f1f5ff);
+--card:light-dark(#ffffff,#182033);--line:light-dark(#dde4f2,#2b3650);
+--go:light-dark(#0b6b46,#2fb582);--goink:light-dark(#ffffff,#08130e);--golt:light-dark(#e3f4ec,#123325);
+--warn:light-dark(#a33a00,#ffab73);--warnlt:light-dark(#fdeadd,#3d2413);
+--chk:light-dark(#8a4b00,#f0b15e);--chklt:light-dark(#fdf0dc,#3a2a12);
+--link:light-dark(#1f45b5,#9fb7ff)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,"Noto Sans Devanagari","Nirmala UI",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--band);color:var(--bandink);padding:18px max(5vw,16px) 26px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:760px;margin:0 auto 14px}
+.tag{font-size:14px;opacity:.9}
+.lang{display:flex;border:2px solid var(--bandink);border-radius:999px;overflow:hidden;flex:none}
+.lang button{border:0;background:transparent;color:var(--bandink);font:600 15px Mukta,sans-serif;min-height:40px;padding:0 14px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--bandink);color:var(--band)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.08;margin:0 auto 8px;max-width:760px;font-weight:800}
+header p{margin:0 auto;max-width:760px;font-size:17px}
+main{max-width:760px;margin:-14px auto 0;padding:0 16px 40px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 16px 18px;box-shadow:0 6px 20px rgba(0,20,60,.08)}
+.lbl{font-size:14px;color:var(--soft);font-weight:600;margin:0 0 6px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:600 16px Mukta,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{border-color:var(--go);background:var(--golt)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+select,input[type=search]{width:100%;font:600 16px Mukta,sans-serif;min-height:48px;padding:6px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+select:focus,input:focus{border-color:var(--go);outline:none}
+button:focus-visible,a:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.count{margin:18px 0 10px;font-size:15px;color:var(--soft)}
+.count b{color:var(--ink);font-size:20px}
+.list{display:grid;gap:12px}
+.j{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 14px 10px}
+.k{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;margin-bottom:4px}
+.pill{padding:2px 10px;border-radius:999px;font-weight:600}
+.pill.lv{background:var(--golt);color:var(--go)}
+.pill.soon{background:var(--warnlt);color:var(--warn)}
+.pill.ok{background:var(--chklt);color:var(--chk)}
+.pill.up{background:var(--line);color:var(--ink)}
+.org{color:var(--soft)}
+.j h3{margin:0 0 6px;font-size:19px;line-height:1.25}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:0 0 6px;font-size:15px}
+.facts dt{color:var(--soft)}
+.facts dd{margin:0}
+.src{font-size:13px;color:var(--soft);margin:4px 0 2px}
+.acts{display:flex;gap:4px 14px;flex-wrap:wrap}
+.acts a,.acts button{color:var(--link);font:600 16px Mukta,sans-serif;display:inline-flex;align-items:center;min-height:44px;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.note{background:var(--chklt);border-radius:14px;padding:12px 14px;font-size:15px;margin:18px 0 0}
+h2{font-size:21px;margin:26px 0 10px}
+.empty{padding:16px;text-align:center;color:var(--soft)}
+footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--soft);font-size:14px}
+footer p{margin:0 0 8px}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <span class="tag" id="tag">Independent helper · not a government website</span>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="l-hi" type="button" aria-pressed="false">हिंदी</button>
+      <button id="l-en" type="button" aria-pressed="true">English</button>
+    </div>
+  </div>
+  <h1 id="h1">Open government jobs</h1>
+  <p id="sub">Central, state, district, city and gram panchayat vacancies across India, each with its official notice and last date.</p>
+</header>
+<main>
+  <div class="box">
+    <p class="lbl" id="lb-where">Show jobs from</p>
+    <div class="chips" id="where" role="group"></div>
+    <div class="row">
+      <div><p class="lbl"><label for="state" id="lb-state">State or union territory</label></p><select id="state"></select></div>
+      <div><p class="lbl"><label for="type" id="lb-type">Type of job</label></p><select id="type"></select></div>
+      <div><p class="lbl"><label for="edu" id="lb-edu">Your highest education</label></p><select id="edu"></select></div>
+      <div><p class="lbl"><label for="q" id="lb-q">Search</label></p><input id="q" type="search" autocomplete="off"></div>
+    </div>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="list" id="list"></div>
+  <div id="up"></div>
+  <p class="note" id="safe"></p>
+</main>
+<footer><p id="foot"></p><p id="foot2"></p></footer>
+
+<script>
+// States and union territories: [value used in jobs.json, Hindi name]
+const STATES=[["Andhra Pradesh","आंध्र प्रदेश"],["Arunachal Pradesh","अरुणाचल प्रदेश"],["Assam","असम"],["Bihar","बिहार"],["Chhattisgarh","छत्तीसगढ़"],["Goa","गोवा"],["Gujarat","गुजरात"],["Haryana","हरियाणा"],["Himachal Pradesh","हिमाचल प्रदेश"],["Jharkhand","झारखंड"],["Karnataka","कर्नाटक"],["Kerala","केरल"],["Madhya Pradesh","मध्य प्रदेश"],["Maharashtra","महाराष्ट्र"],["Manipur","मणिपुर"],["Meghalaya","मेघालय"],["Mizoram","मिज़ोरम"],["Nagaland","नागालैंड"],["Odisha","ओडिशा"],["Punjab","पंजाब"],["Rajasthan","राजस्थान"],["Sikkim","सिक्किम"],["Tamil Nadu","तमिलनाडु"],["Telangana","तेलंगाना"],["Tripura","त्रिपुरा"],["Uttar Pradesh","उत्तर प्रदेश"],["Uttarakhand","उत्तराखंड"],["West Bengal","पश्चिम बंगाल"],
+["Andaman and Nicobar Islands","अंडमान और निकोबार द्वीप समूह"],["Chandigarh","चंडीगढ़"],["Dadra and Nagar Haveli and Daman and Diu","दादरा और नगर हवेली और दमन और दीव"],["Delhi","दिल्ली"],["Jammu and Kashmir","जम्मू और कश्मीर"],["Ladakh","लद्दाख"],["Lakshadweep","लक्षद्वीप"],["Puducherry","पुडुचेरी"]];
+const TY_EN={all:"All types",exam:"Public service commission exams",police:"Police",defence:"Defence and paramilitary",railway:"Railways",bank:"Banks",psu:"Public sector companies and boards",education:"Education and teaching",health:"Health and hospitals",court:"Courts",local:"Municipal and panchayat offices",revenue:"Revenue and district offices",anganwadi:"Anganwadi",apprentice:"Apprenticeships",other:"Other"};
+const TY_HI={all:"सभी प्रकार",exam:"लोक सेवा आयोग परीक्षाएँ",police:"पुलिस",defence:"सेना और अर्धसैनिक बल",railway:"रेलवे",bank:"बैंक",psu:"सरकारी कंपनियाँ और बोर्ड",education:"शिक्षा और अध्यापन",health:"स्वास्थ्य और अस्पताल",court:"न्यायालय",local:"नगर निगम और पंचायत कार्यालय",revenue:"राजस्व और ज़िला कार्यालय",anganwadi:"आंगनबाड़ी",apprentice:"अप्रेंटिसशिप",other:"अन्य"};
+const T={
+en:{tag:"Independent helper · not a government website",h1:"Open government jobs",sub:"Central, state, district, city and gram panchayat vacancies across India, each with its official notice and last date.",
+where:"Who is hiring",w:{all:"All",central:"Central",state:"State",district:"District",city:"City",panchayat:"Gram panchayat"},lbedu:"Your highest education",lbq:"Search",qph:"Post, department, district or city",
+lbstate:"State or union territory",allst:"All of India",lbtype:"Type of job",ty:TY_EN,
+edu:["Any education","4th to 9th pass","10th pass","12th pass","ITI or diploma","Graduate","Postgraduate or professional (MBBS, CA…)"],
+count:(n,h)=>`<b>${n}</b> ${n==1?"job is":"jobs are"} open or opening soon`+(h?` · ${h} closed ${h==1?"listing":"listings"} hidden`:""),
+lv:{central:"Central",state:"State",district:"District",city:"City",panchayat:"Gram panchayat"},posts:n=>`${n.toLocaleString("en-IN")} ${n==1?"post":"posts"}`,
+f:{edu:"Who can apply",age:"Age",fee:"Fee",last:"Last date",opens:"Opens"},
+left:d=>d<=0?"Closes today":d==1?"1 day left":`${d} days left`,opensOn:s=>`Opens ${s}`,
+notice:"Official notice",apply:"Apply on official site",share:"Share on WhatsApp",
+srcO:d=>`Checked in the official notice on ${d}.`,srcS:d=>`Details from news and job portals, checked on ${d}. Confirm them in the official notice before you apply.`,
+none:"No open job matches these choices. Try another place or education level.",
+up:"Announced, not open yet",upnote:"Official page",
+safe:"Applying for a government job never needs an agent or a payment outside the official website. Only pay the fee shown in the notice, on the official site. If someone promises a job for money, it is a fraud.",
+foot:d=>`Listings updated on ${d}. Closed jobs hide on their own after the last date. New notices from official recruitment pages are checked every day, and each one is added after a person reads it.`,
+foot2:"This is an independent helper, not a government website. Always read the official notice before applying.",
+sh:(j,d)=>`${j.title} (${j.org}). Last date: ${d}. Official notice: `,err:"The job list couldn't load. Check your connection and try again.",time:"at"},
+hi:{tag:"स्वतंत्र सहायक · सरकारी वेबसाइट नहीं",h1:"खुली सरकारी नौकरियाँ",sub:"पूरे भारत की केंद्र, राज्य, ज़िला, शहर और ग्राम पंचायत भर्तियाँ, हर एक के साथ आधिकारिक नोटिस और अंतिम तारीख।",
+where:"भर्ती कौन कर रहा है",w:{all:"सभी",central:"केंद्र",state:"राज्य",district:"ज़िला",city:"शहर",panchayat:"ग्राम पंचायत"},lbedu:"आपकी सबसे ऊँची पढ़ाई",lbq:"खोजें",qph:"पद, विभाग, ज़िला या शहर",
+lbstate:"राज्य या केंद्र शासित प्रदेश",allst:"पूरा भारत",lbtype:"नौकरी का प्रकार",ty:TY_HI,
+edu:["कोई भी पढ़ाई","चौथी से नौवीं पास","10वीं पास","12वीं पास","ITI या डिप्लोमा","स्नातक","स्नातकोत्तर या प्रोफ़ेशनल (MBBS, CA…)"],
+count:(n,h)=>`<b>${n}</b> नौकरियाँ खुली हैं या जल्द खुलेंगी`+(h?` · ${h} बंद भर्तियाँ छिपाई गईं`:""),
+lv:{central:"केंद्र",state:"राज्य",district:"ज़िला",city:"शहर",panchayat:"ग्राम पंचायत"},posts:n=>`${n.toLocaleString("en-IN")} पद`,
+f:{edu:"कौन आवेदन कर सकता है",age:"उम्र",fee:"शुल्क",last:"अंतिम तारीख",opens:"शुरू"},
+left:d=>d<=0?"आज अंतिम दिन":`${d} दिन बाकी`,opensOn:s=>`${s} से शुरू`,
+notice:"आधिकारिक नोटिस",apply:"आधिकारिक साइट पर आवेदन",share:"WhatsApp पर भेजें",
+srcO:d=>`${d} को आधिकारिक नोटिस में जाँचा गया।`,srcS:d=>`जानकारी समाचार और जॉब पोर्टल से, ${d} को जाँची गई। आवेदन से पहले आधिकारिक नोटिस में पक्का करें।`,
+none:"इन विकल्पों से कोई खुली नौकरी नहीं मिली। दूसरी जगह या पढ़ाई चुनकर देखें।",
+up:"घोषणा हुई, आवेदन अभी शुरू नहीं",upnote:"आधिकारिक पेज",
+safe:"सरकारी नौकरी के आवेदन के लिए किसी एजेंट या आधिकारिक वेबसाइट के बाहर पैसे की ज़रूरत नहीं होती। केवल नोटिस में लिखा शुल्क, आधिकारिक साइट पर ही भरें। पैसे लेकर नौकरी का वादा करने वाला धोखेबाज़ है।",
+foot:d=>`सूची ${d} को अपडेट की गई। अंतिम तारीख के बाद बंद नौकरियाँ अपने-आप छिप जाती हैं। आधिकारिक भर्ती पेजों के नए नोटिस हर दिन जाँचे जाते हैं, और हर एक को पढ़कर ही जोड़ा जाता है।`,
+foot2:"यह एक स्वतंत्र सहायक है, सरकारी वेबसाइट नहीं। आवेदन से पहले हमेशा आधिकारिक नोटिस पढ़ें।",
+sh:(j,d)=>`${j.title} (${j.org})। अंतिम तारीख: ${d}। आधिकारिक नोटिस: `,err:"नौकरियों की सूची नहीं खुल सकी। इंटरनेट जाँचकर फिर कोशिश करें।",time:"समय"}
+};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https:\/\//i.test(u||"")?u:"";
+let st={lang:/^hi/i.test(navigator.language||"")?"hi":"en",w:"all",state:"",type:"all",edu:6,q:""},D=null;
+const L=()=>T[st.lang];
+// Dates are compared on India time, whatever the phone's own time zone.
+const istDay=t=>new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata",year:"numeric",month:"2-digit",day:"2-digit"}).format(t);
+const at=s=>s?Date.parse(s.length==10?s+"T00:00+05:30":s):NaN;
+const fmt=(s,withTime)=>{const d=new Date(at(s)),o={timeZone:"Asia/Kolkata",day:"numeric",month:"short",year:"numeric"};
+let out=d.toLocaleDateString(st.lang=="hi"?"hi-IN":"en-IN",o);
+if(withTime&&s.length>10&&!/T23:59/.test(s))out+=", "+d.toLocaleTimeString(st.lang=="hi"?"hi-IN":"en-IN",{timeZone:"Asia/Kolkata",hour:"numeric",minute:"2-digit"});return out};
+const daysTo=s=>Math.round((Date.parse(istDay(new Date(at(s))))-Date.parse(istDay(new Date())))/864e5);
+// Picking a state keeps central jobs too, since anyone in India can apply for them.
+function fits(j,q){if(st.w!="all"&&j.level!=st.w)return false;
+if(st.state&&j.state!=st.state&&j.level!="central")return false;
+if(st.type!="all"&&j.type!=st.type)return false;if(j.edu>st.edu)return false;
+return !q||words(j).includes(q)}
+function stName(v){const r=STATES.find(x=>x[0]==v);return r?(st.lang=="hi"?r[1]:r[0]):v}
+function words(j){return [j.en.org,j.en.title,j.hi.org,j.hi.title,j.state,stName(j.state),...(j.places||[])].join(" ").toLowerCase()}
+let built="";
+function controls(t){if(built==st.lang){$("where").querySelectorAll("[data-w]").forEach(b=>b.setAttribute("aria-pressed",st.w==b.dataset.w));return}built=st.lang;
+$("where").setAttribute("aria-label",t.where);
+$("where").innerHTML=Object.keys(t.w).map(k=>`<button type="button" class="chip" data-w="${k}" aria-pressed="${st.w==k}">${esc(t.w[k])}</button>`).join("");
+$("where").querySelectorAll("[data-w]").forEach(b=>b.addEventListener("click",()=>{st.w=b.dataset.w;render()}));
+$("lb-state").textContent=t.lbstate;$("lb-type").textContent=t.lbtype;
+const sEl=$("state"),sorted=[...STATES].sort((a,b)=>(st.lang=="hi"?a[1].localeCompare(b[1],"hi"):a[0].localeCompare(b[0])));
+sEl.innerHTML=`<option value="">${esc(t.allst)}</option>`+sorted.map(x=>`<option value="${esc(x[0])}">${esc(st.lang=="hi"?x[1]:x[0])}</option>`).join("");sEl.value=st.state;
+const tEl=$("type");tEl.innerHTML=Object.keys(t.ty).map(k=>`<option value="${k}">${esc(t.ty[k])}</option>`).join("");tEl.value=st.type;
+const e=$("edu");e.innerHTML=t.edu.map((x,i)=>`<option value="${i==0?6:i-1}">${esc(x)}</option>`).join("");e.value=st.edu}
+function head(){const t=L();document.documentElement.lang=st.lang;["tag","h1","sub"].forEach(k=>$(k).textContent=t[k]);
+$("lb-where").textContent=t.where;$("lb-edu").textContent=t.lbedu;$("lb-q").textContent=t.lbq;$("q").placeholder=t.qph;$("safe").textContent=t.safe;
+controls(t);
+$("l-hi").setAttribute("aria-pressed",st.lang=="hi");$("l-en").setAttribute("aria-pressed",st.lang=="en");
+if(D){$("foot").textContent=t.foot(fmt(D.updated));}$("foot2").textContent=t.foot2}
+function card(j,t){const d=j[st.lang],now=Date.now(),notYet=j.opens&&at(j.opens)>now,left=daysTo(j.last);
+const status=notYet?`<span class="pill up">${esc(t.opensOn(fmt(j.opens)))}</span>`:`<span class="pill ${left<=3?"soon":"ok"}">${esc(t.left(left))}</span>`;
+const n=safeUrl(j.notice),a=safeUrl(j.apply),lastTxt=fmt(j.last,true);
+const share="https://wa.me/?text="+encodeURIComponent(t.sh(d,fmt(j.last))+n);
+const where=j.level=="central"?(j.state&&j.state!="All India"?stName(j.state):""):[...(j.places||[]),stName(j.state)].join(", ");
+return`<article class="j"><div class="k"><span class="pill lv">${esc(t.lv[j.level])}</span>${status}<span class="org">${esc(d.org)}${where?` · ${esc(where)}`:""}</span></div>
+<h3>${esc(d.title)}</h3>
+<dl class="facts"><dt>${esc(t.f.last)}</dt><dd><b>${esc(lastTxt)}</b>${j.posts?` · ${esc(t.posts(j.posts))}`:""}</dd>
+<dt>${esc(t.f.edu)}</dt><dd>${esc(d.edu)}</dd><dt>${esc(t.f.age)}</dt><dd>${esc(d.age)}</dd><dt>${esc(t.f.fee)}</dt><dd>${esc(d.fee)}</dd></dl>
+<p class="src">${esc(j.src=="official"?t.srcO(fmt(j.checked)):t.srcS(fmt(j.checked)))}</p>
+<div class="acts">${n?`<a href="${esc(n)}" target="_blank" rel="noopener">${esc(t.notice)} ↗</a>`:""}${a?`<a href="${esc(a)}" target="_blank" rel="noopener">${esc(t.apply)} ↗</a>`:""}<a href="${esc(share)}" target="_blank" rel="noopener">${esc(t.share)}</a></div></article>`}
+function render(){head();if(!D)return;const t=L(),now=Date.now(),q=st.q.trim().toLowerCase();
+const open=D.jobs.filter(j=>at(j.last)>=now),hidden=D.jobs.length-open.length;
+const m=open.filter(j=>fits(j,q)).sort((x,y)=>at(x.last)-at(y.last));
+$("count").innerHTML=t.count(m.length,hidden);
+$("list").innerHTML=m.length?m.map(j=>card(j,t)).join(""):`<div class="j empty">${esc(t.none)}</div>`;
+const ups=(D.upcoming||[]).filter(j=>fits(j,q));
+$("up").innerHTML=ups.length?`<h2>${esc(t.up)}</h2><div class="list">${ups.map(j=>{const d=j[st.lang],n=safeUrl(j.notice);
+return`<article class="j"><div class="k"><span class="pill lv">${esc(t.lv[j.level])}</span><span class="org">${esc(d.org)}</span></div><h3>${esc(d.title)}</h3><p>${esc(d.note)}</p>${n?`<div class="acts"><a href="${esc(n)}" target="_blank" rel="noopener">${esc(t.upnote)} ↗</a></div>`:""}</article>`}).join("")}</div>`:""}
+$("edu").addEventListener("change",e=>{st.edu=+e.target.value;render()});
+$("state").addEventListener("change",e=>{st.state=e.target.value;render()});
+$("type").addEventListener("change",e=>{st.type=e.target.value;render()});
+$("q").addEventListener("input",e=>{st.q=e.target.value;render()});
+$("l-hi").addEventListener("click",()=>{st.lang="hi";render()});
+$("l-en").addEventListener("click",()=>{st.lang="en";render()});
+render();
+fetch("jobs.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;render()}).catch(()=>{$("list").innerHTML=`<div class="j empty">${esc(L().err)}</div>`});
+if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+</script>
+</body>
+</html>
