@@ -1,0 +1,176 @@
+# Daily listings check, 19 Dec 2026
+
+- New notice links to review: **5**
+- Pages that couldn't be read: **128** of 1240
+- Official notices now on the site's notice list: 101
+- Listings closing within 3 days: 2; closed (hidden on the site): 0; removed from jobs.json: 0
+
+## New notices since the last check
+Open each one. If it is a real, open vacancy, add it to `jobs.json` with its official notice link and last date.
+
+### High Court of Andhra Pradesh (Andhra Pradesh, state)
+- [View Full Judgment](https://aphc.gov.in/docs/imp_judgements/b689be713e5df4bab4d73a3a76602619.pdf)
+- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/sci/eng/231118155156_eng.pdf)
+- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/sci/tel/231118155156_tel.pdf)
+- [Judgment](https://digi-services.aphc.ap.gov.in/citation_files/202100108572013_9.pdf)
+- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/tel/202100108572013_9.pdf)
+
+## Pages the check couldn't read
+Some government sites block automated visits or visits from outside India. These need a look by hand.
+- Staff Selection Commission: https://ssc.gov.in/ (URLError: <urlopen error timed out>)
+- DoPT central vacancy circulars: https://vacancy.dopt.gov.in/ (URLError: <urlopen error timed out>)
+- Employment News: https://www.employmentnews.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f)
+- Railway Recruitment Boards: https://www.rrbcdg.gov.in/ (URLError: <urlopen error timed out>)
+- Join Indian Army: https://joinindianarmy.nic.in/ (ConnectionResetError: [Errno 104] Connection reset by peer)
+- Join Indian Navy: https://www.joinindiannavy.gov.in/ (URLError: <urlopen error timed out>)
+- Indian Air Force Agniveervayu: https://agnipathvayu.cdac.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
+- Indian Coast Guard: https://joinindiancoastguard.cdac.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
+- ITBP recruitment: https://recruitment.itbpolice.nic.in/ (URLError: <urlopen error timed out>)
+- ESIC recruitment: https://www.esic.gov.in/recruitments (URLError: <urlopen error timed out>)
+- Navodaya Vidyalaya Samiti: https://navodaya.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
+- Apprenticeship India portal: https://www.apprenticeshipindia.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
+- National Apprenticeship Training Scheme: https://nats.education.gov.in/ (URLError: <urlopen error timed out>)
+- DRDO careers: https://www.drdo.gov.in/drdo/careers (URLError: <urlopen error [Errno 111] Connection refused>)
+- BHEL careers: https://careers.bhel.in/ (HTTPError: HTTP Error 403: Forbidden)
+- NTPC careers: https://careers.ntpc.co.in/ (HTTPError: HTTP Error 403: Forbidden)
+- APPSC: https://psc.ap.gov.in/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- Arunachal PSC: https://appsc.gov.in/ (URLError: <urlopen error timed out>)
+- Assam PSC: https://apsc.nic.in/ (URLError: <urlopen error timed out>)
+- Bihar SSC: https://bssc.bihar.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
+- Chhattisgarh PSC: https://psc.cg.gov.in/ (URLError: <urlopen error timed out>)
+- Goa PSC: https://gpsc.goa.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
+- GPSC: https://gpsc.gujarat.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
+- GSSSB: https://gsssb.gujarat.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
+- HPSC: https://hpsc.gov.in/ (URLError: <urlopen error timed out>)
+- HPPSC: https://hppsc.hp.gov.in/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- JSSC: https://jssc.jharkhand.gov.in/ (URLError: <urlopen error timed out>)
+- KPSC: https://kpsc.kar.nic.in/ (URLError: <urlopen error timed out>)
+- Karnataka Examinations Authority: https://cetonline.karnataka.gov.in/kea/ (URLError: <urlopen error timed out>)
+- Kerala PSC: https://www.keralapsc.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
+- MPPSC: https://mppsc.mp.gov.in/ (URLError: <urlopen error timed out>)
+- MP Employees Selection Board: https://esb.mp.gov.in/ (URLError: <urlopen error timed out>)
+- Meghalaya PSC: https://mpsc.nic.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
+- Mizoram PSC: https://mpsc.mizoram.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
+- OPSC: https://www.opsc.gov.in/ (URLError: <urlopen error timed out>)
+- PPSC: https://ppsc.gov.in/ (URLError: <urlopen error timed out>)
+- PSSSB: https://sssb.punjab.gov.in/ (URLError: <urlopen error timed out>)
+- RPSC: https://rpsc.rajasthan.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
+- RSSB (RSMSSB): https://rsmssb.rajasthan.gov.in/ (URLError: <urlopen error timed out>)
+- Sikkim PSC: https://spsc.sikkim.gov.in/ (URLError: <urlopen error timed out>)
+- TNPSC: https://www.tnpsc.gov.in/ (URLError: <urlopen error timed out>)
+- TN Uniformed Services Recruitment Board: https://www.tnusrb.tn.gov.in/ (URLError: <urlopen error timed out>)
+- Tripura PSC: https://tpsc.tripura.gov.in/ (URLError: <urlopen error timed out>)
+- UPSSSC: https://upsssc.gov.in/ (URLError: <urlopen error timed out>)
+- UKPSC: https://psc.uk.gov.in/ (URLError: <urlopen error timed out>)
+- WBPSC: https://wbpsc.gov.in/ (URLError: <urlopen error timed out>)
+- JKPSC: https://jkpsc.nic.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
+- JKSSB: https://jkssb.nic.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
+- Pune Municipal Corporation: https://www.pmc.gov.in/en/recruitment (HTTPError: HTTP Error 404: Not Found)
+- Pimpri Chinchwad Municipal Corporation: https://www.pcmcindia.gov.in/ (URLError: <urlopen error timed out>)
+- Indian Oil careers: https://iocl.com/latest-job-opening (HTTPError: HTTP Error 307: Temporary Redirect)
+- ONGC careers: https://ongcindia.com/web/eng/careers (HTTPError: HTTP Error 404: )
+- SAIL careers: https://sail.co.in/en/career (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
+- Indian Air Force careers: https://careerindianairforce.cdac.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
+- Assam Rifles: https://assamrifles.gov.in/ (URLError: <urlopen error timed out>)
+- EPFO recruitment: https://www.epfindia.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
+- NABARD careers: https://www.nabard.org/ (URLError: <urlopen error timed out>)
+- AP State Level Police Recruitment Board: https://slprb.ap.gov.in/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- AP Health, Medical and Family Welfare: https://hmfw.ap.gov.in/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- High Court for Telangana: https://tshc.gov.in/ (URLError: <urlopen error timed out>)
+- Assam State Level Police Recruitment Board: https://slprbassam.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
+- National Health Mission, Assam: https://nhm.assam.gov.in/ (URLError: <urlopen error timed out>)
+- Gauhati High Court: https://ghconline.gov.in/ (URLError: <urlopen error timed out>)
+- Bihar Police Subordinate Services Commission: https://bpssc.bihar.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>)
+- State Health Society, Bihar: https://shsbihar.gov.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
+- Patna High Court: https://patnahighcourt.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
+- Chhattisgarh Vyapam: https://vyapam.cgstate.gov.in/ (URLError: <urlopen error timed out>)
+- Gujarat Police Recruitment Board: https://gprb.gujarat.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
+- Gujarat OJAS: https://ojas.gujarat.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
+- National Health Mission, Gujarat: https://nhm.gujarat.gov.in/ (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>)
+- National Health Mission, Haryana: https://nhmharyana.gov.in/ (URLError: <urlopen error timed out>)
+- Punjab and Haryana High Court: https://highcourtchd.gov.in/ (URLError: <urlopen error [Errno 111] Connection refused>)
+- HP Rajya Chayan Aayog: https://hprca.hp.gov.in/ (URLError: <urlopen error timed out>)
+- National Health Mission, Himachal Pradesh: https://nhm.hp.gov.in/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- Jharkhand Police: https://jhpolice.gov.in/ (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>)
+- Jharkhand Rural Health Mission: https://jrhms.jharkhand.gov.in/ (URLError: <urlopen error timed out>)
+- Jharkhand High Court: https://jharkhandhighcourt.nic.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
+- Karnataka State Police recruitment: https://ksp.karnataka.gov.in/ (URLError: <urlopen error timed out>)
+- Karnataka Rural Development and Panchayat Raj: https://rdpr.karnataka.gov.in/ (URLError: <urlopen error timed out>)
+- High Court of Karnataka: https://karnatakajudiciary.kar.nic.in/ (URLError: <urlopen error timed out>)
+- High Court of Kerala: https://hckrecruitment.keralacourts.in/ (URLError: <urlopen error timed out>)
+- MP Police: https://www.mppolice.gov.in/ (URLError: <urlopen error timed out>)
+- National Health Mission, Madhya Pradesh: https://www.nhmmp.gov.in/ (URLError: <urlopen error timed out>)
+- High Court of Madhya Pradesh: https://mphc.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
+- Bombay High Court recruitment: https://bombayhighcourt.nic.in/recruitment.php (URLError: <urlopen error timed out>)
+- MSRTC: https://msrtc.maharashtra.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
+- MAHATRANSCO careers: https://www.mahatransco.in/ (URLError: <urlopen error timed out>)
+- Odisha Police Recruitment Board: https://odishapolice.gov.in/ (URLError: <urlopen error timed out>)
+- Odisha Subordinate Staff Selection Commission: https://www.osssc.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
+- National Health Mission, Odisha: https://nhm.odisha.gov.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
+- Punjab Police recruitment: https://www.punjabpolice.gov.in/ (URLError: <urlopen error timed out>)
+- National Health Mission, Punjab: https://nhm.punjab.gov.in/ (URLError: <urlopen error timed out>)
+- Rajasthan Police: https://police.rajasthan.gov.in/ (URLError: <urlopen error timed out>)
+- Rajasthan Medical, Health and Family Welfare: https://rajswasthya.rajasthan.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
+- Rajasthan Rural Development and Panchayati Raj: https://rdprd.rajasthan.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
+- TN Medical Services Recruitment Board: https://www.mrb.tn.gov.in/ (URLError: <urlopen error timed out>)
+- TN Teachers Recruitment Board: https://www.trb.tn.gov.in/ (URLError: <urlopen error timed out>)
+- TN Rural Development and Panchayat Raj: https://www.tnrd.tn.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
+- Madras High Court: https://www.mhc.tn.gov.in/ (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>)
+- Joint Recruitment Board Tripura: https://jrbt.tripura.gov.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
+- UP Education Service Selection Commission: https://upessc.up.gov.in/ (URLError: <urlopen error timed out>)
+- West Bengal Police Recruitment Board: https://prb.wb.gov.in/ (URLError: <urlopen error timed out>)
+- West Bengal Health Recruitment Board: https://www.wbhrb.in/ (URLError: <urlopen error [Errno -5] No address associated with hostname>)
+- Calcutta High Court: https://www.calcuttahighcourt.gov.in/ (URLError: <urlopen error timed out>)
+- J&K Police: https://jkpolice.gov.in/ (URLError: <urlopen error timed out>)
+- Goa Staff Selection Commission: https://goassc.gov.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
+- Meghalaya Police: https://megpolice.gov.in/ (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>)
+- Manipur Police: https://manipurpolice.gov.in/ (URLError: <urlopen error timed out>)
+- Mizoram Police: https://police.mizoram.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
+- Sikkim Police: https://sikkimpolice.nic.in/ (URLError: <urlopen error timed out>)
+- Arunachal Pradesh Police: https://arunpol.nic.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
+- Chandigarh administration recruitment: https://chandigarh.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
+- Puducherry recruitment: https://recruitment.py.gov.in/ (URLError: <urlopen error [Errno 111] Connection refused>)
+- Andaman and Nicobar administration: https://www.andaman.gov.in/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- Ladakh administration: https://ladakh.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>)
+- Greater Hyderabad Municipal Corporation: https://www.ghmc.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
+- Bruhat Bengaluru Mahanagara Palike: https://bbmp.gov.in/ (URLError: <urlopen error timed out>)
+- Ahmedabad Municipal Corporation: https://ahmedabadcity.gov.in/ (URLError: <urlopen error timed out>)
+- Nagpur Municipal Corporation: https://www.nmcnagpur.gov.in/ (URLError: <urlopen error [Errno 111] Connection refused>)
+- Thane Municipal Corporation: https://thanecity.gov.in/ (URLError: <urlopen error timed out>)
+- Nashik Municipal Corporation: https://nmc.gov.in/ (URLError: <urlopen error timed out>)
+- Indore Municipal Corporation: https://imc.mp.gov.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
+- Chittoor district: https://chittoor.ap.gov.in/notice_category/recruitment/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- East Godavari district: https://eastgodavari.nic.in/notice_category/recruitment/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- Krishna district: https://krishna.ap.gov.in/notice_category/recruitment/ (URLError: <urlopen error [Errno -2] Name or service not known>)
+- Prakasam district: https://prakasam.nic.in/notice_category/recruitment/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- Dharwad district court: https://dharwad.dcourts.gov.in/notice-category/recruitments/ (ConnectionResetError: [Errno 104] Connection reset by peer)
+- Haveri district court: https://haveri.dcourts.gov.in/notice-category/recruitments/ (ConnectionResetError: [Errno 104] Connection reset by peer)
+
+## Pages that opened but showed no notice links
+These pages may build their content with JavaScript, so this check can't see their notices.
+- SBI careers: https://sbi.co.in/web/careers
+- RBI opportunities: https://opportunities.rbi.org.in/
+- MPSC advertisements: https://mpsc.gov.in/adv_notification/8
+- Brihanmumbai Municipal Corporation: https://portal.mcgm.gov.in/
+- Municipal Corporation of Delhi: https://mcdonline.nic.in/
+- Airports Authority of India careers: https://www.aai.aero/en/careers/recruitment
+- National Testing Agency: https://nta.ac.in/
+- NHAI vacancies: https://nhai.gov.in/
+- Telangana State Level Police Recruitment Board: https://www.tgprb.in/
+- Telangana Medical Health Services Recruitment Board: https://mhsrb.telangana.gov.in/
+- Chhattisgarh health department: https://cghealth.nic.in/
+- Kolkata Municipal Corporation: https://www.kmcgov.in/
+
+## Pages read for the first time
+- IBPS (public sector banks): 13 notice links remembered; new ones will show from the next run
+- Border Security Force: 18 notice links remembered; new ones will show from the next run
+- TGPSC: 1 notice links remembered; new ones will show from the next run
+- Coal India careers: 204 notice links remembered; new ones will show from the next run
+- NHAI vacancies: 0 notice links remembered; new ones will show from the next run
+- Thoubal district court: 8 notice links remembered; new ones will show from the next run
+- Tiruvannamalai district court: 8 notice links remembered; new ones will show from the next run
+- Tiruvarur district court: 9 notice links remembered; new ones will show from the next run
+- Viluppuram district court: 15 notice links remembered; new ones will show from the next run
+- Virudhunagar district court: 8 notice links remembered; new ones will show from the next run
+- Karimnagar district court: 8 notice links remembered; new ones will show from the next run
+
