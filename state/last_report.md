@@ -1,65 +1,22 @@
 # Daily listings check, 20 Dec 2026
 
-- New notice links to review: **915**
-- Pages that couldn't be read: **138** of 1240
-- Official notices now on the site's notice list: 101
-- Listings closing within 3 days: 2; closed (hidden on the site): 0; removed from jobs.json: 0
+- New notice links to review: **6**
+- Pages that couldn't be read: **131** of 1285
+- Official notices now on the site's notice list: 125
+- Listings closing within 3 days: 4; closed (hidden on the site): 0; removed from jobs.json: 0
 
 ## New notices since the last check
 Open each one. If it is a real, open vacancy, add it to `jobs.json` with its official notice link and last date.
 
-### IBPS (public sector banks) (All India, central)
-- [Online Main Exam Call Letter for CRP-CSA-XVI](https://www.ibps.in/index.php/clerical-cadre-xvi/)
-
-### National Testing Agency (All India, central)
-- [(no link text)](https://facebook.com/nta.exams)
-- [(no link text)](https://www.linkedin.com/company/nta-exams)
-- [(no link text)](https://twitter.com/NTA_exams)
-- [Joint Entrance Examination (JEE)](https://jeemain.nta.nic.in)
-- [Common University Entrance Test-PG (CUET-PG)](https://nta.gov.in/exams/cuet-pg/)
-- [All India Sainik School Entrance Exam (AISSEE)](https://exams.nta.nic.in/sainik-school-society/)
-- [Study Web of Active learning by Young and Aspiring Minds (SWAYAM)](https://exams.nta.nic.in/swayam/)
-- [National Common Entrance Test (NCET)](https://exams.nta.nic.in/ncet/)
-- [Rashtriya Indian Military College Entrance Examination (RIMCEE)](https://exams.nta.nic.in/rimcee/)
-- [All India AYUSH Post Graduate Entrance Test (AIAPGET)](https://exams.nta.nic.in/AIAPGET/)
-- [ICAR's All India Entrance Examination (ICAR-AIEEA/AICE-JRF/SRF-Ph.D.)](https://exams.nta.nic.in/icar/)
-- [Residential Education for Students in High Schools in Targeted Areas (SHRESHTA-NETS)](https://exams.nta.nic.in/shreshta/)
-- [Graduate Aptitude Test – Biotechnology (GAT-B) & Biotechnology Eligibility Test (BET) – 2026 (GAT-B & BET)](https://exams.nta.nic.in/gat-bet/)
-- [National Institute of Fashion Technology Entrance Examination (NIFTEE)](https://exams.nta.nic.in/niftee/)
-- [Joint Integrated Programme in Management Admission Test (JIPMAT)](https://exams.nta.nic.in/jipmat/)
-- [Hotel Management Joint Entrance Examination (NCHM-JEE)](https://exams.nta.nic.in/nchm-jee/)
-- [National Teachers Eligibility Test (NTET)](https://exams.nta.nic.in/ntet/)
-- [Navayug School Sarojini Nagar Entrance Test (NSSNET)](https://exams.nta.nic.in/nssnet/)
-- [Apply for Subject Matter Experts](https://examinationservices.nic.in/RecSys26Part2/root/login.aspx?enc=Ei4cajBkK1gZSfgr53ImFdyjti2m8EDkNwdDoyf3gQN44sKc4A2OTdr3CwBmKcrN)
-- [Apply for Translation Reviewers](https://examinationservices.nic.in/RecSys26Part2/root/login.aspx?enc=Ei4cajBkK1gZSfgr53ImFdyjti2m8EDkNwdDoyf3gQPNdKQkm/2Z06V2MrU0Aj37)
-- [Exam Centres Empanelment](https://eoi.nta.gov.in/)
-- [Corrigendum](https://nta.ac.in/Download/Notice/NTA_Corrigendum_Duplicate_Scorecard.pdf)
-- [Procedure for Duplicate Score Card](https://nta.ac.in/Download/Notice/Duplicate_Score_Card.pdf)
-- [Exam Calendar](https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf)
-- [Exam Prep Karo](https://examprepkaro.nta.gov.in/login)
-- [Read More](https://nta.ac.in/Download/Notice/Notice_20261219151550.pdf)
-- [Read More](https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf)
-- [Read More](https://nta.ac.in/Download/Notice/Notice_20261214174712.pdf)
-- [Read More](https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf)
-- [Read More](https://nta.ac.in/Download/Notice/Notice_20261211184016.pdf)
-- [Read More](https://nta.ac.in/Download/Notice/Notice_20261210140310.pdf)
-- [Read More](https://nta.ac.in/Download/Notice/Notice_20261209155656.pdf)
-- [Read More](https://nta.ac.in/Download/Notice/Notice_20261209113544.pdf)
-- [Read More](https://nta.ac.in/Download/Notice/Notice_20261208203717.pdf)
-- [Read More](https://nta.ac.in/Download/Notice/Notice_20261208150038.pdf)
-- [Read More](https://nta.ac.in/Download/Notice/Notice_20261208114953.pdf)
-- [Read More](https://nta.ac.in/Download/Notice/Notice_20261205140749.pdf)
-- [Read More](https://nta.ac.in/Download/Notice/Notice_20261205124428.pdf)
-- [Read More](https://nta.ac.in/Download/Notice/Notice_20261202191413.pdf)
-- [Read More](https://nta.ac.in/Download/Notice/Notice_20261202190130.pdf)
-- …and 869 more on https://nta.ac.in/
-
 ### High Court of Andhra Pradesh (Andhra Pradesh, state)
-- [View Full Judgment](https://aphc.gov.in/docs/imp_judgements/Arjun Panditrao Khotkar _ Kailash Kushanrao Gorantyal And Ors._1701334263.pdf)
-- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/sci/eng/231122113651_eng.pdf)
-- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/sci/tel/231122113651_tel.pdf)
-- [Judgment](https://digi-services.aphc.ap.gov.in/citation_files/201900012142012_2.pdf)
-- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/tel/201900012142012_2.pdf)
+- [View Full Judgment](https://aphc.gov.in/docs/imp_judgements/e703a701ac5941427cc288913b55dc6b.pdf)
+- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/sci/eng/231123125055_eng.pdf)
+- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/sci/tel/231123125055_tel.pdf)
+- [Judgment](https://digi-services.aphc.ap.gov.in/citation_files/206300044972021_1.pdf)
+- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/tel/206300044972021_1.pdf)
+
+### Delhi High Court recruitment (Delhi, state)
+- [Supplementary Pronouncement-1 of Judgment on 21.12.2026 Download PDF (15.75 KB)](https://delhihighcourt.nic.in/files/2026-12/announcements/jud_21122026.pdf)
 
 ## Pages the check couldn't read
 Some government sites block automated visits or visits from outside India. These need a look by hand.
@@ -67,7 +24,6 @@ Some government sites block automated visits or visits from outside India. These
 - DoPT central vacancy circulars: https://vacancy.dopt.gov.in/ (URLError: <urlopen error timed out>)
 - Employment News: https://www.employmentnews.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f)
 - Railway Recruitment Boards: https://www.rrbcdg.gov.in/ (URLError: <urlopen error timed out>)
-- Railway Recruitment Cell, Eastern Railway: https://www.rrcer.org/ (URLError: <urlopen error timed out>)
 - Join Indian Army: https://joinindianarmy.nic.in/ (ConnectionResetError: [Errno 104] Connection reset by peer)
 - Join Indian Navy: https://www.joinindiannavy.gov.in/ (URLError: <urlopen error timed out>)
 - Indian Air Force Agniveervayu: https://agnipathvayu.cdac.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
@@ -90,7 +46,7 @@ Some government sites block automated visits or visits from outside India. These
 - GPSC: https://gpsc.gujarat.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
 - GSSSB: https://gsssb.gujarat.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
 - HPSC: https://hpsc.gov.in/ (URLError: <urlopen error timed out>)
-- HPPSC: https://hppsc.hp.gov.in/ (URLError: <urlopen error timed out>)
+- HPPSC: https://hppsc.hp.gov.in/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
 - JSSC: https://jssc.jharkhand.gov.in/ (URLError: <urlopen error timed out>)
 - KPSC: https://kpsc.kar.nic.in/ (URLError: <urlopen error timed out>)
 - Karnataka Examinations Authority: https://cetonline.karnataka.gov.in/kea/ (URLError: <urlopen error timed out>)
@@ -114,8 +70,7 @@ Some government sites block automated visits or visits from outside India. These
 - WBPSC: https://wbpsc.gov.in/ (URLError: <urlopen error timed out>)
 - JKPSC: https://jkpsc.nic.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
 - JKSSB: https://jkssb.nic.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
-- Pune Municipal Corporation: https://www.pmc.gov.in/en/recruitment (HTTPError: HTTP Error 404: Not Found)
-- Pimpri Chinchwad Municipal Corporation: https://www.pcmcindia.gov.in/ (URLError: <urlopen error timed out>)
+- Pune Municipal Corporation: https://www.pmc.gov.in/en/recruitment (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
 - Indian Oil careers: https://iocl.com/latest-job-opening (HTTPError: HTTP Error 307: Temporary Redirect)
 - ONGC careers: https://ongcindia.com/web/eng/careers (HTTPError: HTTP Error 404: )
 - SAIL careers: https://sail.co.in/en/career (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
@@ -140,7 +95,7 @@ Some government sites block automated visits or visits from outside India. These
 - National Health Mission, Haryana: https://nhmharyana.gov.in/ (URLError: <urlopen error timed out>)
 - Punjab and Haryana High Court: https://highcourtchd.gov.in/ (URLError: <urlopen error [Errno 111] Connection refused>)
 - HP Rajya Chayan Aayog: https://hprca.hp.gov.in/ (URLError: <urlopen error timed out>)
-- National Health Mission, Himachal Pradesh: https://nhm.hp.gov.in/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- National Health Mission, Himachal Pradesh: https://nhm.hp.gov.in/ (URLError: <urlopen error timed out>)
 - Jharkhand Police: https://jhpolice.gov.in/ (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>)
 - Jharkhand Rural Health Mission: https://jrhms.jharkhand.gov.in/ (URLError: <urlopen error timed out>)
 - Jharkhand High Court: https://jharkhandhighcourt.nic.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
@@ -150,7 +105,7 @@ Some government sites block automated visits or visits from outside India. These
 - High Court of Kerala: https://hckrecruitment.keralacourts.in/ (URLError: <urlopen error timed out>)
 - MP Police: https://www.mppolice.gov.in/ (URLError: <urlopen error timed out>)
 - National Health Mission, Madhya Pradesh: https://www.nhmmp.gov.in/ (URLError: <urlopen error timed out>)
-- High Court of Madhya Pradesh: https://mphc.gov.in/ (URLError: <urlopen error timed out>)
+- High Court of Madhya Pradesh: https://mphc.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
 - Bombay High Court recruitment: https://bombayhighcourt.nic.in/recruitment.php (URLError: <urlopen error timed out>)
 - MSRTC: https://msrtc.maharashtra.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
 - MAHATRANSCO careers: https://www.mahatransco.in/ (URLError: <urlopen error timed out>)
@@ -176,7 +131,6 @@ Some government sites block automated visits or visits from outside India. These
 - Meghalaya Police: https://megpolice.gov.in/ (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>)
 - Manipur Police: https://manipurpolice.gov.in/ (URLError: <urlopen error timed out>)
 - Mizoram Police: https://police.mizoram.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
-- Nagaland Police: https://police.nagaland.gov.in/ (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>)
 - Sikkim Police: https://sikkimpolice.nic.in/ (URLError: <urlopen error timed out>)
 - Arunachal Pradesh Police: https://arunpol.nic.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
 - Chandigarh administration recruitment: https://chandigarh.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
@@ -189,18 +143,14 @@ Some government sites block automated visits or visits from outside India. These
 - Thane Municipal Corporation: https://thanecity.gov.in/ (URLError: <urlopen error timed out>)
 - Nashik Municipal Corporation: https://nmc.gov.in/ (URLError: <urlopen error timed out>)
 - Indore Municipal Corporation: https://imc.mp.gov.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
-- Panipat district: https://panipat.gov.in/notice_category/recruitment/ (URLError: <urlopen error [Errno -5] No address associated with hostname>)
-- Ramban district court: https://ramban.dcourts.gov.in/notice-category/recruitments/ (URLError: <urlopen error [Errno -2] Name or service not known>)
-- Dumka district court: https://dumka.dcourts.gov.in/notice-category/recruitments/ (URLError: <urlopen error [Errno -2] Name or service not known>)
-- Palamu district court: https://palamu.dcourts.gov.in/notice-category/recruitments/ (URLError: <urlopen error [Errno -2] Name or service not known>)
-- Hassan district court: https://hassan.dcourts.gov.in/notice-category/recruitments/ (URLError: <urlopen error [Errno -2] Name or service not known>)
-- Bhind district court: https://bhind.dcourts.gov.in/notice-category/recruitments/ (URLError: <urlopen error [Errno -2] Name or service not known>)
-- Sehore district court: https://sehore.dcourts.gov.in/notice-category/recruitments/ (URLError: <urlopen error [Errno -2] Name or service not known>)
-- Seoni district court: https://seoni.dcourts.gov.in/notice-category/recruitments/ (URLError: <urlopen error [Errno -2] Name or service not known>)
-- Singrauli district court: https://singrauli.dcourts.gov.in/notice-category/recruitments/ (URLError: <urlopen error [Errno -2] Name or service not known>)
-- Vidisha district court: https://vidisha.dcourts.gov.in/notice-category/recruitments/ (URLError: <urlopen error [Errno -2] Name or service not known>)
-- Beed district court: https://beed.dcourts.gov.in/notice-category/recruitments/ (URLError: <urlopen error [Errno -2] Name or service not known>)
-- Senapati district court: https://senapati.dcourts.gov.in/notice-category/recruitments/ (ConnectionResetError: [Errno 104] Connection reset by peer)
+- South Andaman district court: https://southandaman.dcourts.gov.in/notice-category/recruitments/ (URLError: <urlopen error [Errno -2] Name or service not known>)
+- Araria district court: https://araria.dcourts.gov.in/notice-category/recruitments/ (ConnectionResetError: [Errno 104] Connection reset by peer)
+- Bhojpur district court: https://bhojpur.dcourts.gov.in/notice-category/recruitments/ (ConnectionResetError: [Errno 104] Connection reset by peer)
+- Nizamabad district court: https://nizamabad.dcourts.gov.in/notice-category/recruitments/ (URLError: <urlopen error [Errno -2] Name or service not known>)
+- Etah district court: https://etah.dcourts.gov.in/notice-category/recruitments/ (URLError: <urlopen error [Errno -2] Name or service not known>)
+- Kushinagar (Padrauna) district court: https://kushinagar.dcourts.gov.in/notice-category/recruitments/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- Siddharth Nagar district court: https://siddharthnagar.dcourts.gov.in/notice-category/recruitments/ (URLError: <urlopen error [Errno -2] Name or service not known>)
+- Kalimpong district court: https://kalimpong.dcourts.gov.in/notice-category/recruitments/ (URLError: <urlopen error [Errno -2] Name or service not known>)
 
 ## Pages that opened but showed no notice links
 These pages may build their content with JavaScript, so this check can't see their notices.
@@ -210,12 +160,66 @@ These pages may build their content with JavaScript, so this check can't see the
 - Brihanmumbai Municipal Corporation: https://portal.mcgm.gov.in/
 - Municipal Corporation of Delhi: https://mcdonline.nic.in/
 - Airports Authority of India careers: https://www.aai.aero/en/careers/recruitment
+- National Testing Agency: https://nta.ac.in/
 - NHAI vacancies: https://nhai.gov.in/
 - Telangana State Level Police Recruitment Board: https://www.tgprb.in/
 - Telangana Medical Health Services Recruitment Board: https://mhsrb.telangana.gov.in/
 - Chhattisgarh health department: https://cghealth.nic.in/
 - Kolkata Municipal Corporation: https://www.kmcgov.in/
+- Navi Mumbai Municipal Corporation recruitment: https://www.nmmc.gov.in/
+- Ulhasnagar Municipal Corporation recruitment: https://www.umc.gov.in/
+- Chandrapur Municipal Corporation recruitment: https://www.cmcchandrapur.com/
+- Maharashtra Forest Department recruitment: https://mahaforest.gov.in/
+- Maha Metro recruitment: https://www.mahametro.org/
+- Mumbai Metro Rail Corporation recruitment: https://mmrcl.com/
+- Maharashtra Land Records recruitment: https://mahabhumi.gov.in/
+- Agriculture Department, Maharashtra recruitment: https://agri.maharashtra.gov.in/
+- Mumbai Port Authority recruitment: https://mumbaiport.gov.in/
 
 ## Pages read for the first time
-- Nagpur Municipal Corporation: 12 notice links remembered; new ones will show from the next run
+- Navi Mumbai Municipal Corporation recruitment: 0 notice links remembered; new ones will show from the next run
+- Ulhasnagar Municipal Corporation recruitment: 0 notice links remembered; new ones will show from the next run
+- Bhiwandi-Nizampur Municipal Corporation recruitment: 2 notice links remembered; new ones will show from the next run
+- Mira-Bhayandar Municipal Corporation recruitment: 16 notice links remembered; new ones will show from the next run
+- Vasai-Virar City Municipal Corporation recruitment: 147 notice links remembered; new ones will show from the next run
+- Panvel Municipal Corporation recruitment: 461 notice links remembered; new ones will show from the next run
+- Malegaon Municipal Corporation recruitment: 17 notice links remembered; new ones will show from the next run
+- Ahilyanagar Municipal Corporation recruitment: 298 notice links remembered; new ones will show from the next run
+- Dhule Municipal Corporation recruitment: 26 notice links remembered; new ones will show from the next run
+- Jalgaon City Municipal Corporation recruitment: 45 notice links remembered; new ones will show from the next run
+- Chhatrapati Sambhajinagar Municipal Corporation recruitment: 15 notice links remembered; new ones will show from the next run
+- Nanded-Waghala Municipal Corporation recruitment: 23 notice links remembered; new ones will show from the next run
+- Latur Municipal Corporation recruitment: 71 notice links remembered; new ones will show from the next run
+- Solapur Municipal Corporation recruitment: 5 notice links remembered; new ones will show from the next run
+- Chandrapur Municipal Corporation recruitment: 0 notice links remembered; new ones will show from the next run
+- Maharashtra Forest Department recruitment: 0 notice links remembered; new ones will show from the next run
+- MSEDCL (Mahavitaran) recruitment: 11 notice links remembered; new ones will show from the next run
+- Mahagenco recruitment: 20 notice links remembered; new ones will show from the next run
+- MIDC recruitment: 2 notice links remembered; new ones will show from the next run
+- CIDCO recruitment: 2 notice links remembered; new ones will show from the next run
+- MMRDA recruitment: 19 notice links remembered; new ones will show from the next run
+- Maha Metro recruitment: 0 notice links remembered; new ones will show from the next run
+- Mumbai Metro Rail Corporation recruitment: 0 notice links remembered; new ones will show from the next run
+- BEST Undertaking recruitment: 42 notice links remembered; new ones will show from the next run
+- Maharashtra Jeevan Pradhikaran recruitment: 30 notice links remembered; new ones will show from the next run
+- Maharashtra PWD recruitment: 9 notice links remembered; new ones will show from the next run
+- Maharashtra Land Records recruitment: 0 notice links remembered; new ones will show from the next run
+- Maharashtra Pollution Control Board recruitment: 38 notice links remembered; new ones will show from the next run
+- Maharashtra Prisons recruitment: 27 notice links remembered; new ones will show from the next run
+- Social Justice Department, Maharashtra recruitment: 20 notice links remembered; new ones will show from the next run
+- Agriculture Department, Maharashtra recruitment: 0 notice links remembered; new ones will show from the next run
+- Government of Maharashtra portal recruitment: 827 notice links remembered; new ones will show from the next run
+- Tribal Development Department, Maharashtra recruitment: 348 notice links remembered; new ones will show from the next run
+- Food and Civil Supplies, Maharashtra recruitment: 14 notice links remembered; new ones will show from the next run
+- Maharashtra State Security Corporation recruitment: 4 notice links remembered; new ones will show from the next run
+- MEDA (Mahaurja) recruitment: 12 notice links remembered; new ones will show from the next run
+- Mumbai Port Authority recruitment: 0 notice links remembered; new ones will show from the next run
+- RCF recruitment: 6 notice links remembered; new ones will show from the next run
+- AIIMS Nagpur recruitment: 13 notice links remembered; new ones will show from the next run
+- MPKV Rahuri recruitment: 72 notice links remembered; new ones will show from the next run
+- Dr. PDKV Akola recruitment: 24 notice links remembered; new ones will show from the next run
+- VNMKV Parbhani recruitment: 30 notice links remembered; new ones will show from the next run
+- Savitribai Phule Pune University recruitment: 10 notice links remembered; new ones will show from the next run
+- RTM Nagpur University recruitment: 42 notice links remembered; new ones will show from the next run
+- Dr. BAMU recruitment: 29 notice links remembered; new ones will show from the next run
 
