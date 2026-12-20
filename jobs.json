@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "jobs": [
     {
       "id": "upsc-nda-1-2027",
@@ -1425,6 +1425,647 @@
       },
       "notice": "https://cdn.s3waas.gov.in/s358d4d1e7b1e97b258c9ed0b37e02d087/uploads/2026/12/17972386248684.pdf",
       "checked": "2026-12-19",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-akola-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Akola"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Akola (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Akola district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Apply online at the link on the district page.",
+        "age": "18 to 40 years on the date of the advertisement (some districts now allow up to 41). Check the taluka notice.",
+        "fee": "See the taluka notice. Backward classes pay less."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Akola (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Akola ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। ऑनलाइन आवेदन the link on the district page पर।",
+        "age": "विज्ञापन की तारीख पर 18 से 40 साल (कुछ ज़िलों में अब 41 तक)। तालुका का नोटिस देखें।",
+        "fee": "तालुका का नोटिस देखें। पिछड़े वर्गों के लिए कम शुल्क।"
+      },
+      "notice": "https://akola.gov.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-amravati-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Amravati"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Amravati (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Amravati district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Apply online at the link on the district page.",
+        "age": "18 to 40 years on the date of the advertisement (some districts now allow up to 41). Check the taluka notice.",
+        "fee": "See the taluka notice. Backward classes pay less."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Amravati (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Amravati ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। ऑनलाइन आवेदन the link on the district page पर।",
+        "age": "विज्ञापन की तारीख पर 18 से 40 साल (कुछ ज़िलों में अब 41 तक)। तालुका का नोटिस देखें।",
+        "fee": "तालुका का नोटिस देखें। पिछड़े वर्गों के लिए कम शुल्क।"
+      },
+      "notice": "https://amravati.gov.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-bhandara-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Bhandara"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Bhandara (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Bhandara district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Posts in Bhandara, Lakhni, Pauni, Sakoli. Apply online at kotwalbhartibhandara.com.",
+        "age": "18 to 40 years on the date of the advertisement (some districts now allow up to 41). Check the taluka notice.",
+        "fee": "₹700. ₹600 for backward classes."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Bhandara (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Bhandara ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। पद: Bhandara, Lakhni, Pauni, Sakoli। ऑनलाइन आवेदन kotwalbhartibhandara.com पर।",
+        "age": "विज्ञापन की तारीख पर 18 से 40 साल (कुछ ज़िलों में अब 41 तक)। तालुका का नोटिस देखें।",
+        "fee": "₹700. पिछड़े वर्गों के लिए ₹600."
+      },
+      "notice": "https://bhandara.nic.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-dhule-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Dhule"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Dhule (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Dhule district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Posts in Dhule, Sakri, Shirpur, Shindkheda. Apply online at dhule.bhartiportal.org.",
+        "age": "18 to 40 years on the date of the advertisement (some districts now allow up to 41). Check the taluka notice.",
+        "fee": "See the taluka notice. Backward classes pay less."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Dhule (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Dhule ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। पद: Dhule, Sakri, Shirpur, Shindkheda। ऑनलाइन आवेदन dhule.bhartiportal.org पर।",
+        "age": "विज्ञापन की तारीख पर 18 से 40 साल (कुछ ज़िलों में अब 41 तक)। तालुका का नोटिस देखें।",
+        "fee": "तालुका का नोटिस देखें। पिछड़े वर्गों के लिए कम शुल्क।"
+      },
+      "notice": "https://dhule.gov.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-gondia-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Gondia"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Gondia (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Gondia district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Apply online at kotwalbhartigondia.in. Some revised taluka adverts on the district page run to late January 2027.",
+        "age": "18 to 40 years on the date of the advertisement (some districts now allow up to 41). Check the taluka notice.",
+        "fee": "See the taluka notice. Backward classes pay less."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Gondia (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Gondia ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। ऑनलाइन आवेदन kotwalbhartigondia.in पर। ज़िले के पेज पर कुछ तालुकों के संशोधित विज्ञापन जनवरी 2027 के आख़िर तक खुले हैं।",
+        "age": "विज्ञापन की तारीख पर 18 से 40 साल (कुछ ज़िलों में अब 41 तक)। तालुका का नोटिस देखें।",
+        "fee": "तालुका का नोटिस देखें। पिछड़े वर्गों के लिए कम शुल्क।"
+      },
+      "notice": "https://gondia.gov.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-jalna-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Jalna"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Jalna (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Jalna district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Posts in Jalna, Ambad, Bhokardan, Partur subdivisions. Apply online at jalnakotwal.recruitonline.in.",
+        "age": "18 to 40 years on the date of the advertisement (some districts now allow up to 41). Check the taluka notice.",
+        "fee": "See the taluka notice. Backward classes pay less."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Jalna (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Jalna ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। पद: Jalna, Ambad, Bhokardan, Partur subdivisions। ऑनलाइन आवेदन jalnakotwal.recruitonline.in पर।",
+        "age": "विज्ञापन की तारीख पर 18 से 40 साल (कुछ ज़िलों में अब 41 तक)। तालुका का नोटिस देखें।",
+        "fee": "तालुका का नोटिस देखें। पिछड़े वर्गों के लिए कम शुल्क।"
+      },
+      "notice": "https://jalna.gov.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-nagpur-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Nagpur"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Nagpur (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Nagpur district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Posts in Nagpur city, Nagpur rural, Katol, Narkhed, Hingna, Bhiwapur and other talukas. Apply online at kotwalbharti.in (a separate page for each taluka).",
+        "age": "18 to 40 years on the date of the advertisement (some districts now allow up to 41). Check the taluka notice.",
+        "fee": "₹700 for open category, less for backward classes."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Nagpur (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Nagpur ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। पद: Nagpur city, Nagpur rural, Katol, Narkhed, Hingna, Bhiwapur and other talukas। ऑनलाइन आवेदन kotwalbharti.in (a separate page for each taluka) पर।",
+        "age": "विज्ञापन की तारीख पर 18 से 40 साल (कुछ ज़िलों में अब 41 तक)। तालुका का नोटिस देखें।",
+        "fee": "खुले वर्ग के लिए ₹700, पिछड़े वर्गों के लिए कम।"
+      },
+      "notice": "https://nagpur.nic.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-nanded-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Nanded"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Nanded (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Nanded district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Apply online at the link on the district page.",
+        "age": "18 to 40 years on the date of the advertisement (some districts now allow up to 41). Check the taluka notice.",
+        "fee": "See the taluka notice. Backward classes pay less."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Nanded (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Nanded ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। ऑनलाइन आवेदन the link on the district page पर।",
+        "age": "विज्ञापन की तारीख पर 18 से 40 साल (कुछ ज़िलों में अब 41 तक)। तालुका का नोटिस देखें।",
+        "fee": "तालुका का नोटिस देखें। पिछड़े वर्गों के लिए कम शुल्क।"
+      },
+      "notice": "https://nanded.gov.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-nandurbar-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Nandurbar"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Nandurbar (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Nandurbar district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Posts in Nandurbar and Taloda subdivisions. Apply on paper at the tahsil office.",
+        "age": "18 to 40 years on the date of the advertisement (some districts now allow up to 41). Check the taluka notice.",
+        "fee": "See the taluka notice. Backward classes pay less."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Nandurbar (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Nandurbar ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। पद: Nandurbar and Taloda subdivisions। आवेदन तहसील कार्यालय में कागज़ पर जमा करें।",
+        "age": "विज्ञापन की तारीख पर 18 से 40 साल (कुछ ज़िलों में अब 41 तक)। तालुका का नोटिस देखें।",
+        "fee": "तालुका का नोटिस देखें। पिछड़े वर्गों के लिए कम शुल्क।"
+      },
+      "notice": "https://nandurbar.gov.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-pune-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Pune"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Pune (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Pune district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Posts in Purandar taluka. Apply on paper at the tahsil office.",
+        "age": "18 to 40 years on the date of the advertisement (some districts now allow up to 41). Check the taluka notice.",
+        "fee": "See the taluka notice. Backward classes pay less."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Pune (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Pune ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। पद: Purandar taluka। आवेदन तहसील कार्यालय में कागज़ पर जमा करें।",
+        "age": "विज्ञापन की तारीख पर 18 से 40 साल (कुछ ज़िलों में अब 41 तक)। तालुका का नोटिस देखें।",
+        "fee": "तालुका का नोटिस देखें। पिछड़े वर्गों के लिए कम शुल्क।"
+      },
+      "notice": "https://pune.gov.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-raigad-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Raigad"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Raigad (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Raigad district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Posts in Pen and other talukas. Apply on paper at the tahsil office.",
+        "age": "18 to 41 years on 16 December 2026 (the upper limit was raised from 40).",
+        "fee": "See the taluka notice. Backward classes pay less."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Raigad (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Raigad ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। पद: Pen and other talukas। आवेदन तहसील कार्यालय में कागज़ पर जमा करें।",
+        "age": "16 दिसंबर 2026 को 18 से 41 साल (अधिकतम उम्र 40 से बढ़ाई गई)।",
+        "fee": "तालुका का नोटिस देखें। पिछड़े वर्गों के लिए कम शुल्क।"
+      },
+      "notice": "https://raigad.gov.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-ratnagiri-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Ratnagiri"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Ratnagiri (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Ratnagiri district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Posts in Ratnagiri, Guhagar, Dapoli, Khed, Chiplun, Lanja, Mandangad. Apply on paper at the tahsil office. Some revised taluka adverts on the district page run to late January 2027.",
+        "age": "18 to 41 years on 16 December 2026 (the upper limit was raised from 40).",
+        "fee": "₹50 form, plus ₹500 exam fee (₹300 for backward classes)."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Ratnagiri (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Ratnagiri ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। पद: Ratnagiri, Guhagar, Dapoli, Khed, Chiplun, Lanja, Mandangad। आवेदन तहसील कार्यालय में कागज़ पर जमा करें। ज़िले के पेज पर कुछ तालुकों के संशोधित विज्ञापन जनवरी 2027 के आख़िर तक खुले हैं।",
+        "age": "16 दिसंबर 2026 को 18 से 41 साल (अधिकतम उम्र 40 से बढ़ाई गई)।",
+        "fee": "₹50 फ़ॉर्म, साथ में ₹500 परीक्षा शुल्क (पिछड़े वर्गों के लिए ₹300)।"
+      },
+      "notice": "https://ratnagiri.gov.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-sindhudurg-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Sindhudurg"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Sindhudurg (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Sindhudurg district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Apply on paper at the tahsil office.",
+        "age": "18 to 41 years on 16 December 2026 (the upper limit was raised from 40).",
+        "fee": "₹50 form, plus ₹300 exam fee (₹200 for backward classes)."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Sindhudurg (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Sindhudurg ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। आवेदन तहसील कार्यालय में कागज़ पर जमा करें।",
+        "age": "16 दिसंबर 2026 को 18 से 41 साल (अधिकतम उम्र 40 से बढ़ाई गई)।",
+        "fee": "₹50 फ़ॉर्म, साथ में ₹300 परीक्षा शुल्क (पिछड़े वर्गों के लिए ₹200)।"
+      },
+      "notice": "https://sindhudurg.nic.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-solapur-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Solapur"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Solapur (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Solapur district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Posts in Malshiras and other talukas. Apply on paper at the tahsil office.",
+        "age": "18 to 40 years.",
+        "fee": "See the taluka notice. Backward classes pay less."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Solapur (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Solapur ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। पद: Malshiras and other talukas। आवेदन तहसील कार्यालय में कागज़ पर जमा करें।",
+        "age": "18 से 40 साल।",
+        "fee": "तालुका का नोटिस देखें। पिछड़े वर्गों के लिए कम शुल्क।"
+      },
+      "notice": "https://solapur.gov.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-wardha-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Wardha"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Wardha (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Wardha district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Posts in Wardha, Selu and other talukas. Apply on paper at the tahsil office. Some revised taluka adverts on the district page run to late January 2027.",
+        "age": "18 to 40 years on the date of the advertisement (some districts now allow up to 41). Check the taluka notice.",
+        "fee": "See the taluka notice. Backward classes pay less."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Wardha (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Wardha ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। पद: Wardha, Selu and other talukas। आवेदन तहसील कार्यालय में कागज़ पर जमा करें। ज़िले के पेज पर कुछ तालुकों के संशोधित विज्ञापन जनवरी 2027 के आख़िर तक खुले हैं।",
+        "age": "विज्ञापन की तारीख पर 18 से 40 साल (कुछ ज़िलों में अब 41 तक)। तालुका का नोटिस देखें।",
+        "fee": "तालुका का नोटिस देखें। पिछड़े वर्गों के लिए कम शुल्क।"
+      },
+      "notice": "https://wardha.gov.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-washim-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Washim"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Washim (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Washim district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Posts in Washim, Risod, Malegaon, Mangrulpir, Karanja, Manora. Apply on paper at the tahsil office.",
+        "age": "18 to 40 years on the date of the advertisement (some districts now allow up to 41). Check the taluka notice.",
+        "fee": "₹500. ₹250 for reserved posts, paid in cash at the tahsil office."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Washim (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Washim ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। पद: Washim, Risod, Malegaon, Mangrulpir, Karanja, Manora। आवेदन तहसील कार्यालय में कागज़ पर जमा करें।",
+        "age": "विज्ञापन की तारीख पर 18 से 40 साल (कुछ ज़िलों में अब 41 तक)। तालुका का नोटिस देखें।",
+        "fee": "₹500. आरक्षित पदों के लिए ₹250, तहसील कार्यालय में नकद।"
+      },
+      "notice": "https://washim.gov.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-yavatmal-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Yavatmal"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Yavatmal (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Yavatmal district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Posts in taluka-wise posts across the district. Apply on paper at the tahsil office.",
+        "age": "18 to 40 years on 16 December 2026.",
+        "fee": "See the taluka notice. Backward classes pay less."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Yavatmal (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Yavatmal ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। पद: taluka-wise posts across the district। आवेदन तहसील कार्यालय में कागज़ पर जमा करें।",
+        "age": "16 दिसंबर 2026 को 18 से 40 साल।",
+        "fee": "तालुका का नोटिस देखें। पिछड़े वर्गों के लिए कम शुल्क।"
+      },
+      "notice": "https://yavatmal.gov.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "mh-kotwal-chandrapur-2026",
+      "level": "district",
+      "state": "Maharashtra",
+      "type": "revenue",
+      "places": [
+        "Chandrapur"
+      ],
+      "edu": 0,
+      "opens": "2026-12-16",
+      "last": "2026-12-31T17:45+05:30",
+      "en": {
+        "org": "Collector Office, Chandrapur (District Selection Committee)",
+        "title": "Revenue Servant (Kotwal), Chandrapur district",
+        "edu": "4th pass, with Marathi. You must be a local resident of the village or saza you apply for. Apply on paper at the tahsil office.",
+        "age": "18 to 40 years on the date of the advertisement (some districts now allow up to 41). Check the taluka notice.",
+        "fee": "See the taluka notice. Backward classes pay less."
+      },
+      "hi": {
+        "org": "ज़िलाधिकारी कार्यालय, Chandrapur (ज़िला चयन समिति)",
+        "title": "महसूल सेवक (कोतवाल), Chandrapur ज़िला",
+        "edu": "4थी पास और मराठी का ज्ञान। जिस गाँव या सज़ा के लिए आवेदन करें, वहाँ के स्थानीय निवासी होना ज़रूरी। आवेदन तहसील कार्यालय में कागज़ पर जमा करें।",
+        "age": "विज्ञापन की तारीख पर 18 से 40 साल (कुछ ज़िलों में अब 41 तक)। तालुका का नोटिस देखें।",
+        "fee": "तालुका का नोटिस देखें। पिछड़े वर्गों के लिए कम शुल्क।"
+      },
+      "notice": "https://chanda.nic.in/notice_category/recruitment/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "rcf-unionized-05122026",
+      "level": "central",
+      "state": "Maharashtra",
+      "type": "psu",
+      "places": [
+        "Mumbai",
+        "Chembur",
+        "Thal",
+        "Raigad"
+      ],
+      "edu": 1,
+      "posts": 7,
+      "last": "2027-01-02T17:00+05:30",
+      "en": {
+        "org": "Rashtriya Chemicals and Fertilizers (RCF)",
+        "title": "Equipment Attendant (Crane Operator), Nurse, X-Ray Technician and Boiler Operator (Advt 05122026)",
+        "edu": "Crane Operator: 10th pass with heavy vehicle and mobile crane licences and 2 years' experience. Nurse, X-Ray Technician and Boiler Operator need the qualification and certificate for that post. Posting in Mumbai (Trombay) or Thal, Raigad.",
+        "age": "Upper age limit is set for each post on 1 December 2026; see the notice. Relaxation for reserved categories and ex-servicemen.",
+        "fee": "Fee for General, OBC and EWS as given in the notice. No fee for SC/ST, women, PwBD and ex-servicemen."
+      },
+      "hi": {
+        "org": "राष्ट्रीय केमिकल्स एंड फ़र्टिलाइज़र्स (RCF)",
+        "title": "इक्विपमेंट अटेंडेंट (क्रेन ऑपरेटर), नर्स, एक्स-रे टेक्नीशियन और बॉयलर ऑपरेटर (विज्ञापन 05122026)",
+        "edu": "क्रेन ऑपरेटर: 10वीं पास, भारी वाहन और मोबाइल क्रेन लाइसेंस, 2 साल का अनुभव। नर्स, एक्स-रे टेक्नीशियन और बॉयलर ऑपरेटर के लिए उस पद की योग्यता और प्रमाणपत्र ज़रूरी। तैनाती मुंबई (ट्रॉम्बे) या थल, रायगड में।",
+        "age": "हर पद की अधिकतम उम्र 1 दिसंबर 2026 के अनुसार तय है; नोटिस देखें। आरक्षित वर्गों और पूर्व सैनिकों को छूट।",
+        "fee": "सामान्य, OBC और EWS के लिए शुल्क नोटिस के अनुसार। SC/ST, महिलाओं, दिव्यांग और पूर्व सैनिकों के लिए शुल्क नहीं।"
+      },
+      "notice": "https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20direct%20skill%20test%2014122026.pdf",
+      "apply": "https://www.rcfltd.com/",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "aiims-nagpur-nuclear-med-2026",
+      "level": "central",
+      "state": "Maharashtra",
+      "type": "health",
+      "places": [
+        "Nagpur"
+      ],
+      "edu": 4,
+      "posts": 6,
+      "last": "2026-12-31T23:59+05:30",
+      "en": {
+        "org": "AIIMS Nagpur",
+        "title": "Technologist, Technical Officer and Senior Technical Officer, Nuclear Medicine (11-month contract, rolling)",
+        "edu": "B.Sc in Nuclear Medicine Technology, or B.Sc in life sciences with a nuclear medicine diploma (Technologist). Technical Officer and Senior Technical Officer need an M.Sc and experience. 2 posts each. Next cut-off for applications is 31 December 2026.",
+        "age": "Up to 40 years.",
+        "fee": "See the notice. Pay ₹56,640 to ₹1,08,320 a month."
+      },
+      "hi": {
+        "org": "एम्स नागपुर",
+        "title": "टेक्नोलॉजिस्ट, टेक्निकल ऑफ़िसर और सीनियर टेक्निकल ऑफ़िसर, न्यूक्लियर मेडिसिन (11 महीने का अनुबंध, रोलिंग)",
+        "edu": "न्यूक्लियर मेडिसिन टेक्नोलॉजी में B.Sc, या लाइफ़ साइंस में B.Sc और न्यूक्लियर मेडिसिन डिप्लोमा (टेक्नोलॉजिस्ट)। टेक्निकल ऑफ़िसर और सीनियर टेक्निकल ऑफ़िसर के लिए M.Sc और अनुभव। हर पद के 2 पद। आवेदन की अगली कट-ऑफ़ 31 दिसंबर 2026।",
+        "age": "अधिकतम 40 साल।",
+        "fee": "नोटिस देखें। वेतन ₹56,640 से ₹1,08,320 प्रति माह।"
+      },
+      "notice": "https://aiimsnagpur.edu.in/upload/recruitment/Rolling_Advertisement_Nuclear_Medicine_16122026.pdf",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "pdkv-buldhana-asst-prof-2026",
+      "level": "state",
+      "state": "Maharashtra",
+      "type": "education",
+      "places": [
+        "Buldhana"
+      ],
+      "edu": 5,
+      "posts": 8,
+      "last": "2026-12-21T16:00+05:30",
+      "en": {
+        "org": "Dr. PDKV Akola – Govt. College of Agriculture, Buldhana",
+        "title": "Contractual Assistant Professor and Physical Education Instructor (11 months)",
+        "edu": "Master's in the relevant subject (agronomy, horticulture, soil science, agricultural economics, extension education) as set out in the notice. Apply by post, speed post or courier.",
+        "age": "See the notice.",
+        "fee": "See the notice."
+      },
+      "hi": {
+        "org": "डॉ. पीडीकेवी अकोला – शासकीय कृषि महाविद्यालय, बुलढाणा",
+        "title": "अनुबंध पर सहायक प्राध्यापक और शारीरिक शिक्षा प्रशिक्षक (11 महीने)",
+        "edu": "संबंधित विषय (एग्रोनॉमी, हॉर्टिकल्चर, मृदा विज्ञान, कृषि अर्थशास्त्र, विस्तार शिक्षा) में मास्टर्स, नोटिस के अनुसार। आवेदन डाक, स्पीड पोस्ट या कूरियर से।",
+        "age": "नोटिस देखें।",
+        "fee": "नोटिस देखें।"
+      },
+      "notice": "https://www.pdkv.ac.in/Recruitment/bfcoa_advt_921_101226.pdf",
+      "checked": "2026-12-20",
+      "src": "official"
+    },
+    {
+      "id": "nhm-mh-ayush-walkin-2026",
+      "level": "state",
+      "state": "Maharashtra",
+      "type": "health",
+      "places": [
+        "Mumbai"
+      ],
+      "edu": 4,
+      "last": "2026-12-22T17:00+05:30",
+      "en": {
+        "org": "National Health Mission, Maharashtra (National AYUSH Mission)",
+        "title": "State-level contract posts under the National AYUSH Mission (walk-in interview)",
+        "edu": "Depends on the post; see the advertisement on the NHM Maharashtra site. Walk-in interview on 22 December 2026.",
+        "age": "See the notice.",
+        "fee": "No fee mentioned. Bring original documents to the interview."
+      },
+      "hi": {
+        "org": "राष्ट्रीय स्वास्थ्य मिशन, महाराष्ट्र (राष्ट्रीय आयुष मिशन)",
+        "title": "राष्ट्रीय आयुष मिशन के तहत राज्य स्तरीय अनुबंध पद (वॉक-इन इंटरव्यू)",
+        "edu": "पद के अनुसार; NHM महाराष्ट्र की साइट पर विज्ञापन देखें। वॉक-इन इंटरव्यू 22 दिसंबर 2026 को।",
+        "age": "नोटिस देखें।",
+        "fee": "शुल्क का उल्लेख नहीं। इंटरव्यू में मूल दस्तावेज़ लाएँ।"
+      },
+      "notice": "https://nhm.maharashtra.gov.in/",
+      "checked": "2026-12-20",
       "src": "official"
     }
   ],
