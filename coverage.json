@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "pages": 1285,
- "opened": 1026,
+ "opened": 1166,
  "by_level": {
   "central": 54,
   "state": 156,
@@ -9,5 +9,5 @@
   "district": 1045
  },
  "states": 36,
- "notices": 142
+ "notices": 158
 }
