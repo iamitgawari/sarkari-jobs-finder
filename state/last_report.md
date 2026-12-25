@@ -1,264 +1,361 @@
-# Daily listings check, 24 Dec 2026
+# Daily listings check, 25 Dec 2026
 
-- New notice links to review: **146**
-- Pages that couldn't be read: **123** of 1285
-- Official notices now on the site's notice list: 164
-- Listings closing within 3 days: 3; closed (hidden on the site): 4; removed from jobs.json: 0
+- New notice links to review: **193**
+- Pages that couldn't be read: **129** of 1285
+- Official notices now on the site's notice list: 180
+- Listings closing within 3 days: 4; closed (hidden on the site): 5; removed from jobs.json: 0
 
 ## New notices since the last check
 Open each one. If it is a real, open vacancy, add it to `jobs.json` with its official notice link and last date.
 
-### IBPS (public sector banks) (All India, central)
-- [CRP-CSA-XVI](https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf)
-- [CRP-CSA-XVI](https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf)
-
-### CRPF (All India, central)
-- [GC CRPF गांधीनगर (गुजरात) में क्वार्टर गार्ड की मरम्मत और रखरखाव। (PDF, 1.5 MB) 24/12/2026](https://crpf.gov.in/Upload/Tender/NIT040-979.pdf)
-- [GC CRPF गांधीनगर (गुजरात) की मुख्य सड़क और शाखा सड़क की पुनः कारपेटिंग (फिर से डामरीकरण)। (PDF, 1.4 MB) 24/12/2026](https://crpf.gov.in/Upload/Tender/NIT041-208.pdf)
-- [गांधीनगर स्थित ग्रुप सेंटर में शहीद स्मारक की मरम्मत। (PDF, 1.4 MB) 24/12/2026](https://crpf.gov.in/Upload/Tender/NIT039-632.pdf)
-
-### Sashastra Seema Bal (All India, central)
-- [Nominations of Police Officers for the United Nations Selection Assistance and Assessment Team (UN SAAT) 2027–29](https://ssb.gov.in/Uploads/CMS/DOCUMENT/f4d05527d81d433d8e0069074d61a09d.pdf)
-- [e-Tender Notice](https://ssb.gov.in/Uploads/CMS/DOCUMENT/97dfa0b6d3b3439387b98f1d178d5a9b.pdf)
-- [Rhino Magazine, Dec-2026](https://ssb.gov.in/Uploads/CMS/DOCUMENT/c7d9c70b6ae44c6e8fb0ab0f98e1c27a.pdf)
-
 ### Kendriya Vidyalaya Sangathan (All India, central)
-- [वरिष्ठ सचिवालय सहायक (SSA) पद हेतु द्वितीय चरण के दस्तावेज़ सत्यापन के लिए चयनित अभ्यर्थियों की सूची एवं सूचना (भर्ती अधिसूचना संख्या 01/2025)। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122393.pdf)
+- [शैक्षणिक सत्र 2027-28 के लिए केंद्रीय विद्यालयों में नवीन प्रवेश के संबंध में। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122418.pdf)
+- [विज्ञापन संख्या 03/2026 के अंतर्गत प्रतिनियुक्ति के आधार पर स्थानांतरण द्वारा सहायक निदेशक (राजभाषा) के पद भरने के लिये आवेदन की तिथि बढ़ाने की सूचना। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122490-1.pdf)
+- [विज्ञापन संख्या 04/2026 के अंतर्गत प्रतिनियुक्ति के आधार पर अधीक्षण अभियंता के पद भरने के लिये आवेदन की तिथि बढ़ाने की सूचना। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122468.pdf)
+- [विज्ञापन संख्या 03/2026 के तहत प्रतिनियुक्ति के आधार पर स्थानांतरण द्वारा अधिशासी अभियंता पद के लिए साक्षात्कार के लिये चयनित उम्मीदवारों की सूची। नई](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122414.pdf)
 
 ### OPSC (Odisha, state)
-- [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/152627_ASO_Programme_Notice.pdf)
-- [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/152627Scribe2.pdf)
-- [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/122627_Lect_Phy_Edn_Prog_Written.pdf)
-- [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/062627_AHO_DocVeri_Intv.pdf)
-- [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/152627_ASO_CategoryWiseBreakup_RejectionList.pdf)
-- [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/092425_MO_Cutoff_Anskey.pdf)
-- [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/092627_APP_Anskey.pdf)
+- [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/132627_AEE_Civil_DocVeri_Notice.pdf)
+- [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/072627_AEE_Civil_Anskey.pdf)
+- [picture_as_pdf View PDF](https://opsc.gov.in/wp-content/uploads/2026/12/132627_AEE_Civil_Mech_Odisha_Bandh.pdf)
 
 ### UPPSC (Uttar Pradesh, state)
-- [NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD..](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE)
-- [08 Jan 2027 NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUDICIAL SERVICE CIVIL JUDGE (JUNIOR DIVISION) EXAMINATION-2026](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYded7A36E6G0R)
+- [RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY),..](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXvQeR/EqPVi)
+- [24 Jan 2027 RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY), ASSISTANT PROFESSOR ANESTHESIOLOGY, S-08/45](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdVM8EvZkNeAb)
 
 ### UKSSSC (Uttarakhand, state)
-- [पदनाम-सहायक कृषि अधिकारी वर्ग-1/सहायक कृषि अधिकारी वर्ग-3/चारा सहायक ग्रुप-3 के अभिलेख सन्निरीक्षा की औपबंधिक श्रेष्ठता सूची हेतु क्लिक करें](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261223167081369.pdf)
+- [पदनाम-पशुधन प्रसार अधिकारी(Advt-76) के अभिलेख सन्निरीक्षा की औपबंधिक श्रेष्ठता सूची हेतु क्लिक करें](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612241430419101.pdf)
 
 ### DSSSB (Delhi, state)
-- [final answer keys live for the post code 802/26(Assistant Engineer Civil)](https://www.digialm.com/EForms/configuredHtml/1258/101323/login.html)
-- [Download](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result231226.pdf)
+- [Display of Final Answer Keys for online computer based examination for various post codes.](https://www.digialm.com/EForms/configuredHtml/1258/102404/login.html)
+- [Download](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/802-23.pdf)
+
+### ICMR recruitment (All India, central)
+- [Declaration of Result in respect to call for online applications received against advertisement dated 22.04.2026 under Long Term Fellowships Abroad and Short Te](https://www.icmr.gov.in/icmrobject/uploads/Results/1798116381_long_shorttermresult2026-27.pdf)
+- [Declaration of Result in respect to call for online applications received against advertisement dated 22.04.2026 under Long Term Fellowships Abroad and Short Te](https://www.icmr.gov.in/post/declaration-of-result-in-respect-to-call-for-online-applications-received-against-advertisement-dated-22-04-2026-under-long-term-fellowships-abroad-and-short-term-fellowships-abroad-during-the-year-2026-27)
+- [Result Notification of M.Sc. Dissertation Training Programme (2027) with reference to the notification NICHR/Academic Cell/775 dt. October 11, 2026](https://www.icmr.gov.in/post/result-notification-of-m-sc-dissertation-training-programme-2027-with-reference-to-the-notification-nichr-academic-cell-775-dt-october-11-2026)
+
+### National Testing Agency (All India, central)
+- [Read More](https://nta.ac.in/Download/Notice/Notice_20261224183448.pdf)
+- [Read More](https://nta.ac.in/Download/Notice/Notice_20261224185152.pdf)
+- [Read More](https://nta.ac.in/Download/Notice/Notice_20261223205824.pdf)
 
 ### UGC (All India, central)
-- [Grant of Dearness relief to Central Government pensioners-family pensioners-Revised rate effective from 01-07-2026 shall be enhanced from 60 Percent to 63 Perce](https://www.ugc.gov.in/pdfnews/8653462_GrantofDearnessrelieftoCentralGovernmentpensionersfamilypensioners-302026.pdf)
-- [Revision of rates of Dearness Allowance to Central Government Employees effective from 01-07-2026](https://www.ugc.gov.in/pdfnews/9274173_Grant-of-Dearness-Relief-to-Central-Government-pensioners-062026.pdf)
-- [Submission of Annual Immovable Property Return (AIPR) for the year ending December 2026](https://www.ugc.gov.in/pdfnews/0526748_SubmissionofAnnualImmovablePropertyReturn_AIPR.pdf)
-- [Grant of Dearness Relief to Central Government pensioners-family pensioners-Revised rate effective 01-01-2026 shall be enhanced from 58 percent to 60 percent](https://www.ugc.gov.in/pdfnews/3538855_Grant-of-Dearness-Relief-to-Central-Government-pensioners-22-May-2026.pdf)
-- [Circular regarding Grant of Dearness Relief to Central Government pensioners family-pensioners](https://www.ugc.gov.in/pdfnews/1703324_Grant_of_Dearness_Relief_to_Central_Government_pensioners23Aprl2025.pdf)
+- [UGC letter regarding: Observance of Veer Baal Diwas 2026](https://www.ugc.gov.in/pdfnews/6464146_Observance-of-Veer-Baal-Diwas-2026.pdf)
+- [Organisation Structure](https://www.ugc.gov.in/pdfnews/UGC%20Organisational%20Chart.pdf)
 
 ### Supreme Court of India recruitment (All India, central)
-- [Empanelled Operators](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122337.pdf)
+- [Practice and Procedure](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2025/12/2025121262.pdf)
 
 ### High Court of Andhra Pradesh (Andhra Pradesh, state)
-- [RECRUITMENT - CIVIL JUDGE (JUNIOR DIVISION)(LDCE) – Screening Test (Computer Based Test) will be conducted on 20.02.2027 for recruitment to 119 posts of Civil J](https://aphc.gov.in/docs/notification_1798037449_0.pdf)
-- [View Full Judgment](https://aphc.gov.in/docs/imp_judgements/f723fb6e67dbb974dc66ed3edf550cfc.pdf)
-- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/sci/eng/231208144514_eng.pdf)
-- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/sci/tel/231208144514_tel.pdf)
-- [Judgment](https://digi-services.aphc.ap.gov.in/citation_files/202300023462015_10.pdf)
-- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/tel/202300023462015_10.pdf)
+- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/sci/eng/240914113138_eng.pdf)
+- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/sci/tel/240914113138_tel.pdf)
+- [Judgment](https://digi-services.aphc.ap.gov.in/citation_files/206200002512023_7.pdf)
+- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/tel/206200002512023_7.pdf)
 
 ### Gujarat High Court (Gujarat, state)
-- [Notice regarding non availability of Hon'ble Mr. Justice Mool Chand Tyagi on 28.12.2026 and 29.12.2026.](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice regarding non availability of Honble Mr. Justice Mool Chand Tyagi on 28.12.2026 and 29.12.2026.pdf)
-- [Notice regarding non availability of Hon'ble Mr. Justice Bhargav D. Karia and Hon'ble Mr. Justice Hemant M. Prachchhak on 28.12.2026 and 29.12.2026](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice regarding non availability of Honble Mr. Justice Bhargav D. Karia and Honble Mr. Justice Hemant M. Prachchhak on 28.12.2026 and 29.12.2026.pdf)
-- [Notice regarding non availability of Hon'ble Mr. Justice Pranav Trivedi on 28.12.2026 and 29.12.2026.](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice regarding non availability of Honble Mr. Justice Pranav Trivedi on 28.12.2026 and 29.12.2026.pdf)
-- [Notice regarding non availability of Hon'ble Mr. Justice Divyesh A. Joshi on 24.12.2026, 28.12.2026 and 29.12.2026 and Hon'ble Mr. Justice L. S. Pirzada on 28.1](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice regarding non availability of Honble Mr. Justice Divyesh A. Joshi on 24.12.2026, 28.12.2026 and 29.12.2026 and Honble Mr. Justice L. S. Pirzada on 28.12.2026 and 29.12.2026.pdf)
-- [Notice regarding Special Court on 28.12.2026.](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice regarding Special Court on 28.12.2026.pdf)
-- [Notice regarding non availability of Hon'ble Mr. Justice Mool Chand Tyagi on 24.12.2026 in the Second Session.](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice regarding non availability of Honble Mr. Justice Mool Chand Tyagi on 24.12.2026 in the Second Session.pdf)
-- [Notice regarding non availability of Hon'ble Mr. Justice Vimal K. Vyas on 24.12.2026 in the Second Session.](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice regarding non availability of Honble Mr. Justice Vimal K. Vyas on 24.12.2026 in the Second Session.pdf)
-- [Notice regarding non availability of Hon'ble Ms. Justice S. V. Pinto on 24.12.2026, 28.12.2026 and 29.12.2026.](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice regarding non availability of Honble Ms. Justice S. V. Pinto on 24.12.2026, 28.12.2026 and 29.12.2026.pdf)
-- [Notice regarding Special Courts on 24.12.2026.](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice regarding Special Courts on 24.12.2026.pdf)
-- [Notice regarding non availability of Hon'ble Ms. Justice Gita Gopi and Hon'ble Mr. Justice M. R. Mengdey on 28.12.2026 and 29.12.2026.](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice regarding non availability of Honble Ms. Justice Gita Gopi and Honble Mr. Justice M. R. Mengdey on 28.12.2026 and 29.12.2026.pdf)
-- [Notice regarding non availability of Hon'ble Mr. Justice A. S. Supehia on 24.12.2026 in the Second Session.](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice regarding non availability of Honble Mr. Justice A. S. Supehia on 24.12.2026 in the Second Session.pdf)
-- [Notice regarding non availability of Hon'ble Court (Coram : Hon'ble Mr. Justice N. S. Sanjay Gowda and Hon'ble Mr. Justice J. L. Odedra) on 28.12.2026 and 29.12](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice regarding non availability of Honble Court (Coram : Honble Mr. Justice N. S. Sanjay Gowda and Honble Mr. Justice J. L. Odedra) on 28.12.2026 and 29.12.2026.pdf)
-- [Notice regarding Non availability of Hon'ble Mr. Justice Devan M. Desai on 23.12.2026 and re-arrangement of taking up the matters of Hon'ble Court (Coram : Hon'](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Re-arrangement_Notice_NSKJ__DMD,J_NA_23.12.2026.pdf)
+- [Notice regarding non availability of Hon'ble Mr. Justice R. T. Vachhani on 28.12.2026 and 29.12.2026.](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice_RTV,J_NA_28.12_and_29.12.26_30539.pdf)
+- [Notice regarding non availability of Hon'ble Mr. Justice Maulik J. Shelat on 28.12.2026 and 29.12.2026.](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice__MJS,J_NA_28_and_29.12.2026_15823.pdf)
+- [High Court Notification No. C.0305-2026 dated 24.12.2026 regarding designation of Senior Advocates - 2026](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/High_Court_Notification_No._C.0305-2026_dated_24.12.2026_OCR.pdf)
+- [Notice regarding non availability of Hon'ble Mr. Justice Sanjeev J. Thaker on 29.12.2026.](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice regarding non availability of Honble Mr. Justice Sanjeev J. Thaker on 29.12.2026.pdf)
+- [Notice regarding non availability of Hon'ble Mr. Justice Aniruddha P. Mayee and re-arrangement of Hon'ble Court (Coram: Hon'ble Mr. Justice P. M. Raval)on 28.12](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice regarding non availability of Honble Mr. Justice Aniruddha P. Mayee and re-arrangement of Honble Court (Coram: Honble Mr. Justice P. M. Raval)on 28.12.2026.pdf)
+- [Notice regarding non availability of Hon'ble Ms. Justice Sangeeta K. Vishen on 28.12.2026 and 29.12.2026 and modification of Notice No. HCG-02/2026 and HCG-03/2](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice regarding non availability of Honble Ms. Justice Sangeeta K. Vishen on 28.12.2026 and 29.12.2026 Dated 24.12.2026.pdf)
+- [NOTIFICATION REGARDING ARRANGEMENT OF JUDICIAL WORK DURING WINTER VACATION 2026](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/NOTIFICATION_REGARDING_ARRANGEMENT_OF_JUDICIAL_WORK_DURING_WINTER_VACATION_2026_3188.pdf)
+- [Notice regarding non availability of Hon'ble Mr. Justice Sanjeev J. Thaker on 28.12.2026 in the Second Session.](https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice regarding non availability of Honble Mr. Justice Sanjeev J. Thaker on 28.12.2026 in the Second Session.pdf)
+
+### National Health Mission, Maharashtra (Maharashtra, state)
+- [Invitation of Quotations for Annual Maintenance Contract for EPABX System at Arogya Bhavan, Mumbai](https://nhm.maharashtra.gov.in/notice/invitation-of-quotations-for-annual-maintenance-contract-for-epabx-system-at-arogya-bhavan-mumbai-2/)
+- [दरपत्रक ग्लुकोज स्ट्रीप्स व लॅनसेट जिशचि सिंधुदुर्ग](https://nhm.maharashtra.gov.in/notice/%e0%a4%a6%e0%a4%b0%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0%e0%a4%95-%e0%a4%97%e0%a5%8d%e0%a4%b2%e0%a5%81%e0%a4%95%e0%a5%8b%e0%a4%9c-%e0%a4%b8%e0%a5%8d%e0%a4%9f%e0%a5%8d%e0%a4%b0%e0%a5%80%e0%a4%aa%e0%a5%8d/)
+- [Quotation for C-Arm Lead Apron at Sub District Hospital, Kankavli](https://nhm.maharashtra.gov.in/notice/quotation-for-c-arm-lead-apron-at-sub-district-hospital-kankavli/)
+- [Quotation for office material at Jalna](https://nhm.maharashtra.gov.in/notice/quotation-for-office-material-at-jalna/)
 
 ### Orissa High Court (Odisha, state)
-- [NOTICE 24-12-2026](https://www.orissahighcourt.nic.in/announcement/announcement-pdf-view/1715/)
-- [NOTICE FOR ENSUING WINTER HOLIDAYS 2026](https://www.orissahighcourt.nic.in/announcement/announcement-pdf-view/1714/)
-- [Replies to Pre-Bid queries for selection of two ISPs for 100 Mbps Internet leased lines at 30 Distri... 23/ Dec /2026](https://www.orissahighcourt.nic.in/important-notices-pdf-view/notification/1293/)
+- [Date of Written Examinations for recruitment to the posts in the cadre of District Judge pursuant to Advt. no. 04 of 2026 and in the cadre of Civil Judge (Sr. D](https://www.orissahighcourt.nic.in/announcement/announcement-pdf-view/1719/)
+- [NOTICE 24-12-2026](https://www.orissahighcourt.nic.in/announcement/announcement-pdf-view/1718/)
+- [NOTICE 24-12-2026](https://www.orissahighcourt.nic.in/announcement/announcement-pdf-view/1717/)
+- [Return of original applications and supporting documents of Advocates pursuant to the Advt. nos. 01/2019, 02/2019 and 01/2023](https://www.orissahighcourt.nic.in/announcement/announcement-pdf-view/1716/)
+- [Return of original applications and supporting documents of Advocates pursuant to the Advt. nos. 01/... 24/ Dec /2026](https://www.orissahighcourt.nic.in/important-notices-pdf-view/notification/1294/)
+- [Date of Written Examinations for recruitment to the posts in the cadre of District Judge pursuant to... 24/ Dec /2026](https://www.orissahighcourt.nic.in/important-notices-pdf-view/notification/1295/)
+
+### Rajasthan High Court (Rajasthan, state)
+- [12. Public notice for auction date 06.01.2027 of immovable property in SB Arbitration Enforcement Application 26/2017,Maximus Internation General Trading LLC V/](https://hcraj.nic.in/hcraj_admin/uploadfile/ticker/5306179802712867.pdf)
+
+### Allahabad High Court recruitment (Uttar Pradesh, state)
+- [Click to download Judgment/Order dated 24.12.2026 passed in Special Appeal 1418/2026](https://www.allahabadhighcourt.in/new/SPLA(A)_1418_2026_24_12_2026.pdf)
 
 ### Delhi High Court recruitment (Delhi, state)
-- [Pronouncement of Judgement on 24.12.2026 Download PDF (855.15 KB)](https://delhihighcourt.nic.in/files/2026-12/announcements/j_24122026.pdf)
-- [Supplementary Pronouncement-4 of Judgment on 24.12.2026 Download PDF (684.94 KB)](https://delhihighcourt.nic.in/files/2026-12/announcements/jud_01_for_24.12.2026.pdf)
-- [NOTE REGARDING PROUNOUNCEMT OF JUDGMENT FOR 24.12.2026 Download PDF (136.92 KB)](https://delhihighcourt.nic.in/files/2026-12/announcements/24-12-1-2026-supply.pdf)
-- [Supplementary Pronouncement-3 of Judgment on 24.12.2026 Download PDF (79.11 KB)](https://delhihighcourt.nic.in/files/2026-12/announcements/tody_jud_c-256-24122026.odttt.pdf)
-- [Supplementary Pronouncement-1 of Judgment on 24.12.2026 Download PDF (424.86 KB)](https://delhihighcourt.nic.in/files/2026-12/announcements/pronouncement_for_24.12.2026.pdf)
-- [Supplementary Pronouncement-2 of Judgment on 24.12.2026 Download PDF (79.13 KB)](https://delhihighcourt.nic.in/files/2026-12/announcements/today_jud-24122026.odttt.pdf)
-- [Supplementary Pronouncement-5 of Judgment on 23.12.2026 Download PDF (91.23 KB)](https://delhihighcourt.nic.in/files/2026-12/announcements/jud-23122026.odttt_1.pdf)
-- [CRL.M.C. - 9594/2026, AMIT AGGARWAL Vs INAM COMMERCIAL ENTERPRISES PVT LTD & ORS.., Judgment date 24.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/60824122026CRLMM95942026_111928.pdf)
-- [W.P.(CRL) - 3993/2026, ANIL MAAN Vs DIRECTORATE OF VIGILANCE, ANTI CORRUPTION BRANCH & ANR., Judgment date 23.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/60823122026CRLW39932026_171439.pdf)
-- [CRL.M.C. - 8116/2026, PRAMOD KUMAR AND ORS Vs THE STATE GOVT OF NCT OF DELHI AND ANR, Judgment date 23.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/60823122026CRLMM81162026_171403.pdf)
-- [CRL.A. - 959/2016, RAJESH KUMAR SAXENA Vs CENTRAL BUREAU OF INVESTIGATION, Judgment date 23.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/75523122026CRLA9592016_161524.pdf)
-- [W.P.(C) - 13403/2024, NIKESH Vs UNION OF INDIA & ORS, Judgment date 23.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/75923122026CW134032024_161437.pdf)
-- [CUSAA - 60/2025, COMMISSIONER OF CUSTOMS (AIRPORT AND GENERAL) Vs M/S JIVA CARGO LOGISTICS, Judgment date 23.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/75923122026CUSAA602025_160852.pdf)
-- [CUSAA - 176/2025, COMMISSIONER OF CUSTOMS EXPORTS Vs MS K G EXPORTS, Judgment date 23.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/75923122026CUSAA1762025_160419.pdf)
-- [BAIL APPLN. - 5630/2026, CHAND MOHD Vs STATE (NCT OF DELHI), Judgment date 23.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/60823122026BA56302026_124712.pdf)
-- [W.P.(C) - 18028/2026, DELHI TRANSPORT CORPORATION Vs DAYA NAND, Judgment date 22.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/68022122026CW180282026_174005.pdf)
-- [BAIL APPLN. - 3327/2026, MUMTAZ ANSARI @ SAHIL Vs STATE IF NCT OF DELHI, Judgment date 22.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/60822122026BA33272026_162849.pdf)
-- [BAIL APPLN. - 3700/2026, RAHIL Vs STATE OF (NCT OF DELHI), Judgment date 22.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/60822122026BA37002026_162928.pdf)
-- [BAIL APPLN. - 4900/2026, NAV PRABHAT @ TINKU Vs STATE OF NCT OF DELHI, Judgment date 22.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/60822122026BA49002026_163123.pdf)
-- [W.P.(CRL) - 1246/2026, MEHBOOB ALI KHAN AND ORS Vs STATE OF NCT DELHI AND ORS, Judgment date 22.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/60822122026CRLW12462026_163209.pdf)
-- [CRL.M.C. - 908/2026, ABHINAV AWASTHI & ORS. Vs STATE OF NCT OF DELHI THROUGH ITS SHO & ANR., Judgment date 22.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/60822122026CRLMM9082026_163251.pdf)
-- [Circular Inviting applications for engagement of one retired official on contractual basis against the vacant post of Assistant in Debts Recovery Appellate Trib](https://delhihighcourt.nic.in/files/2026-12/announcements/drat.pdf)
-- [NOTICE INVITING SEALED QUOTATIONS FOR PURCHASE OF PILOT HI-TECHPOINT V-10 PENS (BLUE, BLACK, RED AND GREEN) WITH VALIDITY OF RATES FOR A MINIMUM PERIOD OF 180 D](https://delhihighcourt.nic.in/files/2026-12/48sty.pdf)
+- [O.M.P.(I) (COMM.) - 614/2026, M/S NKG INFRASTRUCTURE LIMITED Vs AIRPORT AUTHORITY OF INDIA, Judgment date 24.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/75224122026OMPICOMM6142026_220341.pdf)
+- [BAIL APPLN. - 4783/2026, VARUN Vs THE STATE(GOVT. OF NCT OF DELHI), Judgment date 24.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/59224122026BA47832026_193026.pdf)
+- [ARB.P. - 984/2026, DELHI METRO RAIL CORPORATION LTD Vs QUANTUS MANAGEMENT SYSTEM PVT LTD, Judgment date 24.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/75224122026AA9842026_190030.pdf)
+- [O.M.P. (MISC.) - 46/2026, PARMEET SINGH Vs M/S MYPREFERRED TRANSFORMATION & ORS., Judgment date 24.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/75224122026OMPMISC462026_185915.pdf)
+- [ARB. A. (COMM.) - 84/2026, LARSEN AND TOUBRO LTD Vs PURI CONSTRUCTION PVT LTD & ORS. & ORS., Judgment date 24.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/AJB24122026ARBACOMM842026_133321.pdf)
+- [O.M.P.(I) - 23/2026, VASUDHAIVA KUTUMBAKAM GROUP PRIVATE LIMITED Vs MR RAMISH JAFERY, Judgment date 24.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/AJB24122026OI232026_134242.pdf)
+- [W.P.(CRL) - 1285/2020, B.D PAWAR Vs UNION OF INDIA, THROUGH MINISTRY OF CORPORATE AFFAIRS & ANR., Judgment date 24.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/AJB24122026CRLW12852020_143357.pdf)
+- [EX.S.A. - 4/2026, KUMARI RAJNI Vs MAM CHAND (SINCE DECEASED THROUGH LRS) & ANR., Judgment date 24.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/68024122026ESA42026_154500.pdf)
+- [W.P.(C) - 6635/2025, ASLAM PARVEZ Vs CUSTODIAN OF ENEMY PROPERTY FOR INDIA, Judgment date 24.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/68024122026CW66352025_155225.pdf)
+- [RC.REV. - 462/2026, DARSHAN KUMAR Vs RAMAN MALIK, Judgment date 24.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/68024122026RCR4622026_155708.pdf)
+- [LPA - 467/2023, INDIAN OVERSEAS BANK AND ORS. Vs SHRI RAKESH KUMAR, Judgment date 24.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/78024122026LPA4672023_172535.pdf)
+- [W.P.(CRL) - 3134/2026, ANSHUL Vs THE STATE OF NCT OF DELHI, Judgment date 24.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/NAC24122026CRLW31342026_172914.pdf)
+- [RC.REV. - 473/2026, MAN CHAND CHAWLA Vs SANT LAL MADAN LAL, Judgment date 23.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/68023122026RCR4732026_191121.pdf)
+- [ARB.P. - 859/2026, JK TYRES AND INDUSTRIES LIMITED Vs MR P RAJASEKAR REDDY PROPRIETOR MS JEEVAN TYRES, Judgment date 23.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/75223122026AA8592026_190332.pdf)
+- [Information for PwBD Candidates Shortlisted for Stage-III : English Typing Test of Junior Judicial Assistant/Restorer (Open) Examination - 2026, Scheduled to be](https://delhihighcourt.nic.in/files/2026-12/announcements/116exam.pdf)
+- [Result of Stage-I: English Typing Test of Senior Personal Assistant (Open) Examination – 2026. Download PDF (248.93 KB)](https://delhihighcourt.nic.in/files/2026-12/announcements/115-exams.pdf)
+- [NOTICE INVITING SEALED QUOTATIONS FOR PURCHASE OF PILOT HI-TECHPOINT V-7 PENS (BLUE – 450 NOS., BLACK – 350 NOS., RED – 250 NOS. AND GREEN – 250 NOS.) WITH VALI](https://delhihighcourt.nic.in/files/2026-12/48e_0.pdf)
+- [NOTICE INVITING SEALED QUOTATIONS FOR PURCHASE OF FIFTY (50) NOS. OF WIRELESS MOUSE AND KEYBOARD COMBO.Download PDF 1.66 MB](https://delhihighcourt.nic.in/files/2026-12/23095.pdf)
+- [NOTICE INVITING SEALED QUOTATIONS FOR PURCHASE OF MICROSOFT SURFACE PRO 13 with Ultra 5 PROCESSOR, 16 GB RAM, 256 GB STORAGE, MAGNETIC KEYBOARD AND COMPATIBLE P](https://delhihighcourt.nic.in/files/2026-12/tender_no._22929_24.12.2026.pdf)
+- [Information for PwBD Candidates Shortlisted for Stage-III : English Typing Test of Junior Judicial Assistant/Restorer (Open) Examination - 2026, Scheduled to be](https://delhihighcourt.nic.in/files/2026-12/recuritment/116exam.pdf)
+- [Result of Stage-I: English Typing Test of Senior Personal Assistant (Open) Examination – 2026.Download PDF 248.93 KB](https://delhihighcourt.nic.in/files/2026-12/recuritment/115-exams.pdf)
 
-### Delhi Health and Family Welfare (Delhi, state)
-- [View](https://health.delhi.gov.in/tender/public-notice-procurement-cadaver-lift-conveyor-system-igh)
-- [View](https://health.delhi.gov.in/tender/public-notice-regarding-procurement-medicines-through-pmbjak-svbph)
+### Arunachal Pradesh Staff Selection Board (Arunachal Pradesh, state)
+- [Provisional Result Notice for shortlisted candidates of Combined Secondary Level Examination 2026](https://apssb.nic.in/upload/files/RECINS001/CSLE_2026_PROVISIONAL_REULT_20261224_130119.pdf)
+- [Provisional Result Notice for shortlisted candidates of Combined Secondary Level Examination 2026](https://apssb.nic.in/upload/files/RECINS001/CSLE_2026_PROVISIONAL_REULT_20261224_125907.pdf)
 
 ### Lakshadweep administration (Lakshadweep, state)
-- [PDF Notification for Constitution of “Lakshadweep Planning and Development Board”(Gazette Vol.LXII No.80) Download Document Opens downloadable PDF document](https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2026/12/17980300236152.pdf)
-- [PDF Notification Regarding Recognition of Welfare Institution under Section 15(6A) of the Immoral Traffic (Prevention) Act, 1956 (Gazette Vol.No 79) Download Do](https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2026/12/17980196089927.pdf)
-- [Limited Quotation Notice](https://lakshadweep.gov.in/notice/limited-quotation-notice/)
-- [LDCL – Tender for Internal Auditors.](https://lakshadweep.gov.in/hi/notice/ldcl-tender-for-internal-auditors/)
+- [LDCL -Tender for Internal Auditors](https://lakshadweep.gov.in/notice/ldcl-tender-for-internal-auditors-2/)
 
 ### DNH and DD administration (Dadra and Nagar Haveli and Daman and Diu, state)
-- [Office of the Deputy Conservator of Forests, Daman : FRP Water-Fall making work with Materials and Painting at Walk in Aviary, Jampore, Moti Daman, Daman.](https://ddd.gov.in/notice/office-of-the-deputy-conservator-of-forests-daman-frp-water-fall-making-work-with-materials-and-painting-at-walk-in-aviary-jampore-moti-daman-daman-2/)
-- [Department of Tourism, DNH & DD : RFP FOR DEVELOPMENT OF TOURISM BASED ACTIVITIES AT GOVERNMENT LAND, VILLAGE JAMPORE, MOTI DAMAN ON LEASE BASIS](https://ddd.gov.in/notice/department-of-tourism-dnh-dd-rfp-for-development-of-tourism-based-activities-at-government-land-village-jampore-moti-daman-on-lease-basis/)
+- [Department of Social Welfare / Women and Child Development : Advertisement of the various post on short term contract basis](https://ddd.gov.in/notice/department-of-social-welfare-women-and-child-development-advertisement-of-the-various-post-on-short-term-contract-basis/)
 
 ### Surat Municipal Corporation (Gujarat, city)
-- [View in detail](https://www.suratmunicipal.gov.in/Contents/News/15511.pdf)
-- [View in detail](https://www.suratmunicipal.gov.in/Contents/News/15510.pdf)
-- [View in detail](https://www.suratmunicipal.gov.in/Contents/News/15509.pdf)
-- [View in detail](https://www.suratmunicipal.gov.in/Contents/News/15508.pdf)
-- [View in detail](https://www.suratmunicipal.gov.in/Contents/News/15507.pdf)
+- [View in detail](https://www.suratmunicipal.gov.in/Contents/News/15512.pdf)
 
 ### Mira-Bhayandar Municipal Corporation recruitment (Maharashtra, city)
-- [मिरा भाईंदर महानगरपालिका क्षेत्रात घोडबंदर Wood briquettes येथे विद्युत विषयक कामे करणे कामी निविदा सूचना_76](https://mbmc.gov.in/assets/uploads/Wood briquettes निविदा सूचना_76.pdf)
-- [सार्वजनिक आरोग्य विभागांतर्गत कार्यरत आरोग्य संस्थांकरीता रोडंट बेट स्टेशन खरेदी करणेकामी प्रसिद्ध करण्यात आलेल्या जाहीर दरपत्रक सूचनेला मुदतवाढ देणेबाबत_1822](https://mbmc.gov.in/assets/uploads/रोडंट बेट स्टेशन खरेदी मुदतवाढ देणेबाबत_1822.pdf)
-- [प्रसिद्धीपत्रक...23.12.26...एम.आय.डी.सी. मार्फत प्रत्येक आठवड्याच्या गुरुवारी घेण्यात येणारा नियोजित शटडाऊन ख्रिसमस (नाताळ) सण असल्यामुळे शुक्रवार, दि. २५/१२/२०](https://mbmc.gov.in/assets/uploads/प्रसिद्धीपत्रक...23.12.26...एम.आय.डी.सी. मार्फत.pdf)
-- [मिरा भाईंदर महानगरपालिकेसाठी ५ वर्षाकरीता तक्रार निवारण व विवाद निर्णय समिती स्थापन केल्याबाबत जाहिर सुचना_62](https://mbmc.gov.in/assets/uploads/तक्रार निवारण व विवाद निर्णय समिती सुचना_62.pdf)
-- [सन २०२४-२५, २०२५-२६ व २०२६-२७ च्या लेख्यांचे लेखापरीक्षण व विवरणपत्रांसाठी सनदी लेखापाल नियुक्तीबाबत दरपत्रक_1408](https://mbmc.gov.in/assets/uploads/सनदी लेखापाल नियुक्तीबाबत दरपत्रक_1408.pdf)
-- [प्रसिद्धीपत्रक...23.12.26…लाड-पागे समिती शिफारसीनुसार नियुक्ती आणि कायम अधिकारी/कर्मचाऱ्यांसाठी ग्रुप वैद्यकीय विमा लागू करणे](https://mbmc.gov.in/assets/uploads/प्रसिद्धीपत्रक...23.12.26 वैद्यकीय विमा लागू करणे.pdf)
+- [मा. महासभा दि 29.12.26 बाबत ची पूरक घोषणा](https://mbmc.gov.in/assets/uploads/file-10059.pdf)
+- [मिरा भाईंदर महानगरपालिका सन 2027-28 मुळ अंदाजपत्रक व सन 2026-27 सुधारित अंदाजपत्रक छपाई करणे कामी निविदा_1418](https://mbmc.gov.in/assets/uploads/अंदाजपत्रक छपाई करणे कामी निविदा_1418.pdf)
+
+### Ahilyanagar Municipal Corporation recruitment (Maharashtra, city)
+- [अहिल्यानगर महानगरपालिका ह‌द्दीतील महाराष्ट्र सुवर्ण जयंती नगरोत्थान (राज्यस्तर) महाअभियान २०२६-२०२७ अंतर्गत रस्ता क्र. १ (माऊली संकुल ते कलेक्टर ऑफिस ते छत्रपती](https://amc.gov.in/wp-content/uploads/Quatation24.12.26.pdf)
+
+### Mahagenco recruitment (Maharashtra, state)
+- [E-Tender/Rfx Notice No. 40/2026-27 of Bhusawal TPS, Maharashtra State Power G...](https://www.mahagenco.in/tenderpdf/Girimedia Notice no-40_20261224170818777.pdf)
+
+### Maharashtra Jeevan Pradhikaran recruitment (Maharashtra, state)
+- [Recruitment Regulation](https://mjp.maharashtra.gov.in/wp-content/uploads/2026/12/Rules-and-regulation.pdf)
+
+### Maharashtra Prisons recruitment (Maharashtra, state)
+- [१५ एच.पी. क्षमतेच्या ट्रॅक्टरसाठी आवश्यक कृषी अवजारांच्या खरेदीकरिता स्थानिक बाजारातून दरपत्रके मागविण्याच्या मुदतीस मुदतवाढ देण्याबाबत.](https://mahaprisons.gov.in/notice/%e0%a5%a7%e0%a5%ab-%e0%a4%8f%e0%a4%9a-%e0%a4%aa%e0%a5%80-%e0%a4%95%e0%a5%8d%e0%a4%b7%e0%a4%ae%e0%a4%a4%e0%a5%87%e0%a4%9a%e0%a5%8d%e0%a4%af%e0%a4%be-%e0%a4%9f%e0%a5%8d%e0%a4%b0%e0%a5%85%e0%a4%95-2/)
 
 ### Government of Maharashtra portal recruitment (Maharashtra, state)
-- [+अधिक](https://www.maharashtra.gov.in/Site/Upload/PDF/Tender-Notice23-12-2026.pdf)
-- [+अधिक](https://www.maharashtra.gov.in/Site/Upload/PDF/Advertisement-Security-Supervisory-Officer-23-12-2026.pdf)
-- [+अधिक](https://www.maharashtra.gov.in/Site/Upload/PDF/MITRA-Advertisement23-12-2026.pdf)
+- [+अधिक](https://www.maharashtra.gov.in/Site/Upload/PDF/Tender-Notice-24-12-2026.pdf)
+- [+अधिक](https://www.maharashtra.gov.in/Site/Upload/PDF/Corrigendum_1_24122026.pdf)
 
 ### RCF recruitment (Maharashtra, central)
-- [CONTRACT FOR INTERNAL, EXTERNAL PAINTING OF VARIOUS NON PLANT AND PLANT BUILDINGS AT RCF THAL New](https://www.rcfltd.com/tender/list/10815)
+- [TECHNICAL BIDS ARE INVITED FOR PREQUALIFICATION OF HANDLING & TRANSPORT CONTRACTORS FOR 24 (TWENTY-FOUR) MONTHS, ALONG WITH PRICE BIDS, FOR LINING UP OF HANDLIN](https://www.rcfltd.com/tender/list/10820)
+- [CONTRACT FOR PROVIDING STAINLESS STEEL LINING (PHASE-2) TO EFFLUENT DRAIN CHANNELS, PIT AREA INCLUDING REPAIRS IN WTP AT RCF THAL New](https://www.rcfltd.com/tender/list/10819)
 
-### MPKV Rahuri recruitment (Maharashtra, state)
-- [478 शेतकरी सल्ला -कुक्कुटपालनातील अंडी संकलन, प्रतवारी अन् पॅकिंग प्रणाली.(Update on 23/12/2026)](https://mpkv.ac.in/Uploads/Comunication/20261223_135655_2ab01245e75efb6d13953896290de34a.pdf)
-- [Notification for the post of Assistant Professor for Computer Subject (puerly on a temporary and on contractual basis) at Govt. College of Agriculture, Pune. .(](https://mpkv.ac.in/Uploads/AKMU/20261223_150828_88d7d0c8f12197f1c68cf096a12b2d84.pdf)
+### VNMKV Parbhani recruitment (Maharashtra, state)
+- [कृषि हवामान व सल्ला 24/12/2026](https://vnmkv.ac.in/uploads/weather/6b2d0af218ef2_1798114034.pdf)
 
-### Kurnool district (Andhra Pradesh, district)
-- [View (11 KB)](https://cdn.s3waas.gov.in/s37f24d240521d99071c93af3917215ef7/uploads/2024/08/2024082090.pdf)
-- [PROJECT CORDINATOR (1) (111 KB)](https://cdn.s3waas.gov.in/s37f24d240521d99071c93af3917215ef7/uploads/2026/12/17980230057136.pdf)
-- [GRIEVANCES FORM(1) (50 KB)](https://cdn.s3waas.gov.in/s37f24d240521d99071c93af3917215ef7/uploads/2026/12/17980230056338.pdf)
-- [PML – Peer Educator (1)-1 (63 KB)](https://cdn.s3waas.gov.in/s37f24d240521d99071c93af3917215ef7/uploads/2026/12/17980230046902.pdf)
-- [PML-Counsellor-Social Worker-Psychologist_12.2026 (85 KB)](https://cdn.s3waas.gov.in/s37f24d240521d99071c93af3917215ef7/uploads/2026/12/17980230048544.pdf)
-- [WARDBOY-PML (1) (63 KB)](https://cdn.s3waas.gov.in/s37f24d240521d99071c93af3917215ef7/uploads/2026/12/17980230033190.pdf)
-- [YOGA 2 (62 KB)](https://cdn.s3waas.gov.in/s37f24d240521d99071c93af3917215ef7/uploads/2026/12/17980230034069.pdf)
+### East Godavari district court (Andhra Pradesh, district)
+- [View (2 MB)](https://cdnbbsr.s3waas.gov.in/s3ec01a0ba2648acd23dc7a5829968ce53/uploads/2026/12/2026122587.pdf)
 
-### Arwal district (Bihar, district)
-- [View (482 KB)](https://cdn.s3waas.gov.in/s366808e327dc79d135ba18e051673d906/uploads/2026/12/17980099539739.pdf)
+### Begusarai district (Bihar, district)
+- [View (1 MB)](https://cdn.s3waas.gov.in/s3f4be00279ee2e0a53eafdaa94a151e2c/uploads/2026/12/17981113021012.pdf)
 
 ### Khagaria district (Bihar, district)
-- [View (183 KB)](https://cdn.s3waas.gov.in/s3d61e4bbd6393c9111e6526ea173a7c8b/uploads/2026/12/17980289069138.pdf)
+- [View (765 KB)](https://cdn.s3waas.gov.in/s3d61e4bbd6393c9111e6526ea173a7c8b/uploads/2026/12/17981135002447.pdf)
 
-### Madhubani district (Bihar, district)
-- [View (2 MB)](https://cdn.s3waas.gov.in/s35ef0b4eba35ab2d6180b0bca7e46b6f9/uploads/2026/12/17980175516177.pdf)
+### Madhepura district (Bihar, district)
+- [View (2 MB)](https://cdn.s3waas.gov.in/s3138bb0696595b338afbab333c555292a/uploads/2026/12/17981014612979.pdf)
 
 ### Munger (Monghyr) district (Bihar, district)
-- [View (862 KB)](https://cdn.s3waas.gov.in/s3e0c641195b27425bb056ac56f8953d24/uploads/2026/12/17980939063512.pdf)
-
-### Nalanda district (Bihar, district)
-- [View (757 KB)](https://cdn.s3waas.gov.in/s3f85454e8279be180185cac7d243c5eb3/uploads/2026/12/17980267531455.pdf)
+- [View (1 MB)](https://cdn.s3waas.gov.in/s3e0c641195b27425bb056ac56f8953d24/uploads/2026/12/17980982945671.pdf)
 
 ### Patna district (Bihar, district)
-- [For Patna Sadar Subdivision](https://cdn.s3waas.gov.in/s3fb7b9ffa5462084c5f4e7e85a093e6d7/uploads/2026/12/17980211738249.pdf)
-- [(Page 1 to 50)](https://cdn.s3waas.gov.in/s3fb7b9ffa5462084c5f4e7e85a093e6d7/uploads/2026/12/17980220118119.pdf)
-- [For Patna City Subdivision](https://cdn.s3waas.gov.in/s3fb7b9ffa5462084c5f4e7e85a093e6d7/uploads/2026/12/17980216082435.pdf)
-- [View (5 MB)](https://cdn.s3waas.gov.in/s3fb7b9ffa5462084c5f4e7e85a093e6d7/uploads/2026/12/17980200047502.pdf)
-- [Danapur Sub-Division (Page 51 to 96) (8 MB)](https://cdn.s3waas.gov.in/s3fb7b9ffa5462084c5f4e7e85a093e6d7/uploads/2026/12/17980221166727.pdf)
+- [For Patna City Subdivision](https://cdn.s3waas.gov.in/s3fb7b9ffa5462084c5f4e7e85a093e6d7/uploads/2026/12/17981016214742.pdf)
 
-### Vaishali district (Bihar, district)
-- [View (344 KB)](https://cdn.s3waas.gov.in/s3285e19f20beded7d215102b49d5c09a0/uploads/2026/12/17980100884988.pdf)
+### Sheohar district court (Bihar, district)
+- [View (190 KB)](https://cdnbbsr.s3waas.gov.in/s3ec0407211688a0869d995947a8fb11b2/uploads/2026/12/2026122473.pdf)
 
-### Rajnandgaon district court (Chhattisgarh, district)
-- [View (438 KB)](https://cdnbbsr.s3waas.gov.in/s3ec038d9766a69b764fefc12f56739424/uploads/2026/12/2026122391.pdf)
+### Baloda Bazar district (Chhattisgarh, district)
+- [View (858 KB)](https://cdn.s3waas.gov.in/s304ecb1fa28506ccb6f72b12c0245ddbc/uploads/2026/12/17981309722800.pdf)
+- [दावा-आपत्ति प्रारूप (434 KB)](https://cdn.s3waas.gov.in/s304ecb1fa28506ccb6f72b12c0245ddbc/uploads/2026/12/17981309649115.pdf)
+- [Suchna Rejected Application (468 KB)](https://cdn.s3waas.gov.in/s304ecb1fa28506ccb6f72b12c0245ddbc/uploads/2026/12/17981309606147.pdf)
+- [Block Programme Manager (8 MB)](https://cdn.s3waas.gov.in/s304ecb1fa28506ccb6f72b12c0245ddbc/uploads/2026/12/17981309543650.pdf)
+- [MPW M UHWC (2 MB)](https://cdn.s3waas.gov.in/s304ecb1fa28506ccb6f72b12c0245ddbc/uploads/2026/12/17981308916935.pdf)
+- [Nursing Officer UHWC (4 MB)](https://cdn.s3waas.gov.in/s304ecb1fa28506ccb6f72b12c0245ddbc/uploads/2026/12/17981308714490.pdf)
+- [Counsellor (2 MB)](https://cdn.s3waas.gov.in/s304ecb1fa28506ccb6f72b12c0245ddbc/uploads/2026/12/17981308407478.pdf)
+- [Feeding Demonstrator NRC (914 KB)](https://cdn.s3waas.gov.in/s304ecb1fa28506ccb6f72b12c0245ddbc/uploads/2026/12/17981308229820.pdf)
+- [Dental Assistant (962 KB)](https://cdn.s3waas.gov.in/s304ecb1fa28506ccb6f72b12c0245ddbc/uploads/2026/12/17981308133270.pdf)
+- [2nd ANM (1 MB)](https://cdn.s3waas.gov.in/s304ecb1fa28506ccb6f72b12c0245ddbc/uploads/2026/12/17981308059777.pdf)
+- [Physiotherapist (1,003 KB)](https://cdn.s3waas.gov.in/s304ecb1fa28506ccb6f72b12c0245ddbc/uploads/2026/12/17981307952289.pdf)
+- [Reject List (2 MB)](https://cdn.s3waas.gov.in/s304ecb1fa28506ccb6f72b12c0245ddbc/uploads/2026/12/17981307866717.pdf)
 
-### Kargil district (Jammu and Kashmir, district)
-- [View (1 MB)](https://cdn.s3waas.gov.in/s341ae36ecb9b3eee609d05b90c14222fb/uploads/2026/12/17980110256783.pdf)
+### Balrampur district court (Chhattisgarh, district)
+- [View (94 KB)](https://cdnbbsr.s3waas.gov.in/s3ec036c349155b122aa8ad5c877007e05/uploads/2026/12/2026122450.pdf)
+- [View (185 KB)](https://cdnbbsr.s3waas.gov.in/s3ec036c349155b122aa8ad5c877007e05/uploads/2026/12/2026122488.pdf)
+- [View (249 KB)](https://cdnbbsr.s3waas.gov.in/s3ec036c349155b122aa8ad5c877007e05/uploads/2026/12/2026122417.pdf)
+- [View (3 MB)](https://cdnbbsr.s3waas.gov.in/s3ec036c349155b122aa8ad5c877007e05/uploads/2026/12/2026122459.pdf)
+- [View (4 MB)](https://cdnbbsr.s3waas.gov.in/s3ec036c349155b122aa8ad5c877007e05/uploads/2026/12/2026122413.pdf)
 
-### Leh district (Jammu and Kashmir, district)
-- [View (1 MB)](https://cdn.s3waas.gov.in/s3291597a100aadd814d197af4f4bab3a7/uploads/2026/12/17980226785104.pdf)
-- [View (2 MB)](https://cdn.s3waas.gov.in/s3291597a100aadd814d197af4f4bab3a7/uploads/2026/12/17980223945988.pdf)
+### Bijapur district (Chhattisgarh, district)
+- [View (178 KB)](https://cdn.s3waas.gov.in/s3d395771085aab05244a4fb8fd91bf4ee/uploads/2026/12/17981174745251.pdf)
+- [View (1 MB)](https://cdn.s3waas.gov.in/s3d395771085aab05244a4fb8fd91bf4ee/uploads/2026/12/17981172041510.pdf)
 
-### Dumka district (Jharkhand, district)
-- [View (944 KB)](https://cdn.s3waas.gov.in/s363538fe6ef330c13a05a3ed7e599d5f7/uploads/2026/12/17980246031073.pdf)
-- [View (1 MB)](https://cdn.s3waas.gov.in/s363538fe6ef330c13a05a3ed7e599d5f7/uploads/2026/12/17980177204580.pdf)
+### Bilaspur district (Chhattisgarh, district)
+- [View (711 KB)](https://cdn.s3waas.gov.in/s3d82c8d1619ad8176d665453cfb2e55f0/uploads/2026/12/17981201824664.pdf)
+- [कम्पूटर प्रोग्रामर) दावा आपत्ति निराकरण पश्चात् पात्र एवं अपात्र की सूची (5 MB)](https://cdn.s3waas.gov.in/s3d82c8d1619ad8176d665453cfb2e55f0/uploads/2026/12/17981203099836.pdf)
+- [View (2 MB)](https://cdn.s3waas.gov.in/s3d82c8d1619ad8176d665453cfb2e55f0/uploads/2026/12/17981109413022.pdf)
 
-### Ramgarh district (Jharkhand, district)
-- [View (266 KB)](https://cdn.s3waas.gov.in/s3e165421110ba03099a1c0393373c5b43/uploads/2026/12/17980931653964.pdf)
+### Dantewada (South Bastar) district (Chhattisgarh, district)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s3556f391937dfd4398cbac35e050a2177/uploads/2026/12/17981163244374.pdf)
+- [View (2 MB)](https://cdn.s3waas.gov.in/s3556f391937dfd4398cbac35e050a2177/uploads/2026/12/17981144663721.pdf)
+- [दस्तावेज सत्यापन उपरांत पात्र-अपात्र सूची (793 KB)](https://cdn.s3waas.gov.in/s3556f391937dfd4398cbac35e050a2177/uploads/2026/12/17981146094882.pdf)
+- [दस्तावेज सत्यापन मे अनुपस्थित अपात्र सूची (750 KB)](https://cdn.s3waas.gov.in/s3556f391937dfd4398cbac35e050a2177/uploads/2026/12/17981146508903.pdf)
+- [View (170 KB)](https://cdn.s3waas.gov.in/s3556f391937dfd4398cbac35e050a2177/uploads/2026/12/17981116889454.pdf)
 
-### Kalaburagi (Gulbarga) district court (Karnataka, district)
-- [View (697 KB)](https://cdnbbsr.s3waas.gov.in/s3ec02640258597cbc50037072712f964c/uploads/2026/12/2026122374.pdf)
+### Janjgir-Champa district (Chhattisgarh, district)
+- [View (423 KB)](https://cdn.s3waas.gov.in/s335f4a8d465e6e1edc05f3d8ab658c551/uploads/2026/12/17969010769452.pdf)
+- [Staff Nurse SNCU ,NBSU,NRC UR list (2 MB)](https://cdn.s3waas.gov.in/s335f4a8d465e6e1edc05f3d8ab658c551/uploads/2026/12/17969010767469.pdf)
+- [Staff Nurse SNCU ,NBSU,NRC URH (459 KB)](https://cdn.s3waas.gov.in/s335f4a8d465e6e1edc05f3d8ab658c551/uploads/2026/12/17969010753673.pdf)
+- [Staff Nurse SNCU ,NBSU,NRC OBC list (952 KB)](https://cdn.s3waas.gov.in/s335f4a8d465e6e1edc05f3d8ab658c551/uploads/2026/12/17969010753740.pdf)
+- [Staff Nurse SNCU ,NBSU,NRC ST list (507 KB)](https://cdn.s3waas.gov.in/s335f4a8d465e6e1edc05f3d8ab658c551/uploads/2026/12/17969010735749.pdf)
+- [Feeding Demonstrator (ST) (477 KB)](https://cdn.s3waas.gov.in/s335f4a8d465e6e1edc05f3d8ab658c551/uploads/2026/12/17969010739632.pdf)
+- [Feeding Demonstrator UR (902 KB)](https://cdn.s3waas.gov.in/s335f4a8d465e6e1edc05f3d8ab658c551/uploads/2026/12/17969010735264.pdf)
+- [Staff Nurse SNCU,NBSU,NRC SC list (1 MB)](https://cdn.s3waas.gov.in/s335f4a8d465e6e1edc05f3d8ab658c551/uploads/2026/12/17969833874713.pdf)
+- [Dawa Aapti Nirakaran Suchi (7 MB)](https://cdn.s3waas.gov.in/s335f4a8d465e6e1edc05f3d8ab658c551/uploads/2026/12/17972489634894.pdf)
 
-### Mysuru (Mysore) district court (Karnataka, district)
-- [View (331 KB)](https://cdnbbsr.s3waas.gov.in/s3ec019e6a921fbc428b5638b3986e365d/uploads/2026/12/2026122347.pdf)
+### Jashpur district (Chhattisgarh, district)
+- [View (7 MB)](https://cdn.s3waas.gov.in/s385fc37b18c57097425b52fc7afbb6969/uploads/2026/12/17981297637045.pdf)
+- [https://aww.e-bharti.in](https://aww.e-bharti.in)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s385fc37b18c57097425b52fc7afbb6969/uploads/2026/12/17981144081161.pdf)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s385fc37b18c57097425b52fc7afbb6969/uploads/2026/12/17981139917446.pdf)
 
-### Kannur district court (Kerala, district)
-- [View (129 KB)](https://cdnbbsr.s3waas.gov.in/s3ec0379514e888b8f2acacc68738d0cbb/uploads/2026/12/2026122349.pdf)
+### Korba district (Chhattisgarh, district)
+- [View (4 MB)](https://cdn.s3waas.gov.in/s3d2ddea18f00665ce8623e36bd4e3c7c5/uploads/2026/12/17981134114707.pdf)
+- [Exam Notice (247 KB)](https://cdn.s3waas.gov.in/s3d2ddea18f00665ce8623e36bd4e3c7c5/uploads/2026/12/17981134245154.pdf)
 
-### Pathanamthitta district court (Kerala, district)
-- [View (129 KB)](https://cdnbbsr.s3waas.gov.in/s3ec037a4bf9ba2bd774068ad50351fb89/uploads/2026/12/2026122351.pdf)
+### Korea (Koriya) district (Chhattisgarh, district)
+- [View (2 MB)](https://cdn.s3waas.gov.in/s37750ca3559e5b8e1f44210283368fc16/uploads/2026/12/17980963624994.pdf)
 
-### Kargil district (Ladakh, district)
-- [View (1 MB)](https://cdn.s3waas.gov.in/s341ae36ecb9b3eee609d05b90c14222fb/uploads/2026/12/17980110256783.pdf)
+### Raigarh district (Chhattisgarh, district)
+- [View (701 KB)](https://cdn.s3waas.gov.in/s351d92be1c60d1db1d2e5e7a07da55b26/uploads/2026/12/17981062673016.pdf)
 
-### Leh district (Ladakh, district)
-- [View (1 MB)](https://cdn.s3waas.gov.in/s3291597a100aadd814d197af4f4bab3a7/uploads/2026/12/17980226785104.pdf)
-- [View (2 MB)](https://cdn.s3waas.gov.in/s3291597a100aadd814d197af4f4bab3a7/uploads/2026/12/17980223945988.pdf)
+### Surajpur district (Chhattisgarh, district)
+- [View (477 KB)](https://cdn.s3waas.gov.in/s345645a27c4f1adc8a7a835976064a86d/uploads/2026/12/17981116594856.pdf)
+- [Sachiv_bharti_2026_part_1_of_9 (9 MB)](https://cdn.s3waas.gov.in/s345645a27c4f1adc8a7a835976064a86d/uploads/2026/12/17981117724210.pdf)
+- [Sachiv_bharti_2026_part_2_of_9 (10 MB)](https://cdn.s3waas.gov.in/s345645a27c4f1adc8a7a835976064a86d/uploads/2026/12/17981118651091.pdf)
+- [Sachiv_bharti_2026_part_4_of_9 (10 MB)](https://cdn.s3waas.gov.in/s345645a27c4f1adc8a7a835976064a86d/uploads/2026/12/17981119838684.pdf)
+- [Sachiv_bharti_2026_part_7_of_9 (9 MB)](https://cdn.s3waas.gov.in/s345645a27c4f1adc8a7a835976064a86d/uploads/2026/12/17981121048646.pdf)
+- [Sachiv_bharti_2026_part_8_of_9 (9 MB)](https://cdn.s3waas.gov.in/s345645a27c4f1adc8a7a835976064a86d/uploads/2026/12/17981121354408.pdf)
+- [Sachiv_bharti_2026_part_9_of_9 (9 MB)](https://cdn.s3waas.gov.in/s345645a27c4f1adc8a7a835976064a86d/uploads/2026/12/17981121568824.pdf)
+- [Sachiv_bharti_2026_part_3_of_9_compressed (4 MB)](https://cdn.s3waas.gov.in/s345645a27c4f1adc8a7a835976064a86d/uploads/2026/12/17981124505266.pdf)
+- [Sachiv_bharti_2026_part_6_of_9_compressed (3 MB)](https://cdn.s3waas.gov.in/s345645a27c4f1adc8a7a835976064a86d/uploads/2026/12/17981127939845.pdf)
+- [Sachiv_bharti_2026_part_5_of_9 (1) (4 MB)](https://cdn.s3waas.gov.in/s345645a27c4f1adc8a7a835976064a86d/uploads/2026/12/17981129938659.pdf)
+- [दावा आपत्ति समाधान (494 KB)](https://cdn.s3waas.gov.in/s345645a27c4f1adc8a7a835976064a86d/uploads/2026/12/17981402647106.pdf)
 
-### Wardha district (Maharashtra, district)
-- [शुदधीपत्रक (422 KB)](https://cdn.s3waas.gov.in/s3d9d4f495e875a2e075a1a4a6e1b9770f/uploads/2026/12/17980133001822.pdf)
+### Surguja district (Chhattisgarh, district)
+- [View (542 KB)](https://cdn.s3waas.gov.in/s38c7bbbba95c1025975e548cee86dfadc/uploads/2026/12/17981008528338.pdf)
 
-### South Garo Hills district (Meghalaya, district)
-- [View (2 MB)](https://cdn.s3waas.gov.in/s3a67f096809415ca1c9f112d96d27689b/uploads/2026/12/17980117557927.pdf)
+### Bilaspur district (Himachal Pradesh, district)
+- [View (711 KB)](https://cdn.s3waas.gov.in/s3d82c8d1619ad8176d665453cfb2e55f0/uploads/2026/12/17981201824664.pdf)
+- [कम्पूटर प्रोग्रामर) दावा आपत्ति निराकरण पश्चात् पात्र एवं अपात्र की सूची (5 MB)](https://cdn.s3waas.gov.in/s3d82c8d1619ad8176d665453cfb2e55f0/uploads/2026/12/17981203099836.pdf)
+- [View (2 MB)](https://cdn.s3waas.gov.in/s3d82c8d1619ad8176d665453cfb2e55f0/uploads/2026/12/17981109413022.pdf)
 
-### Yanam district (Puducherry, district)
-- [View (580 KB)](https://cdn.s3waas.gov.in/s3ddb30680a691d157187ee1cf9e896d03/uploads/2026/12/17980281097290.pdf)
+### Jamtara district (Jharkhand, district)
+- [View (1 MB)](https://cdn.s3waas.gov.in/s313f320e7b5ead1024ac95c3b208610db/uploads/2026/12/17981130445882.pdf)
 
-### Kota district court (Rajasthan, district)
-- [View (778 KB)](https://cdnbbsr.s3waas.gov.in/s3ec0252edc4a5890adc59cec82cb60f8a/uploads/2026/12/2026122390.pdf)
+### Koderma district (Jharkhand, district)
+- [View (556 KB)](https://cdn.s3waas.gov.in/s3087408522c31eeb1f982bc0eaf81d35f/uploads/2026/12/17981106692514.pdf)
+- [Accepted (843 KB)](https://cdn.s3waas.gov.in/s3087408522c31eeb1f982bc0eaf81d35f/uploads/2026/12/17981106786436.pdf)
+- [Rejected (2 MB)](https://cdn.s3waas.gov.in/s3087408522c31eeb1f982bc0eaf81d35f/uploads/2026/12/17981106916946.pdf)
+
+### Haveri district (Karnataka, district)
+- [View (5 MB)](https://cdn.s3waas.gov.in/s3d5cfead94f5350c12c322b5b664544c1/uploads/2026/12/17969906117254.pdf)
+
+### Udupi district (Karnataka, district)
+- [View (940 KB)](https://cdn.s3waas.gov.in/s36bc24fc1ab650b25b4114e93a98f1eba/uploads/2026/12/17980969307001.pdf)
+
+### Kollam district court (Kerala, district)
+- [View (129 KB)](https://cdnbbsr.s3waas.gov.in/s3ec02fdbd31f2027f20378b1a80125fc8/uploads/2026/12/2026122459.pdf)
+- [View (291 KB)](https://cdnbbsr.s3waas.gov.in/s3ec02fdbd31f2027f20378b1a80125fc8/uploads/2026/12/2026122412.pdf)
+
+### Damoh district court (Madhya Pradesh, district)
+- [View (354 KB)](https://cdnbbsr.s3waas.gov.in/s3ec0506ee4c5c93a9957c9b1bb3bd89e8/uploads/2026/12/2026122493.pdf)
+
+### Tikamgarh district (Madhya Pradesh, district)
+- [View (2 MB)](https://cdn.s3waas.gov.in/s3ed3d2c21991e3bef5e069713af9fa6ca/uploads/2026/12/17981044982656.pdf)
+
+### Ri Bhoi district (Meghalaya, district)
+- [View (275 KB)](https://cdn.s3waas.gov.in/s3fe8c15fed5f808006ce95eddb7366e35/uploads/2026/12/17974978302217.pdf)
+- [View (2 MB)](https://cdn.s3waas.gov.in/s3fe8c15fed5f808006ce95eddb7366e35/uploads/2026/12/17979203403223.pdf)
+
+### Barnala district court (Punjab, district)
+- [View (17 KB)](https://cdnbbsr.s3waas.gov.in/s3ec037371364b3d72ac9a3ed8638e6f0b/uploads/2026/12/2026122485.pdf)
 
 ### Coimbatore district (Tamil Nadu, district)
-- [View (77 KB)](https://cdn.s3waas.gov.in/s3d9fc5b73a8d78fad3d6dffe419384e70/uploads/2026/12/17980130542130.pdf)
-- [Application Form (101 KB)](https://cdn.s3waas.gov.in/s3d9fc5b73a8d78fad3d6dffe419384e70/uploads/2026/12/17980130729280.pdf)
+- [View (102 KB)](https://cdn.s3waas.gov.in/s3d9fc5b73a8d78fad3d6dffe419384e70/uploads/2026/12/17981143483282.pdf)
 
-### Cuddalore district (Tamil Nadu, district)
-- [View (350 KB)](https://cdn.s3waas.gov.in/s3a96b65a721e561e1e3de768ac819ffbb/uploads/2026/12/17980336869955.pdf)
-- [DHS – Advertisement letter (546 KB)](https://cdn.s3waas.gov.in/s3a96b65a721e561e1e3de768ac819ffbb/uploads/2026/12/17980337511707.pdf)
+### Erode district (Tamil Nadu, district)
+- [View (316 KB)](https://cdn.s3waas.gov.in/s3bca82e41ee7b0833588399b1fcd177c7/uploads/2026/12/17963005217618.pdf)
 
 ### Karur district (Tamil Nadu, district)
-- [View (53 KB)](https://cdn.s3waas.gov.in/s3bbf94b34eb32268ada57a3be5062fe7d/uploads/2026/12/17980267172447.pdf)
+- [View (53 KB)](https://cdn.s3waas.gov.in/s3bbf94b34eb32268ada57a3be5062fe7d/uploads/2026/12/17981102774295.pdf)
 
-### Thoothukudi (Tuticorin) district (Tamil Nadu, district)
-- [View (937 KB)](https://cdn.s3waas.gov.in/s3019d385eb67632a7e958e23f24bd07d7/uploads/2026/12/17980189248987.pdf)
-- [Notification Details (184 KB)](https://cdn.s3waas.gov.in/s3019d385eb67632a7e958e23f24bd07d7/uploads/2026/12/17980189377590.pdf)
-- [Application Forms (3 MB)](https://cdn.s3waas.gov.in/s3019d385eb67632a7e958e23f24bd07d7/uploads/2026/12/17980189636739.pdf)
+### Namakkal district (Tamil Nadu, district)
+- [View (48 KB)](https://cdn.s3waas.gov.in/s3b9228e0962a78b84f3d5d92f4faa000b/uploads/2026/12/17981143038530.pdf)
 
-### Jagtial district (Telangana, district)
-- [View (1 MB)](https://cdn.s3waas.gov.in/s33988c7f88ebcb58c6ce932b957b6f332/uploads/2026/12/17980277897305.pdf)
-- [SRD PWD backlog post Aplication (244 KB)](https://cdn.s3waas.gov.in/s33988c7f88ebcb58c6ce932b957b6f332/uploads/2026/12/17980278017606.pdf)
+### Sivaganga district (Tamil Nadu, district)
+- [press release](https://cdn.s3waas.gov.in/s31a5b1e4daae265b790965a275b53ae50/uploads/2026/12/17981103815081.pdf)
 
-### Deoria district (Uttar Pradesh, district)
-- [View (5 MB)](https://cdn.s3waas.gov.in/s39872ed9fc22fc182d371c3e9ed316094/uploads/2026/12/17980164605344.pdf)
+### Theni district (Tamil Nadu, district)
+- [View (40 KB)](https://cdn.s3waas.gov.in/s39a96876e2f8f3dc4f3cf45f02c61c0c1/uploads/2026/12/17981177338343.pdf)
+- [Notification New (68 KB)](https://cdn.s3waas.gov.in/s39a96876e2f8f3dc4f3cf45f02c61c0c1/uploads/2026/12/17981177533448.pdf)
+
+### Tiruvarur district (Tamil Nadu, district)
+- [View (76 KB)](https://cdn.s3waas.gov.in/s3e46de7e1bcaaced9a54f1e9d0d2f800d/uploads/2026/12/17981124467302.pdf)
+
+### Vellore district (Tamil Nadu, district)
+- [View (2 MB)](https://cdn.s3waas.gov.in/s31651cf0d2f737d7adeab84d339dbabd3/uploads/2026/12/17981008666213.pdf)
+- [Application Form (41 KB)](https://cdn.s3waas.gov.in/s31651cf0d2f737d7adeab84d339dbabd3/uploads/2026/12/17981009879809.pdf)
+
+### Viluppuram district (Tamil Nadu, district)
+- [View (25 KB)](https://cdn.s3waas.gov.in/s3e44fea3bec53bcea3b7513ccef5857ac/uploads/2026/12/17980997177810.pdf)
+- [Notification (113 KB)](https://cdn.s3waas.gov.in/s3e44fea3bec53bcea3b7513ccef5857ac/uploads/2026/12/17981005924032.pdf)
+
+### Virudhunagar district (Tamil Nadu, district)
+- [Download application (PDF :89 KB)](https://cdn.s3waas.gov.in/s3c86a7ee3d8ef0b551ed58e354a836f2b/uploads/2026/12/17980995698748.pdf)
+- [View (128 KB)](https://cdn.s3waas.gov.in/s3c86a7ee3d8ef0b551ed58e354a836f2b/uploads/2026/12/17980995706671.pdf)
+
+### Vikarabad district (Telangana, district)
+- [View (704 KB)](https://cdn.s3waas.gov.in/s3d3d9446802a44259755d38e6d163e820/uploads/2026/12/17981054931592.pdf)
+- [Notification_and_Application_Form PDF (472 KB)](https://cdn.s3waas.gov.in/s3d3d9446802a44259755d38e6d163e820/uploads/2026/12/17981056192265.pdf)
+
+### Balrampur district court (Uttar Pradesh, district)
+- [View (94 KB)](https://cdnbbsr.s3waas.gov.in/s3ec036c349155b122aa8ad5c877007e05/uploads/2026/12/2026122450.pdf)
+- [View (185 KB)](https://cdnbbsr.s3waas.gov.in/s3ec036c349155b122aa8ad5c877007e05/uploads/2026/12/2026122488.pdf)
+- [View (249 KB)](https://cdnbbsr.s3waas.gov.in/s3ec036c349155b122aa8ad5c877007e05/uploads/2026/12/2026122417.pdf)
+- [View (3 MB)](https://cdnbbsr.s3waas.gov.in/s3ec036c349155b122aa8ad5c877007e05/uploads/2026/12/2026122459.pdf)
+- [View (4 MB)](https://cdnbbsr.s3waas.gov.in/s3ec036c349155b122aa8ad5c877007e05/uploads/2026/12/2026122413.pdf)
+
+### Budaun district court (Uttar Pradesh, district)
+- [View (2 MB)](https://cdnbbsr.s3waas.gov.in/s3ec05656f0dbf9392657eed7feefc4867/uploads/2026/12/2026122412.pdf)
 
 ### Etah district (Uttar Pradesh, district)
-- [View (345 KB)](https://cdn.s3waas.gov.in/s30336dcbab05b9d5ad24f4333c7658a0e/uploads/2026/08/17980191125809.pdf)
+- [View (992 KB)](https://cdn.s3waas.gov.in/s30336dcbab05b9d5ad24f4333c7658a0e/uploads/2026/05/17980976899900.pdf)
 
 ### Jalaun district (Uttar Pradesh, district)
-- [View (2 MB)](https://cdn.s3waas.gov.in/s34c5bde74a8f110656874902f07378009/uploads/2026/12/17980267315579.pdf)
+- [View (5 MB)](https://cdn.s3waas.gov.in/s34c5bde74a8f110656874902f07378009/uploads/2026/12/17981120787109.pdf)
+
+### Kushinagar (Padrauna) district (Uttar Pradesh, district)
+- [View (5 MB)](https://cdn.s3waas.gov.in/s39de6d14fff9806d4bcd1ef555be766cd/uploads/2026/12/17980914014001.pdf)
+
+### Siddharth Nagar district court (Uttar Pradesh, district)
+- [View (684 KB)](https://cdnbbsr.s3waas.gov.in/s3ec0487f7ee4fdb57bdfd52179947211b/uploads/2026/12/20261224100.pdf)
+
+### Birbhum district (West Bengal, district)
+- [View (7 MB)](https://cdn.s3waas.gov.in/s3fc3cf452d3da8402bebb765225ce8c0e/uploads/2026/12/17981062754407.pdf)
+- [View (1 MB)](https://cdn.s3waas.gov.in/s3fc3cf452d3da8402bebb765225ce8c0e/uploads/2026/12/17981050144525.pdf)
+- [View (5 MB)](https://cdn.s3waas.gov.in/s3fc3cf452d3da8402bebb765225ce8c0e/uploads/2026/12/17979393838630.pdf)
+
+### Dakshin Dinajpur (South Dinajpur) district court (West Bengal, district)
+- [View (787 KB)](https://cdnbbsr.s3waas.gov.in/s3ec019cb9ed4f35cf7c2f295cc2bc6f73/uploads/2026/12/2026122482.pdf)
+
+### Paschim Medinipur (West Medinipur) district (West Bengal, district)
+- [Click here to Download attachment for details](https://cdn.s3waas.gov.in/s319ca14e7ea6328a42e0eb13d585e4c22/uploads/2026/12/17981017491817.pdf)
+
+### Purba Medinipur (East Medinipur) district (West Bengal, district)
+- [View (8 MB)](https://cdn.s3waas.gov.in/s373278a4a86960eeb576a8fd4c9ec6997/uploads/2026/12/17981031535847.pdf)
 
 ## Pages the check couldn't read
 Some government sites block automated visits or visits from outside India. These need a look by hand.
@@ -266,6 +363,7 @@ Some government sites block automated visits or visits from outside India. These
 - DoPT central vacancy circulars: https://vacancy.dopt.gov.in/ (URLError: <urlopen error timed out>)
 - Employment News: https://www.employmentnews.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f)
 - Railway Recruitment Boards: https://www.rrbcdg.gov.in/ (URLError: <urlopen error timed out>)
+- IBPS (public sector banks): https://www.ibps.in/ (URLError: <urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1081)>)
 - Join Indian Army: https://joinindianarmy.nic.in/ (URLError: <urlopen error timed out>)
 - Join Indian Navy: https://www.joinindiannavy.gov.in/ (URLError: <urlopen error timed out>)
 - Indian Air Force Agniveervayu: https://agnipathvayu.cdac.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
@@ -273,7 +371,7 @@ Some government sites block automated visits or visits from outside India. These
 - Border Security Force: https://bsf.mha.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
 - ITBP recruitment: https://recruitment.itbpolice.nic.in/ (URLError: <urlopen error timed out>)
 - ESIC recruitment: https://www.esic.gov.in/recruitments (URLError: <urlopen error timed out>)
-- Navodaya Vidyalaya Samiti: https://navodaya.gov.in/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- Navodaya Vidyalaya Samiti: https://navodaya.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
 - Apprenticeship India portal: https://www.apprenticeshipindia.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
 - National Apprenticeship Training Scheme: https://nats.education.gov.in/ (URLError: <urlopen error timed out>)
 - DRDO careers: https://www.drdo.gov.in/drdo/careers (URLError: <urlopen error [Errno 111] Connection refused>)
@@ -288,9 +386,9 @@ Some government sites block automated visits or visits from outside India. These
 - GPSC: https://gpsc.gujarat.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
 - GSSSB: https://gsssb.gujarat.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
 - HPSC: https://hpsc.gov.in/ (URLError: <urlopen error timed out>)
-- HPPSC: https://hppsc.hp.gov.in/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- HPPSC: https://hppsc.hp.gov.in/ (URLError: <urlopen error timed out>)
 - JSSC: https://jssc.jharkhand.gov.in/ (URLError: <urlopen error timed out>)
-- KPSC: https://kpsc.kar.nic.in/ (URLError: <urlopen error timed out>)
+- KPSC: https://kpsc.kar.nic.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>)
 - Karnataka Examinations Authority: https://cetonline.karnataka.gov.in/kea/ (URLError: <urlopen error timed out>)
 - Kerala PSC: https://www.keralapsc.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
 - MPPSC: https://mppsc.mp.gov.in/ (URLError: <urlopen error timed out>)
@@ -326,6 +424,7 @@ Some government sites block automated visits or visits from outside India. These
 - AP Health, Medical and Family Welfare: https://hmfw.ap.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>)
 - High Court for Telangana: https://tshc.gov.in/ (URLError: <urlopen error timed out>)
 - Assam State Level Police Recruitment Board: https://slprbassam.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
+- National Health Mission, Assam: https://nhm.assam.gov.in/ (URLError: <urlopen error timed out>)
 - Gauhati High Court: https://ghconline.gov.in/ (URLError: <urlopen error timed out>)
 - Bihar Police Subordinate Services Commission: https://bpssc.bihar.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>)
 - State Health Society, Bihar: https://shsbihar.gov.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
@@ -337,7 +436,7 @@ Some government sites block automated visits or visits from outside India. These
 - National Health Mission, Haryana: https://nhmharyana.gov.in/ (URLError: <urlopen error timed out>)
 - Punjab and Haryana High Court: https://highcourtchd.gov.in/ (URLError: <urlopen error [Errno 111] Connection refused>)
 - HP Rajya Chayan Aayog: https://hprca.hp.gov.in/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
-- National Health Mission, Himachal Pradesh: https://nhm.hp.gov.in/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- National Health Mission, Himachal Pradesh: https://nhm.hp.gov.in/ (URLError: <urlopen error timed out>)
 - Jharkhand Police: https://jhpolice.gov.in/ (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>)
 - Jharkhand Rural Health Mission: https://jrhms.jharkhand.gov.in/ (URLError: <urlopen error timed out>)
 - Jharkhand High Court: https://jharkhandhighcourt.nic.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
@@ -357,7 +456,6 @@ Some government sites block automated visits or visits from outside India. These
 - National Health Mission, Punjab: https://nhm.punjab.gov.in/ (URLError: <urlopen error timed out>)
 - Rajasthan Police: https://police.rajasthan.gov.in/ (URLError: <urlopen error timed out>)
 - Rajasthan Medical, Health and Family Welfare: https://rajswasthya.rajasthan.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
-- Rajasthan High Court: https://hcraj.nic.in/ (URLError: <urlopen error [Errno 104] Connection reset by peer>)
 - Rajasthan Rural Development and Panchayati Raj: https://rdprd.rajasthan.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
 - TN Medical Services Recruitment Board: https://www.mrb.tn.gov.in/ (URLError: <urlopen error timed out>)
 - TN Teachers Recruitment Board: https://www.trb.tn.gov.in/ (URLError: <urlopen error timed out>)
@@ -368,9 +466,9 @@ Some government sites block automated visits or visits from outside India. These
 - West Bengal Police Recruitment Board: https://prb.wb.gov.in/ (URLError: <urlopen error timed out>)
 - West Bengal Health Recruitment Board: https://www.wbhrb.in/ (URLError: <urlopen error [Errno -5] No address associated with hostname>)
 - Calcutta High Court: https://www.calcuttahighcourt.gov.in/ (URLError: <urlopen error timed out>)
+- Delhi Police recruitment: https://delhipolice.gov.in/ (URLError: <urlopen error [Errno 104] Connection reset by peer>)
 - J&K Police: https://jkpolice.gov.in/ (URLError: <urlopen error timed out>)
 - Goa Staff Selection Commission: https://goassc.gov.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
-- Manipur Police: https://manipurpolice.gov.in/ (URLError: <urlopen error [Errno 111] Connection refused>)
 - Mizoram Police: https://police.mizoram.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
 - Sikkim Police: https://sikkimpolice.nic.in/ (URLError: <urlopen error timed out>)
 - Arunachal Pradesh Police: https://arunpol.nic.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
@@ -384,7 +482,12 @@ Some government sites block automated visits or visits from outside India. These
 - Thane Municipal Corporation: https://thanecity.gov.in/ (URLError: <urlopen error timed out>)
 - Nashik Municipal Corporation: https://nmc.gov.in/ (URLError: <urlopen error timed out>)
 - Indore Municipal Corporation: https://imc.mp.gov.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
-- Ahmedabad district: https://ahmedabad.nic.in/notice_category/recruitment/ (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>)
+- Ulhasnagar Municipal Corporation recruitment: https://www.umc.gov.in/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- Jashpur district court: https://jashpur.dcourts.gov.in/notice-category/recruitments/ (ConnectionResetError: [Errno 104] Connection reset by peer)
+- Kabirdham (Kawardha) district court: https://kabirdham.dcourts.gov.in/notice-category/recruitments/ (ConnectionResetError: [Errno 104] Connection reset by peer)
+- Shivamogga (Shimoga) district: https://shivamogga.nic.in/notice_category/recruitment/ (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>)
+- Kendrapara district court: https://kendrapara.dcourts.gov.in/notice-category/recruitments/ (ConnectionResetError: [Errno 104] Connection reset by peer)
+- Nabarangpur district court: https://nabarangpur.dcourts.gov.in/notice-category/recruitments/ (ConnectionResetError: [Errno 104] Connection reset by peer)
 
 ## Pages that opened but showed no notice links
 These pages may build their content with JavaScript, so this check can't see their notices.
@@ -394,14 +497,12 @@ These pages may build their content with JavaScript, so this check can't see the
 - Brihanmumbai Municipal Corporation: https://portal.mcgm.gov.in/
 - Municipal Corporation of Delhi: https://mcdonline.nic.in/
 - Airports Authority of India careers: https://www.aai.aero/en/careers/recruitment
-- National Testing Agency: https://nta.ac.in/
 - NHAI vacancies: https://nhai.gov.in/
 - Telangana State Level Police Recruitment Board: https://www.tgprb.in/
 - Telangana Medical Health Services Recruitment Board: https://mhsrb.telangana.gov.in/
 - Chhattisgarh health department: https://cghealth.nic.in/
 - Kolkata Municipal Corporation: https://www.kmcgov.in/
 - Navi Mumbai Municipal Corporation recruitment: https://www.nmmc.gov.in/
-- Ulhasnagar Municipal Corporation recruitment: https://www.umc.gov.in/
 - Chandrapur Municipal Corporation recruitment: https://www.cmcchandrapur.com/
 - Maharashtra Forest Department recruitment: https://mahaforest.gov.in/
 - Maha Metro recruitment: https://www.mahametro.org/
@@ -409,4 +510,7 @@ These pages may build their content with JavaScript, so this check can't see the
 - Maharashtra Land Records recruitment: https://mahabhumi.gov.in/
 - Agriculture Department, Maharashtra recruitment: https://agri.maharashtra.gov.in/
 - Mumbai Port Authority recruitment: https://mumbaiport.gov.in/
+
+## Pages read for the first time
+- Manipur Police: 5 notice links remembered; new ones will show from the next run
 
