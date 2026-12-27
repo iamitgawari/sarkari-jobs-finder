@@ -1,127 +1,122 @@
-# Daily listings check, 26 Dec 2026
+# Daily listings check, 27 Dec 2026
 
-- New notice links to review: **86**
-- Pages that couldn't be read: **128** of 1285
-- Official notices now on the site's notice list: 183
-- Listings closing within 3 days: 8; closed (hidden on the site): 6; removed from jobs.json: 0
+- New notice links to review: **56**
+- Pages that couldn't be read: **125** of 1285
+- Official notices now on the site's notice list: 185
+- Listings closing within 3 days: 10; closed (hidden on the site): 7; removed from jobs.json: 0
 
 ## New notices since the last check
 Open each one. If it is a real, open vacancy, add it to `jobs.json` with its official notice link and last date.
 
-### IBPS (public sector banks) (All India, central)
-- [Canara Bank Engagement to the posts of Internal Ombudsman and Chief Digital Officer on Contract Basis Registration From 24-Dec-2026](https://ibpsreg.ibps.in/cabocdonov26/)
-- [RCF Recruitment for the post of Officer (Finance) E1 Grade Registration From 24-Dec-2026](https://ibpsreg.ibps.in/rcffodec26/)
+### Border Security Force (All India, central)
+- [NOTICE INVITING QUOTATION , BORDER SECURITY FORCE, PUSHPA BHAVAN, MADANGIR-11447](https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1798025540.pdf)
+- [NOTICE: CONDUCT OF 3rd PHASE OF EXAM FOR ONGOING RECRUITMENT FOR VARIOUS GROUP- C POSTs OF AIR WING IN BSF-202424.12.2026](https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1798112885.pdf)
 
-### SBI careers (All India, central)
-- [Contact Us](https://sbi.co.in/web/careers/post-your-query)
-- [Recruitment Results](https://sbi.co.in/web/careers/recruitment-results)
-- [Recruitment Results & Archive](https://sbi.co.in/web/careers/recruitment-results-archive)
-- [RECRUITMENT RESULTS](https://sbi.co.in/en/web/careers/recruitment-results)
-- [RECRUITMENT ARCHIVE](https://sbi.co.in/en/web/careers/recruitment-results-archive)
+### CISF (All India, central)
+- [एनएसजी कमांडो रूपांतरण पाठ्यक्रम](https://cisf.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/nsg_depu.pdf)
+
+### TGPSC (Telangana, state)
+- [APPLICATION FOR VARIOUS TECHNICAL POSTS (08/G/MS/2026)](https://application.tgpsc.gov.in/CandidateEntryG082026)
 
 ### UPPSC (Uttar Pradesh, state)
-- [General Notice - Corrigendum](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdU1rAfXJ9TC9)
-- [24 Jan 2027 General Notice - Corrigendum](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdWW7gZ/tLptc)
+- [13 Dec 2027 RESULT OF ADVT. NO. D-1/E-1/2026,MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)/ASSISTANT PROFESSOR EMERGENCY MEDICINE, S-08/43](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagn3Lnqaz4gdqx9TZEVjD3pj)
 
-### National Testing Agency (All India, central)
-- [Read More](https://nta.ac.in/Download/Notice/Notice_20261225195503.pdf)
+### Coal India careers (All India, central)
+- [Notice regarding engagement of PMIS Interns at CIL HQ | December 2026](https://d3u7ubx0okog7j.cloudfront.net/documents/PMIS_Notice_Dated_17-12-2026_website.pdf)
 
 ### High Court of Andhra Pradesh (Andhra Pradesh, state)
-- [Tenders are invited from differently-abled persons for the establishment and operation of the Mitti Café, on a temporary basis, in the vacant place of about 150](https://aphc.gov.in/docs/tender_1798189954_5512.pdf)
-- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/sci/eng/250315163314_eng.pdf)
-- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/sci/tel/250315163314_tel.pdf)
-- [Judgment](https://digi-services.aphc.ap.gov.in/citation_files/202100059142024_2.pdf)
-- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/tel/202100059142024_2.pdf)
+- [View Full Judgment](https://aphc.gov.in/docs/circulated_judgements/judgment_Civil Appeal_40_2026.pdf)
+- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/sci/eng/231118150308_eng.pdf)
+- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/sci/tel/231118150308_tel.pdf)
+- [Judgment](https://digi-services.aphc.ap.gov.in/citation_files/202100012282020_3.pdf)
+- [Judgment](https://digi-services.aphc.ap.gov.in/eaphcr/docs/tel/202100012282020_3.pdf)
 
-### Mira-Bhayandar Municipal Corporation recruitment (Maharashtra, city)
-- [शासनाच्या आयुष्मान भारत योजने अंतर्गत महानगरपालिका क्षेत्रातील नोंदणीकृत खाजगी रुग्णालयांची यादी बाबत_1812](https://mbmc.gov.in/assets/uploads/खाजगी रुग्णालयांची यादी बाबत_1812.pdf)
+### Delhi High Court recruitment (Delhi, state)
+- [O.M.P. (T) (COMM.) - 115/2026, M/S INTERCORP INDUSTRIES LTD. Vs STATE OF ARUNACHAL PRADESH AND ANR, Judgment date 24.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/75224122026OMPTCOMM1152026_214915.pdf)
+- [O.M.P. (COMM) - 401/2025, PULIN COMTRADE LIMITED Vs THE HANDICRAFTS AND HANDLOOMS EXPORTS CORPORATION OF INDIA LTD, Judgment date 24.12.2026](https://delhihighcourt.nic.in/app/showFileJudgment/75224122026OMPCOMM4012025_215228.pdf)
+- [RE-NOTICE INVITING SEALED QUOTATIONS FOR PURCHASE OF DAMPNER WITH SPONGE (STAR BRAND DELUXE) FOR THE USE OF THIS COURT. [WITH VALIDITY OF RATES FOR A PERIOD OF ](https://delhihighcourt.nic.in/files/2026-12/tender_no._23018_24.12.2026.pdf)
 
-### Maharashtra Prisons recruitment (Maharashtra, state)
-- [नागपूर मध्यवर्ती कारागृहातील शिवणकाम विभागाकरीता कच्चा माल दरपत्रकाद्वारे खरेदीकरणेबाबत](https://mahaprisons.gov.in/notice/%e0%a4%a8%e0%a4%be%e0%a4%97%e0%a4%aa%e0%a5%82%e0%a4%b0-%e0%a4%ae%e0%a4%a7%e0%a5%8d%e0%a4%af%e0%a4%b5%e0%a4%b0%e0%a5%8d%e0%a4%a4%e0%a5%80-%e0%a4%95%e0%a4%be%e0%a4%b0%e0%a4%be%e0%a4%97%e0%a5%83-10/)
-- [नागपूर मध्यवर्ती कारागृहातील विणकाम विभागाकरीता कच्चा माल दरपत्रकाद्वारे खरेदी करणेबाबत](https://mahaprisons.gov.in/notice/%e0%a4%a8%e0%a4%be%e0%a4%97%e0%a4%aa%e0%a5%82%e0%a4%b0-%e0%a4%ae%e0%a4%a7%e0%a5%8d%e0%a4%af%e0%a4%b5%e0%a4%b0%e0%a5%8d%e0%a4%a4%e0%a5%80-%e0%a4%95%e0%a4%be%e0%a4%b0%e0%a4%be%e0%a4%97%e0%a5%83-9/)
-- [नागपूर मध्यवर्ती कारागृहातील सुतारकाम विभागाकरीता कच्चा माल दरपत्रकाद्वारे खरेदी करणेबाबत](https://mahaprisons.gov.in/notice/%e0%a4%a8%e0%a4%be%e0%a4%97%e0%a4%aa%e0%a5%82%e0%a4%b0-%e0%a4%ae%e0%a4%a7%e0%a5%8d%e0%a4%af%e0%a4%b5%e0%a4%b0%e0%a5%8d%e0%a4%a4%e0%a5%80-%e0%a4%95%e0%a4%be%e0%a4%b0%e0%a4%be%e0%a4%97%e0%a5%83-8/)
-- [नागपूर मध्यवर्ती कारागृहातील लोहारकाम विभागाकरीता कच्चा माल दरपत्रकाद्वारे खरेदीकरीता करणेबाबत](https://mahaprisons.gov.in/notice/%e0%a4%a8%e0%a4%be%e0%a4%97%e0%a4%aa%e0%a5%82%e0%a4%b0-%e0%a4%ae%e0%a4%a7%e0%a5%8d%e0%a4%af%e0%a4%b5%e0%a4%b0%e0%a5%8d%e0%a4%a4%e0%a5%80-%e0%a4%95%e0%a4%be%e0%a4%b0%e0%a4%be%e0%a4%97%e0%a5%83-7/)
-- [नागपूर मध्यवर्ती कारागृहातील कार वॉशिंग विभागासाठी आवश्यक कच्च्या मालाची दरपत्रकाद्वारे खरेदी करण्याबाबतची जाहिरात](https://mahaprisons.gov.in/notice/%e0%a4%a8%e0%a4%be%e0%a4%97%e0%a4%aa%e0%a5%82%e0%a4%b0-%e0%a4%ae%e0%a4%a7%e0%a5%8d%e0%a4%af%e0%a4%b5%e0%a4%b0%e0%a5%8d%e0%a4%a4%e0%a5%80-%e0%a4%95%e0%a4%be%e0%a4%b0%e0%a4%be%e0%a4%97%e0%a5%83/)
+### RCF recruitment (Maharashtra, central)
+- [CONTRACT TO CARRY OUT TOTAL LAND SURVEY, AT RCF THAL New](https://www.rcfltd.com/tender/list/10822)
 
-### MPKV Rahuri recruitment (Maharashtra, state)
-- [More Details](https://mpkv.ac.in/Uploads/Weather/20261226_092930_0ea7d3e245d7f81561836472a696a7f1.pdf)
+### Kurnool district (Andhra Pradesh, district)
+- [View (1 MB)](https://cdn.s3waas.gov.in/s37f24d240521d99071c93af3917215ef7/uploads/2026/12/17982935049525.pdf)
 
-### Bastar district (Chhattisgarh, district)
-- [View (769 KB)](https://cdn.s3waas.gov.in/s324681928425f5a9133504de568f5f6df/uploads/2026/12/17981892532482.pdf)
-- [संशोधित प्रवीण्य-चयन सूची (462 KB)](https://cdn.s3waas.gov.in/s324681928425f5a9133504de568f5f6df/uploads/2026/12/17981892857859.pdf)
+### Saran district (Bihar, district)
+- [View (1 MB)](https://cdn.s3waas.gov.in/s3a49e9411d64ff53eccfdd09ad10a15b3/uploads/2026/12/17982815167664.pdf)
+
+### Chandigarh district court (Chandigarh, district)
+- [Eligible candidates for the post of Chowkidar](https://cdnbbsr.s3waas.gov.in/s3ec014db0f8b0fc895da263fd77fc8aec/uploads/2026/12/2026122674.pdf)
+- [Eligible candidates for the post of Gate Keeper](https://cdnbbsr.s3waas.gov.in/s3ec014db0f8b0fc895da263fd77fc8aec/uploads/2026/12/2026122680.pdf)
+- [Eligible candidates for the post of Parking Attendant](https://cdnbbsr.s3waas.gov.in/s3ec014db0f8b0fc895da263fd77fc8aec/uploads/2026/12/2026122656.pdf)
+- [List of Ineligible candidates](https://cdnbbsr.s3waas.gov.in/s3ec014db0f8b0fc895da263fd77fc8aec/uploads/2026/12/2026122663.pdf)
+- [Received after due date](https://cdnbbsr.s3waas.gov.in/s3ec014db0f8b0fc895da263fd77fc8aec/uploads/2026/12/2026122645.pdf)
+
+### Bilaspur district court (Chhattisgarh, district)
+- [View (1 MB)](https://cdnbbsr.s3waas.gov.in/s3ec011706f191d760c78dfcec5012e43b/uploads/2026/12/2026122638.pdf)
 
 ### Durg district (Chhattisgarh, district)
-- [View (213 KB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982106389641.pdf)
-- [Dawa Apati nirakaran – Ward Assistant & Attendent (NMHP) (1 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982106927232.pdf)
-- [DAWA NIRAKARAN SUCHI – TBHV (NTEP) (2 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982106933701.pdf)
-- [AFTER DAWA SUCHI – STS (NTEP)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982106977741.pdf)
-- [DAWA NIRAKARAN SUCHI – STS (NTEP) (877 KB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982106978295.pdf)
-- [Dawapatti Nirakaran suchi – Nursing Officer & Staff Nurse (NHM,NUHM,UAAM,SNCU,NBSU)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982106996675.pdf)
-- [AFTER DAWA APATI PATRA-APATRA SUCHI – NURSING OFFICER (PAGE NO – 51 TO 70)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107029767.pdf)
-- [AFTER DAWA APATI PATRA-APATRA SUCHI – NURSING OFFICER (PAGE N0- 31 TO 50)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107043554.pdf)
-- [AFTER DAW APATI PATRA-APATRA SUCHI – NURSING OFFICER (PAGE NO – 201 TO 220)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107064988.pdf)
-- [AFTER DAW APATI PATRA-APATRA SUCHI – NURSING OFFICER (PAGE NO – 221 TO 240)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107082335.pdf)
-- [AFTER DAW APATI PATRA-APATRA SUCHI – NURSING OFFICER (PAGE NO – 241 TO 261)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107102362.pdf)
-- [AFTER DAW APATI PATRA-APATRA SUCHI – NURSING OFFICER (PAGE NO – 161 TO 180)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107131211.pdf)
-- [AFTER DAW APATI PATRA-APATRA SUCHI – NURSING OFFICER (PAGE NO – 141 TO 160)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107143449.pdf)
-- [AFTER DAW APATI PATRA-APATRA SUCHI – NURSING OFFICER (PAGE NO – 121 TO 140)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107172016.pdf)
-- [AFTER DAW APATI PATRA-APATRA SUCHI – NURSING OFFICER (PAGE NO – 71 TO 100)_compressed (6 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107212557.pdf)
-- [JSA – AFTER DAWA SUCHI (PAGE NO 261 TO 278)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107311506.pdf)
-- [JSA – AFTER DAWA SUCHI (PAGE NO 221 TO 240)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107331428.pdf)
-- [JSA – AFTER DAWA SUCHI (PAGE NO 177 TO 200)_compressed (5 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107345114.pdf)
-- [JSA – AFTER DAWA SUCHI (PAGE NO 201 TO 220)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107368743.pdf)
-- [JSA – AFTER DAWA SUCHI (PAGE NO 151 TO 176)_compressed (5 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107382126.pdf)
-- [JSA – AFTER DAWA SUCHI (PAGE NO 121 TO 150)_compressed (6 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107441891.pdf)
-- [JSA – AFTER DAWA SUCHI (PAGE NO 61 TO 90)_compressed (6 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107537921.pdf)
-- [JSA – AFTER DAWA SUCHI (PAGE NO 01 TO 20)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107614410.pdf)
-- [DAWA APATI NIRAKARAN SUCHI – ANM (NHM) (7 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107641794.pdf)
-- [AFTER DAWA SUCHI – CLASS IV ( PAGE NO 161 TO 171) (9 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107683066.pdf)
-- [DAWAPATTI Nirakaran List- Class IV UAAM (NUHM) (5 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107715632.pdf)
-- [AFTER DAWA PATRA-APATRA SUCI- ANM (NHM) PAGE NO -19 TO 36_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107735084.pdf)
-- [AFTER DAWA PATRA -APATRA SUCHI – ANM (NHM) PAGE NO – 01 TO 18_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107758753.pdf)
-- [AFTER DAWA SUCHI – CLASS IV ( PAGE NO 141 TO 160)_compressed (1) (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107774589.pdf)
-- [AFTER DAWA SUCHI – CLASS IV ( PAGE NO 141 TO 160)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107798512.pdf)
-- [AFTER DAWA SUCHI – CLASS IV ( PAGE NO 121 TO 140)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107817974.pdf)
-- [AFTER DAWA SUCHI – CLASS IV ( PAGE NO 101 TO 120)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107836912.pdf)
-- [AFTER DAWA SUCHI – CLASS IV ( PAGE NO 81 TO 100)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107851364.pdf)
-- [AFTER DAWA SUCHI – CLASS IV ( PAGE NO 41 TO 60)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107898349.pdf)
-- [AFTER DAWA SUCHI – CLASS IV ( PAGE NO 21 TO 40)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107916130.pdf)
-- [AFTER DAWA SUCHI – CLASS IV ( PAGE NO 01 TO 20)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982107939252.pdf)
-- [JSA91-120 (6 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982652726377.pdf)
-- [After dawa suchi – Ward Assistant & Attendent (NMHP) (8 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982652637480.pdf)
-- [AFTER DAWA SUCHI – TBHV (NTEP)_compressed (5 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982652531532.pdf)
-- [AFTER DAWA SUCHI – CLASS IV ( PAGE NO 61 TO 80)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982652457646.pdf)
-- …and 8 more on https://durg.gov.in/notice_category/recruitment/
+- [JSA – AFTER DAWA SUCHI (PAGE NO 41 TO 60)_compressed (4 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982697978703.pdf)
+- [JSA – AFTER DAWA SUCHI (PAGE NO 91 TO 120)_compressed (6 MB)](https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982703926913.pdf)
 
-### Kabirdham (Kawardha) district court (Chhattisgarh, district)
-- [SELECTION_LIST_AND_WAITING_LIST](https://cdnbbsr.s3waas.gov.in/s3ec0337d0b499fb84a552c17fcbb1442d/uploads/2026/12/2026122473.pdf)
-- [MERIT_LIST](https://cdnbbsr.s3waas.gov.in/s3ec0337d0b499fb84a552c17fcbb1442d/uploads/2026/12/2026122463.pdf)
+### Bilaspur district court (Himachal Pradesh, district)
+- [View (1 MB)](https://cdnbbsr.s3waas.gov.in/s3ec011706f191d760c78dfcec5012e43b/uploads/2026/12/2026122638.pdf)
 
-### Deoghar district (Jharkhand, district)
-- [View (313 KB)](https://cdn.s3waas.gov.in/s3559cb990c9dffd8675f6bc2186971dc2/uploads/2026/12/17982613868290.pdf)
-- [View (1 MB)](https://cdn.s3waas.gov.in/s3559cb990c9dffd8675f6bc2186971dc2/uploads/2026/12/17982612067903.pdf)
+### Hamirpur district (Himachal Pradesh, district)
+- [View (268 KB)](https://cdn.s3waas.gov.in/s3115f89503138416a242f40fb7d7f338e/uploads/2026/12/17962925048433.pdf)
+- [Result (189 KB)](https://cdn.s3waas.gov.in/s3115f89503138416a242f40fb7d7f338e/uploads/2026/12/17982719836960.pdf)
 
-### Shivamogga (Shimoga) district (Karnataka, district)
-- [View (2 MB)](https://cdn.s3waas.gov.in/s3d4c2e4a3297fe25a71d030b67eb83bfc/uploads/2026/12/17981300362868.pdf)
+### Godda district (Jharkhand, district)
+- [View (1 MB)](https://cdn.s3waas.gov.in/s31ff1de774005f8da13f42943881c655f/uploads/2026/12/17982837601914.pdf)
 
-### Shivamogga (Shimoga) district court (Karnataka, district)
-- [PLV notification 2027](https://cdnbbsr.s3waas.gov.in/s3ec0321c5bba1dd6aed9ab48c2b34c1a0/uploads/2026/12/2026122691.pdf)
+### Hazaribag district (Jharkhand, district)
+- [View (5 MB)](https://cdn.s3waas.gov.in/s3ed265bc903a5a097f61d3ec064d96d2e/uploads/2026/12/17982793234760.pdf)
+- [List of Applicant (3 MB)](https://cdn.s3waas.gov.in/s3ed265bc903a5a097f61d3ec064d96d2e/uploads/2026/12/17982793435113.pdf)
 
-### Nagpur district (Maharashtra, district)
-- [View (821 KB)](https://cdn.s3waas.gov.in/s3d1f491a404d6854880943e5c3cd9ca25/uploads/2026/12/17980253334943.pdf)
+### Latehar district (Jharkhand, district)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s3ba2fd310dcaa8781a9a652a31baf3c68/uploads/2026/12/17982713178777.pdf)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s3ba2fd310dcaa8781a9a652a31baf3c68/uploads/2026/12/17982709014535.pdf)
 
-### Karur district (Tamil Nadu, district)
-- [View (1 MB)](https://cdn.s3waas.gov.in/s3bbf94b34eb32268ada57a3be5062fe7d/uploads/2026/12/17982604983042.pdf)
-- [View (248 KB)](https://cdn.s3waas.gov.in/s3bbf94b34eb32268ada57a3be5062fe7d/uploads/2026/12/17982602401792.pdf)
+### Pakur district (Jharkhand, district)
+- [correction (337 KB)](https://cdn.s3waas.gov.in/s3df877f3865752637daa540ea9cbc474f/uploads/2026/11/17982672825499.pdf)
 
-### Wanaparthy district (Telangana, district)
-- [View (894 KB)](https://cdn.s3waas.gov.in/s3fa7cdfad1a5aaf8370ebeda47a1ff1c3/uploads/2026/12/17974003058188.pdf)
-- [Press Note (306 KB)](https://cdn.s3waas.gov.in/s3fa7cdfad1a5aaf8370ebeda47a1ff1c3/uploads/2026/12/17974004318988.pdf)
-- [SRD telugu Application Form (1 MB)](https://cdn.s3waas.gov.in/s3fa7cdfad1a5aaf8370ebeda47a1ff1c3/uploads/2026/12/17976631077623.pdf)
-- [SRD English Application Form (316 KB)](https://cdn.s3waas.gov.in/s3fa7cdfad1a5aaf8370ebeda47a1ff1c3/uploads/2026/12/17976669095493.pdf)
+### Bhandara district (Maharashtra, district)
+- [View (479 KB)](https://cdn.s3waas.gov.in/s3a8baa56554f96369ab93e4f3bb068c22/uploads/2026/12/17981090428652.pdf)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s3a8baa56554f96369ab93e4f3bb068c22/uploads/2026/12/17980236797927.pdf)
+- [View (194 KB)](https://cdn.s3waas.gov.in/s3a8baa56554f96369ab93e4f3bb068c22/uploads/2026/12/17979355216502.pdf)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s3a8baa56554f96369ab93e4f3bb068c22/uploads/2026/12/17978362895009.pdf)
+- [View (4 MB)](https://cdn.s3waas.gov.in/s3a8baa56554f96369ab93e4f3bb068c22/uploads/2026/12/17975825267875.pdf)
+
+### Vellore district (Tamil Nadu, district)
+- [View (2 MB)](https://cdn.s3waas.gov.in/s31651cf0d2f737d7adeab84d339dbabd3/uploads/2026/12/17982806675583.pdf)
+
+### Ballia district (Uttar Pradesh, district)
+- [View (81 KB)](https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/12/17982775382272.pdf)
+
+### Deoria district (Uttar Pradesh, district)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s39872ed9fc22fc182d371c3e9ed316094/uploads/2026/12/17982772253908.pdf)
+
+### Hamirpur district (Uttar Pradesh, district)
+- [View (268 KB)](https://cdn.s3waas.gov.in/s3115f89503138416a242f40fb7d7f338e/uploads/2026/12/17962925048433.pdf)
+- [Result (189 KB)](https://cdn.s3waas.gov.in/s3115f89503138416a242f40fb7d7f338e/uploads/2026/12/17982719836960.pdf)
+
+### Jalaun district (Uttar Pradesh, district)
+- [View (832 KB)](https://cdn.s3waas.gov.in/s34c5bde74a8f110656874902f07378009/uploads/2026/12/17982863272278.pdf)
 
 ### Maharajganj district (Uttar Pradesh, district)
-- [View (1 MB)](https://cdn.s3waas.gov.in/s3eecca5b6365d9607ee5a9d336962c534/uploads/2026/12/17982646037250.pdf)
+- [View (2 MB)](https://cdn.s3waas.gov.in/s3eecca5b6365d9607ee5a9d336962c534/uploads/2026/12/17982713084570.pdf)
+
+### Birbhum district (West Bengal, district)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s3fc3cf452d3da8402bebb765225ce8c0e/uploads/2026/12/17982208134359.pdf)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s3fc3cf452d3da8402bebb765225ce8c0e/uploads/2026/12/17982202306170.pdf)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s3fc3cf452d3da8402bebb765225ce8c0e/uploads/2026/12/17982196147617.pdf)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s3fc3cf452d3da8402bebb765225ce8c0e/uploads/2026/12/17982192395630.pdf)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s3fc3cf452d3da8402bebb765225ce8c0e/uploads/2026/12/17982188266667.pdf)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s3fc3cf452d3da8402bebb765225ce8c0e/uploads/2026/12/17982184093162.pdf)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s3fc3cf452d3da8402bebb765225ce8c0e/uploads/2026/12/17982180714456.pdf)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s3fc3cf452d3da8402bebb765225ce8c0e/uploads/2026/12/17982102316513.pdf)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s3fc3cf452d3da8402bebb765225ce8c0e/uploads/2026/12/17982098523148.pdf)
+- [View (3 MB)](https://cdn.s3waas.gov.in/s3fc3cf452d3da8402bebb765225ce8c0e/uploads/2026/12/17982095345444.pdf)
 
 ## Pages the check couldn't read
 Some government sites block automated visits or visits from outside India. These need a look by hand.
@@ -133,7 +128,6 @@ Some government sites block automated visits or visits from outside India. These
 - Join Indian Navy: https://www.joinindiannavy.gov.in/ (URLError: <urlopen error timed out>)
 - Indian Air Force Agniveervayu: https://agnipathvayu.cdac.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
 - Indian Coast Guard: https://joinindiancoastguard.cdac.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
-- Border Security Force: https://bsf.mha.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
 - ITBP recruitment: https://recruitment.itbpolice.nic.in/ (URLError: <urlopen error timed out>)
 - ESIC recruitment: https://www.esic.gov.in/recruitments (URLError: <urlopen error timed out>)
 - Navodaya Vidyalaya Samiti: https://navodaya.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
@@ -142,7 +136,7 @@ Some government sites block automated visits or visits from outside India. These
 - DRDO careers: https://www.drdo.gov.in/drdo/careers (URLError: <urlopen error [Errno 111] Connection refused>)
 - BHEL careers: https://careers.bhel.in/ (HTTPError: HTTP Error 403: Forbidden)
 - NTPC careers: https://careers.ntpc.co.in/ (HTTPError: HTTP Error 403: Forbidden)
-- APPSC: https://psc.ap.gov.in/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- APPSC: https://psc.ap.gov.in/ (URLError: <urlopen error timed out>)
 - Arunachal PSC: https://appsc.gov.in/ (URLError: <urlopen error timed out>)
 - Assam PSC: https://apsc.nic.in/ (URLError: <urlopen error timed out>)
 - Bihar SSC: https://bssc.bihar.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
@@ -151,7 +145,7 @@ Some government sites block automated visits or visits from outside India. These
 - GPSC: https://gpsc.gujarat.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
 - GSSSB: https://gsssb.gujarat.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
 - HPSC: https://hpsc.gov.in/ (URLError: <urlopen error timed out>)
-- HPPSC: https://hppsc.hp.gov.in/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- HPPSC: https://hppsc.hp.gov.in/ (URLError: <urlopen error timed out>)
 - JSSC: https://jssc.jharkhand.gov.in/ (URLError: <urlopen error timed out>)
 - KPSC: https://kpsc.kar.nic.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>)
 - Karnataka Examinations Authority: https://cetonline.karnataka.gov.in/kea/ (URLError: <urlopen error timed out>)
@@ -168,25 +162,22 @@ Some government sites block automated visits or visits from outside India. These
 - Sikkim PSC: https://spsc.sikkim.gov.in/ (URLError: <urlopen error timed out>)
 - TNPSC: https://www.tnpsc.gov.in/ (URLError: <urlopen error timed out>)
 - TN Uniformed Services Recruitment Board: https://www.tnusrb.tn.gov.in/ (URLError: <urlopen error timed out>)
-- TGPSC: https://www.tgpsc.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
 - Tripura PSC: https://tpsc.tripura.gov.in/ (URLError: <urlopen error timed out>)
 - UPSSSC: https://upsssc.gov.in/ (URLError: <urlopen error timed out>)
 - UKPSC: https://psc.uk.gov.in/ (URLError: <urlopen error timed out>)
 - WBPSC: https://wbpsc.gov.in/ (URLError: <urlopen error timed out>)
 - JKPSC: https://jkpsc.nic.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
 - JKSSB: https://jkssb.nic.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
-- Pune Municipal Corporation: https://www.pmc.gov.in/en/recruitment (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- Pune Municipal Corporation: https://www.pmc.gov.in/en/recruitment (HTTPError: HTTP Error 404: Not Found)
 - Pimpri Chinchwad Municipal Corporation: https://www.pcmcindia.gov.in/ (URLError: <urlopen error timed out>)
 - Indian Oil careers: https://iocl.com/latest-job-opening (HTTPError: HTTP Error 307: Temporary Redirect)
 - ONGC careers: https://ongcindia.com/web/eng/careers (HTTPError: HTTP Error 404: )
 - SAIL careers: https://sail.co.in/en/career (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
-- Coal India careers: https://www.coalindia.in/career-cil/jobs-coal-india/ (HTTPError: HTTP Error 403: Forbidden)
-- LIC careers: https://licindia.in/careers (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>)
 - Indian Air Force careers: https://careerindianairforce.cdac.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
 - Assam Rifles: https://assamrifles.gov.in/ (URLError: <urlopen error timed out>)
 - EPFO recruitment: https://www.epfindia.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
 - NABARD careers: https://www.nabard.org/ (URLError: <urlopen error timed out>)
-- AP State Level Police Recruitment Board: https://slprb.ap.gov.in/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- AP State Level Police Recruitment Board: https://slprb.ap.gov.in/ (URLError: <urlopen error timed out>)
 - AP Health, Medical and Family Welfare: https://hmfw.ap.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>)
 - High Court for Telangana: https://tshc.gov.in/ (URLError: <urlopen error timed out>)
 - Assam State Level Police Recruitment Board: https://slprbassam.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
@@ -212,7 +203,7 @@ Some government sites block automated visits or visits from outside India. These
 - High Court of Kerala: https://hckrecruitment.keralacourts.in/ (URLError: <urlopen error timed out>)
 - MP Police: https://www.mppolice.gov.in/ (URLError: <urlopen error timed out>)
 - National Health Mission, Madhya Pradesh: https://www.nhmmp.gov.in/ (URLError: <urlopen error timed out>)
-- High Court of Madhya Pradesh: https://mphc.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
+- High Court of Madhya Pradesh: https://mphc.gov.in/ (URLError: <urlopen error timed out>)
 - Bombay High Court recruitment: https://bombayhighcourt.nic.in/recruitment.php (URLError: <urlopen error timed out>)
 - MSRTC: https://msrtc.maharashtra.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
 - MAHATRANSCO careers: https://www.mahatransco.in/ (URLError: <urlopen error timed out>)
@@ -222,11 +213,11 @@ Some government sites block automated visits or visits from outside India. These
 - National Health Mission, Punjab: https://nhm.punjab.gov.in/ (URLError: <urlopen error timed out>)
 - Rajasthan Police: https://police.rajasthan.gov.in/ (URLError: <urlopen error timed out>)
 - Rajasthan Medical, Health and Family Welfare: https://rajswasthya.rajasthan.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
-- Rajasthan Rural Development and Panchayati Raj: https://rdprd.rajasthan.gov.in/ (URLError: <urlopen error [Errno 101] Network is unreachable>)
+- Rajasthan Rural Development and Panchayati Raj: https://rdprd.rajasthan.gov.in/ (URLError: <urlopen error timed out>)
 - TN Medical Services Recruitment Board: https://www.mrb.tn.gov.in/ (URLError: <urlopen error timed out>)
 - TN Teachers Recruitment Board: https://www.trb.tn.gov.in/ (URLError: <urlopen error timed out>)
 - TN Rural Development and Panchayat Raj: https://www.tnrd.tn.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
-- Madras High Court: https://www.mhc.tn.gov.in/ (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>)
+- Madras High Court: https://www.mhc.tn.gov.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
 - Joint Recruitment Board Tripura: https://jrbt.tripura.gov.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
 - UP Education Service Selection Commission: https://upessc.up.gov.in/ (URLError: <urlopen error timed out>)
 - West Bengal Police Recruitment Board: https://prb.wb.gov.in/ (URLError: <urlopen error timed out>)
@@ -235,7 +226,6 @@ Some government sites block automated visits or visits from outside India. These
 - Delhi Police recruitment: https://delhipolice.gov.in/ (URLError: <urlopen error [Errno 104] Connection reset by peer>)
 - J&K Police: https://jkpolice.gov.in/ (URLError: <urlopen error timed out>)
 - Goa Staff Selection Commission: https://goassc.gov.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
-- Manipur Police: https://manipurpolice.gov.in/ (TimeoutError: The read operation timed out)
 - Mizoram Police: https://police.mizoram.gov.in/ (HTTPError: HTTP Error 403: Forbidden)
 - Sikkim Police: https://sikkimpolice.nic.in/ (URLError: <urlopen error timed out>)
 - Arunachal Pradesh Police: https://arunpol.nic.in/ (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.)
@@ -249,18 +239,22 @@ Some government sites block automated visits or visits from outside India. These
 - Thane Municipal Corporation: https://thanecity.gov.in/ (URLError: <urlopen error timed out>)
 - Nashik Municipal Corporation: https://nmc.gov.in/ (URLError: <urlopen error timed out>)
 - Indore Municipal Corporation: https://imc.mp.gov.in/ (URLError: <urlopen error [Errno -2] Name or service not known>)
-- MMRDA recruitment: https://mmrda.maharashtra.gov.in/ (URLError: <urlopen error timed out>)
+- MPKV Rahuri recruitment: https://mpkv.ac.in/ (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>)
 - Krishna district: https://krishna.ap.gov.in/notice_category/recruitment/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
-- Kurnool district: https://kurnool.nic.in/notice_category/recruitment/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
 - Prakasam district: https://prakasam.nic.in/notice_category/recruitment/ (URLError: <urlopen error [Errno -3] Temporary failure in name resolution>)
+- Nawada district court: https://nawada.dcourts.gov.in/notice-category/recruitments/ (ConnectionResetError: [Errno 104] Connection reset by peer)
+- Rohtas district court: https://rohtas.dcourts.gov.in/notice-category/recruitments/ (ConnectionResetError: [Errno 104] Connection reset by peer)
+- Pratapgarh district court: https://pratapgarh.dcourts.gov.in/notice-category/recruitments/ (ConnectionResetError: [Errno 104] Connection reset by peer)
 
 ## Pages that opened but showed no notice links
 These pages may build their content with JavaScript, so this check can't see their notices.
+- SBI careers: https://sbi.co.in/web/careers
 - RBI opportunities: https://opportunities.rbi.org.in/
 - MPSC advertisements: https://mpsc.gov.in/adv_notification/8
 - Brihanmumbai Municipal Corporation: https://portal.mcgm.gov.in/
 - Municipal Corporation of Delhi: https://mcdonline.nic.in/
 - Airports Authority of India careers: https://www.aai.aero/en/careers/recruitment
+- National Testing Agency: https://nta.ac.in/
 - NHAI vacancies: https://nhai.gov.in/
 - Telangana State Level Police Recruitment Board: https://www.tgprb.in/
 - Telangana Medical Health Services Recruitment Board: https://mhsrb.telangana.gov.in/
@@ -268,6 +262,7 @@ These pages may build their content with JavaScript, so this check can't see the
 - Kolkata Municipal Corporation: https://www.kmcgov.in/
 - Navi Mumbai Municipal Corporation recruitment: https://www.nmmc.gov.in/
 - Ulhasnagar Municipal Corporation recruitment: https://www.umc.gov.in/
+- Panvel Municipal Corporation recruitment: https://www.panvelcorporation.com/
 - Chandrapur Municipal Corporation recruitment: https://www.cmcchandrapur.com/
 - Maharashtra Forest Department recruitment: https://mahaforest.gov.in/
 - Maha Metro recruitment: https://www.mahametro.org/
@@ -275,4 +270,5 @@ These pages may build their content with JavaScript, so this check can't see the
 - Maharashtra Land Records recruitment: https://mahabhumi.gov.in/
 - Agriculture Department, Maharashtra recruitment: https://agri.maharashtra.gov.in/
 - Mumbai Port Authority recruitment: https://mumbaiport.gov.in/
+- AIIMS Nagpur recruitment: https://aiimsnagpur.edu.in/
 
