@@ -2012,35 +2012,6 @@
       "src": "official"
     },
     {
-      "id": "pdkv-buldhana-asst-prof-2026",
-      "level": "state",
-      "state": "Maharashtra",
-      "type": "education",
-      "places": [
-        "Buldhana"
-      ],
-      "edu": 5,
-      "posts": 8,
-      "last": "2026-12-21T16:00+05:30",
-      "en": {
-        "org": "Dr. PDKV Akola – Govt. College of Agriculture, Buldhana",
-        "title": "Contractual Assistant Professor and Physical Education Instructor (11 months)",
-        "edu": "Master's in the relevant subject (agronomy, horticulture, soil science, agricultural economics, extension education) as set out in the notice. Apply by post, speed post or courier.",
-        "age": "See the notice.",
-        "fee": "See the notice."
-      },
-      "hi": {
-        "org": "डॉ. पीडीकेवी अकोला – शासकीय कृषि महाविद्यालय, बुलढाणा",
-        "title": "अनुबंध पर सहायक प्राध्यापक और शारीरिक शिक्षा प्रशिक्षक (11 महीने)",
-        "edu": "संबंधित विषय (एग्रोनॉमी, हॉर्टिकल्चर, मृदा विज्ञान, कृषि अर्थशास्त्र, विस्तार शिक्षा) में मास्टर्स, नोटिस के अनुसार। आवेदन डाक, स्पीड पोस्ट या कूरियर से।",
-        "age": "नोटिस देखें।",
-        "fee": "नोटिस देखें।"
-      },
-      "notice": "https://www.pdkv.ac.in/Recruitment/bfcoa_advt_921_101226.pdf",
-      "checked": "2026-12-20",
-      "src": "official"
-    },
-    {
       "id": "nhm-mh-ayush-walkin-2026",
       "level": "state",
       "state": "Maharashtra",
