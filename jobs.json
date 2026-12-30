@@ -2,64 +2,6 @@
   "updated": "2026-12-20",
   "jobs": [
     {
-      "id": "upsc-nda-1-2027",
-      "level": "central",
-      "state": "All India",
-      "type": "defence",
-      "places": [],
-      "edu": 2,
-      "posts": 394,
-      "opens": "2026-12-02",
-      "last": "2026-12-22T18:00+05:30",
-      "en": {
-        "org": "UPSC",
-        "title": "NDA & Naval Academy Exam (I), 2027",
-        "edu": "12th pass or appearing. Physics, Chemistry and Maths needed for Air Force, Navy and Naval Academy.",
-        "age": "About 16½ to 19½ years. Check the exact birth-date range in the notice. Unmarried candidates only.",
-        "fee": "₹100. No fee for women, SC/ST and wards of JCOs/NCOs/ORs."
-      },
-      "hi": {
-        "org": "संघ लोक सेवा आयोग (UPSC)",
-        "title": "एनडीए और नौसेना अकादमी परीक्षा (I), 2027",
-        "edu": "12वीं पास या परीक्षा दे रहे हों। वायु सेना, नौसेना और नौसेना अकादमी के लिए भौतिकी, रसायन और गणित ज़रूरी।",
-        "age": "लगभग 16½ से 19½ साल। जन्म तिथि की सही सीमा नोटिस में देखें। केवल अविवाहित उम्मीदवार।",
-        "fee": "₹100. महिलाओं, SC/ST और JCO/NCO/OR के बच्चों के लिए शुल्क नहीं।"
-      },
-      "notice": "https://www.upsc.gov.in/exam-notification/",
-      "apply": "https://upsconline.nic.in/",
-      "checked": "2026-12-19",
-      "src": "official"
-    },
-    {
-      "id": "upsc-cds-1-2027",
-      "level": "central",
-      "state": "All India",
-      "type": "defence",
-      "places": [],
-      "edu": 4,
-      "posts": 451,
-      "opens": "2026-12-02",
-      "last": "2026-12-22T18:00+05:30",
-      "en": {
-        "org": "UPSC",
-        "title": "Combined Defence Services Exam (I), 2027",
-        "edu": "Graduate. Navy needs an engineering degree or B.Sc with Physics; Air Force needs Physics and Maths in 12th.",
-        "age": "19 to 25 years, depending on the academy.",
-        "fee": "₹200. No fee for women and SC/ST."
-      },
-      "hi": {
-        "org": "संघ लोक सेवा आयोग (UPSC)",
-        "title": "संयुक्त रक्षा सेवा परीक्षा (I), 2027",
-        "edu": "स्नातक। नौसेना के लिए इंजीनियरिंग या भौतिकी के साथ B.Sc; वायु सेना के लिए 12वीं में भौतिकी और गणित।",
-        "age": "अकादमी के अनुसार 19 से 25 साल।",
-        "fee": "₹200. महिलाओं और SC/ST के लिए शुल्क नहीं।"
-      },
-      "notice": "https://www.upsc.gov.in/exam-notification/",
-      "apply": "https://upsconline.nic.in/",
-      "checked": "2026-12-19",
-      "src": "official"
-    },
-    {
       "id": "rbi-grade-a-2026",
       "level": "central",
       "state": "All India",
@@ -2008,34 +1950,6 @@
         "fee": "नोटिस देखें। वेतन ₹56,640 से ₹1,08,320 प्रति माह।"
       },
       "notice": "https://aiimsnagpur.edu.in/upload/recruitment/Rolling_Advertisement_Nuclear_Medicine_16122026.pdf",
-      "checked": "2026-12-20",
-      "src": "official"
-    },
-    {
-      "id": "nhm-mh-ayush-walkin-2026",
-      "level": "state",
-      "state": "Maharashtra",
-      "type": "health",
-      "places": [
-        "Mumbai"
-      ],
-      "edu": 4,
-      "last": "2026-12-22T17:00+05:30",
-      "en": {
-        "org": "National Health Mission, Maharashtra (National AYUSH Mission)",
-        "title": "State-level contract posts under the National AYUSH Mission (walk-in interview)",
-        "edu": "Depends on the post; see the advertisement on the NHM Maharashtra site. Walk-in interview on 22 December 2026.",
-        "age": "See the notice.",
-        "fee": "No fee mentioned. Bring original documents to the interview."
-      },
-      "hi": {
-        "org": "राष्ट्रीय स्वास्थ्य मिशन, महाराष्ट्र (राष्ट्रीय आयुष मिशन)",
-        "title": "राष्ट्रीय आयुष मिशन के तहत राज्य स्तरीय अनुबंध पद (वॉक-इन इंटरव्यू)",
-        "edu": "पद के अनुसार; NHM महाराष्ट्र की साइट पर विज्ञापन देखें। वॉक-इन इंटरव्यू 22 दिसंबर 2026 को।",
-        "age": "नोटिस देखें।",
-        "fee": "शुल्क का उल्लेख नहीं। इंटरव्यू में मूल दस्तावेज़ लाएँ।"
-      },
-      "notice": "https://nhm.maharashtra.gov.in/",
       "checked": "2026-12-20",
       "src": "official"
     }
