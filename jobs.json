@@ -2,35 +2,6 @@
   "updated": "2026-12-20",
   "jobs": [
     {
-      "id": "rbi-grade-a-2026",
-      "level": "central",
-      "state": "All India",
-      "type": "bank",
-      "places": [],
-      "edu": 4,
-      "posts": 40,
-      "opens": "2026-12-04",
-      "last": "2026-12-24T18:00+05:30",
-      "en": {
-        "org": "Reserve Bank of India",
-        "title": "Officer in Grade A (General)",
-        "edu": "Graduate with 55% (45% for SC/ST/PwBD), or a postgraduate degree.",
-        "age": "21 to below 28 years on 1 December 2026, with relaxation for reserved categories.",
-        "fee": "₹1,003 incl. GST. ₹118 for SC/ST/PwBD."
-      },
-      "hi": {
-        "org": "भारतीय रिज़र्व बैंक",
-        "title": "ग्रेड A अधिकारी (सामान्य)",
-        "edu": "55% के साथ स्नातक (SC/ST/PwBD के लिए 45%), या स्नातकोत्तर।",
-        "age": "1 दिसंबर 2026 को 21 से 28 साल से कम, आरक्षित वर्गों को छूट।",
-        "fee": "₹1,003 (GST सहित)। SC/ST/PwBD के लिए ₹118।"
-      },
-      "notice": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DARODR04122026A37D848FD2444868BB31132061902C99.PDF",
-      "apply": "https://ibpsreg.ibps.in/rbiocsgaug26/",
-      "checked": "2026-12-19",
-      "src": "official"
-    },
-    {
       "id": "icg-ac-2027",
       "level": "central",
       "state": "All India",
