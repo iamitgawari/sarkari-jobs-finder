@@ -1021,35 +1021,6 @@
       "src": "secondary"
     },
     {
-      "id": "uksssc-constable-2026",
-      "level": "state",
-      "state": "Uttarakhand",
-      "type": "police",
-      "places": [],
-      "edu": 2,
-      "posts": 1684,
-      "opens": "2026-12-08",
-      "last": "2026-12-25T23:59+05:30",
-      "en": {
-        "org": "Uttarakhand Subordinate Service Selection Commission",
-        "title": "Constable, Fireman, Forest Guard, Jail Guard and more",
-        "edu": "12th pass, with post-wise physical standards.",
-        "age": "18 to 25 for constable and fireman; up to 35 for some posts, on 1 July 2026. Forest Guard and Special Tiger Guard are listed separately (extended date, age up to 28).",
-        "fee": "₹300. ₹150 for UK SC/ST/EWS/PwD. No fee for orphans."
-      },
-      "hi": {
-        "org": "उत्तराखंड अधीनस्थ सेवा चयन आयोग",
-        "title": "आरक्षी, फ़ायरमैन, वन आरक्षी, बंदी रक्षक आदि",
-        "edu": "12वीं पास, पद के अनुसार शारीरिक मानक।",
-        "age": "सिपाही और फ़ायरमैन के लिए 18 से 25, कुछ पदों के लिए 35 तक, 1 जुलाई 2026 को। वन आरक्षी और स्पेशल टाइगर गार्ड अलग से दिखाए गए हैं (बढ़ी तारीख, उम्र 28 तक)।",
-        "fee": "₹300. UK SC/ST/EWS/PwD के लिए ₹150. अनाथ के लिए शुल्क नहीं।"
-      },
-      "notice": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
-      "apply": "https://sssc.uk.gov.in/",
-      "checked": "2026-12-19",
-      "src": "official"
-    },
-    {
       "id": "hprca-fire-2026",
       "level": "state",
       "state": "Himachal Pradesh",
